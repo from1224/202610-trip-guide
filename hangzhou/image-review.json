@@ -1,6 +1,8 @@
 {
   "schemaVersion": 1,
   "items": {
+    "waytoagi-ai-jam-hangzhou-20261129": {"status": "unreviewed", "reason": "本轮只核活动、地点及参与信息，未在小红书原帖逐张核验；不展示非小红书图片。", "checkedAt": "2026-11-29", "sources": []},
+    "hangzhou-wanchuanguihai-20261205": {"status": "unreviewed", "reason": "本轮只核活动、地点及参与信息，未在小红书原帖逐张核验；不展示非小红书图片。", "checkedAt": "2026-11-29", "sources": []},
     "fenghuangshan-ci-hangzhou-20261128-29": {"status":"unreviewed","reason":"公开活动来源已核，尚未核对可用的小红书原图。","checkedAt":"2026-11-28","sources":["https://www.maoyan.com/cinema/16309"]},
     "southern-song-kiln-two-exhibitions-20261126": {"status":"unreviewed","reason":"公开活动来源已核，尚未核对可用的小红书原图。","checkedAt":"2026-11-28","sources":["https://hznews.hangzhou.com.cn/wenti/content/2026-11/27/content_9377268.htm"]},
     "zheli-youxi-rare-opera-hangzhou-20261201": {"status":"unreviewed","reason":"公开活动来源已核，尚未核对可用的小红书原图。","checkedAt":"2026-11-28","sources":["https://tidenews.com.cn/news.html?id=3624544"]},
