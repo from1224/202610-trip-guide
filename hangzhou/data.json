@@ -1,34 +1,187 @@
 {
   "meta": {
-    "weekendSelection": ["tianmuli-afterwork-sports-20261120-29", "zhejiang-museum-endless-pursuit-20261120", "guozhuang-huajian-moyun-20261119", "bjiff-tiantan-hangzhou-20261128-29", "hzcac-mamianqun-20261120-20270321", "hangzhou-low-carbon-west-lake-art-20261118-1202", "zhejiang-museum-taipingnian-phase2-20261125", "aiplay-72h-hangzhou-open-day-20261129", "danube-hungarian-heritage-20260930-1129", "silk-textile-conservation-20261121", "fenghuangshan-ci-hangzhou-20261128-29", "southern-song-kiln-two-exhibitions-20261126", "waytoagi-ai-jam-hangzhou-20261129"],
-    "priorWeekendXhsIds": ["zjam-zhangshijian-centenary-20261101-21", "anfang-shanzeli-drama-parade-20261121", "style-kaleidoscope-hangzhou-20261121-22", "hangzhou-historic-industries-expo-20261120-22", "festival-german-cinema-hangzhou-20261114-23", "hangzhou-confucius-temple-book-market-20261121-22", "tianmuli-fragrance-festival-20261119-22", "tianmuli-afterwork-sports-20261120-29", "liangzhu-nuancun-markets-20261120-22", "meiyuji-wetland-market-20261120-22", "gongshu-burger-festival-20261119-22", "sanfu-zhiyi-hangzhou-20261121-22", "baodao-yicun-hangzhou-20261121", "chenxiaochun-hangzhou-20261121", "zhaolei-ray-hangzhou-20261122", "lirunqi-hangzhou-20261121", "5566-hangzhou-20261121", "chenjieli-hangzhou-20261121", "tacangqiong-hangzhou-20261121", "kiana-lede-hangzhou-20261122", "yintian-musical-hangzhou-20261120-21", "pending-jinshahu-tanwan-202611", "pending-boz-burger-202611", "pending-guofeng-handcraft-202611", "pending-bairen-dinner-202611", "pending-fries-challenge-202611", "pending-cake-giveaway-202611", "pending-shenshende-fan-202611", "pending-crab-race-202611", "pending-xiaoyi-birthday-202611", "pending-crybaby-202611", "pending-shanhun-ruyuan-202611", "pending-racing-miku-202611", "pending-baoluo-wanxiang-202611"],
+    "weekendSelection": [
+      "style-kaleidoscope-kerry-hangzhou-20261205-06",
+      "hangzhou-wanchuanguihai-20261205",
+      "hangzhou-library-hamilton-20261205",
+      "cloud-valley-ai-game-workshop-20261205",
+      "southern-song-kiln-two-exhibitions-20261126",
+      "qingyin-street-ginkgo-hangzhou-20261130",
+      "guozhuang-huajian-moyun-20261119",
+      "zhejiang-museum-endless-pursuit-20261120",
+      "hzcac-mamianqun-20261120-20270321",
+      "silk-textile-conservation-20261121"
+    ],
+    "priorWeekendXhsIds": [
+      "zjam-zhangshijian-centenary-20261101-21",
+      "anfang-shanzeli-drama-parade-20261121",
+      "style-kaleidoscope-hangzhou-20261121-22",
+      "hangzhou-historic-industries-expo-20261120-22",
+      "festival-german-cinema-hangzhou-20261114-23",
+      "hangzhou-confucius-temple-book-market-20261121-22",
+      "tianmuli-fragrance-festival-20261119-22",
+      "tianmuli-afterwork-sports-20261120-29",
+      "liangzhu-nuancun-markets-20261120-22",
+      "meiyuji-wetland-market-20261120-22",
+      "gongshu-burger-festival-20261119-22",
+      "sanfu-zhiyi-hangzhou-20261121-22",
+      "baodao-yicun-hangzhou-20261121",
+      "chenxiaochun-hangzhou-20261121",
+      "zhaolei-ray-hangzhou-20261122",
+      "lirunqi-hangzhou-20261121",
+      "5566-hangzhou-20261121",
+      "chenjieli-hangzhou-20261121",
+      "tacangqiong-hangzhou-20261121",
+      "kiana-lede-hangzhou-20261122",
+      "yintian-musical-hangzhou-20261120-21",
+      "pending-jinshahu-tanwan-202611",
+      "pending-boz-burger-202611",
+      "pending-guofeng-handcraft-202611",
+      "pending-bairen-dinner-202611",
+      "pending-fries-challenge-202611",
+      "pending-cake-giveaway-202611",
+      "pending-shenshende-fan-202611",
+      "pending-crab-race-202611",
+      "pending-xiaoyi-birthday-202611",
+      "pending-crybaby-202611",
+      "pending-shanhun-ruyuan-202611",
+      "pending-racing-miku-202611",
+      "pending-baoluo-wanxiang-202611"
+    ],
     "city": "杭州",
     "timezone": "Asia/Shanghai",
-    "checkedAt": "2026-11-29",
-    "weekLabel": "本周 · 11月23日–11月29日",
+    "checkedAt": "2026-11-30",
+    "weekLabel": "本周 · 11月30日–12月6日",
     "weather": {
-      "checkedAt": "2026-11-25 核查（中央气象台，北京时间）",
-      "validThrough": "2026-11-29",
-      "source": "https://m.nmc.cn/publish/forecast/AZJ/hangzhou.html",
+      "checkedAt": "2026-11-30 核查（北京时间）",
+      "validThrough": "2026-12-01",
+      "source": "https://tianqi.eastday.com/hangzhou/30/",
       "days": [
         {
-          "date": "2026-11-28",
-          "label": "周六 11/28",
-          "condition": "晴 · 微风",
-          "low": 6,
-          "high": 17
+          "date": "2026-11-30",
+          "label": "周一 11/30",
+          "condition": "晴",
+          "low": 10,
+          "high": 24
         },
         {
-          "date": "2026-11-29",
-          "label": "周日 11/29",
-          "condition": "晴 · 微风",
-          "low": 8,
-          "high": 20
+          "date": "2026-12-01",
+          "label": "周二 12/1",
+          "condition": "晴转多云",
+          "low": 11,
+          "high": 23
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "nanqian-opera-hangzhou-20261202-03",
+      "title": "歌剧《南迁》｜故宫文物南迁",
+      "kind": "演出",
+      "area": "上城区",
+      "dateStart": "2026-12-02",
+      "dateEnd": "2026-12-03",
+      "venue": "杭州大剧院·歌剧院",
+      "address": "上城区新业路39号",
+      "subtitle": "周三、周四各 19:30 · ¥180 起",
+      "schedule": "演出：2026/12/02、12/03 各 19:30（北京时间）。首次开票时间未核。",
+      "price": "购票通列 ¥180/280/380/480；各档余票未核。",
+      "booking": "选对应场次，分平台核座位与退改；不采用未核实时库存。",
+      "summary": "宁波市演艺集团与宁波交响乐团呈现故宫文物抗战时期南迁的故事，可先看故宫史料馆的原始路线与档案。",
+      "sources": [
+        [
+          "购票通：杭州两场及票档",
+          "https://www.goupiaotong.com.cn/Product/67586.shtml"
+        ],
+        [
+          "大麦：杭州场项目",
+          "https://detail.damai.cn/item.htm?id=1090543202985"
+        ],
+        [
+          "故宫：文物南迁史料馆",
+          "https://www.dpm.org.cn/topic/move_south/index.html"
+        ]
+      ],
+      "status": "active",
+      "checkedAt": "2026-11-30",
+      "images": [],
+      "imageNote": "暂无已核实的小红书配图。",
+      "map": {
+        "poiId": "B023B03DMD",
+        "url": "https://www.amap.com/place/B023B03DMD"
+      }
+    },
+    {
+      "id": "qingyin-street-ginkgo-hangzhou-20261130",
+      "title": "清吟街银杏｜市区顺路走一段",
+      "kind": "体验",
+      "area": "上城区",
+      "dateStart": "2026-11-30",
+      "dateEnd": "2026-12-06",
+      "venue": "清吟街",
+      "address": "中河中路进入，往马市街走；也可从地铁5号线万安桥站D口出发",
+      "subtitle": "免费 · 30–45 分钟",
+      "schedule": "11/29 现场报道确认银杏已黄；11/30–12/6 为本周推荐窗口，不是街道运营期限或叶况保证。",
+      "price": "免费街道",
+      "booking": "免预约；王文韶大学士府只推荐看外观。",
+      "summary": "从龙翔桥沿平海路向东，进入清吟街看银杏。走到 127 号可停一会儿看白墙黑瓦，再往马市街。这里的街名可追溯到南宋亲事营。",
+      "sources": [
+        [
+          "浙江在线：11/29 现场叶况",
+          "https://zjnews.zjol.com.cn/yc/qmt/202611/t20261129_32056464.shtml"
+        ],
+        [
+          "杭州政协网：街名与路线",
+          "https://www.hzzx.gov.cn/zxyw/content/2026-11/16/content_9372169.htm"
+        ],
+        [
+          "高德：万安桥地铁站（起点）",
+          "https://ditu.amap.com/place/BV11197171"
+        ]
+      ],
+      "status": "active",
+      "checkedAt": "2026-11-30",
+      "images": [],
+      "imageNote": "暂无已核实的小红书配图。"
+    },
+    {
+      "id": "style-kaleidoscope-kerry-hangzhou-20261205-06",
+      "title": "风格万相｜嘉里中心三场经典电影",
+      "kind": "演出",
+      "area": "拱墅区",
+      "dateStart": "2026-12-05",
+      "dateEnd": "2026-12-06",
+      "venue": "百美汇影城（LUXE 嘉里中心店）6号厅",
+      "address": "延安路385号，嘉里中心3号楼4层",
+      "subtitle": "周日 13:30《我的舅舅》4K",
+      "schedule": "12/5 周六 15:10–16:41《野草莓》4K；17:00–18:31 侯孝贤《在那河畔青草青》。12/6 周日 13:30–15:27《我的舅舅》4K。均为北京时间。",
+      "price": "猫眼排片可见，票价与实时余座未核。",
+      "booking": "在猫眼选嘉里中心店及对应场次；首次开票时间、退改未核。",
+      "summary": "周日看雅克·塔蒂怎么拿一座满是自动装置的房子开玩笑。周六《野草莓》与《万川归海》午场撞时，可以改选 17:00 的侯孝贤。",
+      "sources": [
+        [
+          "猫眼：嘉里中心影院排片",
+          "https://www.maoyan.com/cinema/16309"
+        ],
+        [
+          "国家电影局：全国艺联影展",
+          "https://www.chinafilm.gov.cn/xwzx/hyzx/202611/t20261102_1015397.html"
+        ],
+        [
+          "Criterion：《我的舅舅》片介",
+          "https://www.criterion.com/films/650-mon-oncle"
+        ]
+      ],
+      "status": "active",
+      "checkedAt": "2026-11-30",
+      "images": [],
+      "imageNote": "暂无已核实的小红书配图。",
+      "map": {
+        "poiId": "B0HADOGYLE",
+        "url": "https://www.amap.com/place/B0HADOGYLE"
+      }
+    },
     {
       "id": "waytoagi-ai-jam-hangzhou-20261129",
       "title": "AI 切磋大会｜杭州站",
@@ -67,10 +220,11 @@
           "https://antonailog.com/more/ai-events/e/638b4f984b/"
         ]
       ],
-      "status": "active",
+      "status": "archived",
       "checkedAt": "2026-11-29",
       "images": [],
-      "imageNote": "暂无已核实的小红书配图。"
+      "imageNote": "暂无已核实的小红书配图。",
+      "archivedAt": "2026-11-30"
     },
     {
       "id": "hangzhou-wanchuanguihai-20261205",
@@ -109,7 +263,48 @@
       "images": [],
       "imageNote": "暂无已核实的小红书配图。"
     },
-    {"id":"fenghuangshan-ci-hangzhou-20261128-29","title":"《凤凰山下·词》｜祝新杭州纪录片","kind":"演出","area":"拱墅区","dateStart":"2026-11-28","dateEnd":"2026-11-29","venue":"百美汇影城（LUXE 嘉里中心店）8号激光厅","address":"延安路385号，嘉里中心3号楼4层","subtitle":"周六、周日 13:30 · 购票","schedule":"2026/11/28、11/29 猫眼公开排片均为北京时间 13:30–15:06。此为院线场，不是「天坛映像」映后。","price":"实际票价、余位未知。","booking":"猫眼选座，具体场次以影院票页为准；首次开票时间未核。","summary":"杭州导演祝新与香港填词人小克追寻苏轼《江城子》的古音和曲调，逐渐转向记忆里的故乡。导演访谈可从 19:30 听起。","map":{"poiId":"B0HADOGYLE","url":"https://www.amap.com/place/B0HADOGYLE"},"sources":[["猫眼：嘉里中心 8 号厅排片","https://www.maoyan.com/cinema/16309"],["猫眼影院地址","https://eldermovie.maoyan.com/cinemadetailpage/16309"],["西湖国际纪录片大会：片介","https://www.westlakeidf.com/movie/1155"],["导演访谈：19:30 一节","https://www.xiaoyuzhoufm.com/episode/66f6ed4fe27add2172c3c3b7"]],"status":"active","checkedAt":"2026-11-28","images":[],"imageNote":"暂无已核实的小红书配图。"},
+    {
+      "id": "fenghuangshan-ci-hangzhou-20261128-29",
+      "title": "《凤凰山下·词》｜祝新杭州纪录片",
+      "kind": "演出",
+      "area": "拱墅区",
+      "dateStart": "2026-11-28",
+      "dateEnd": "2026-11-29",
+      "venue": "百美汇影城（LUXE 嘉里中心店）8号激光厅",
+      "address": "延安路385号，嘉里中心3号楼4层",
+      "subtitle": "周六、周日 13:30 · 购票",
+      "schedule": "2026/11/28、11/29 猫眼公开排片均为北京时间 13:30–15:06。此为院线场，不是「天坛映像」映后。",
+      "price": "实际票价、余位未知。",
+      "booking": "猫眼选座，具体场次以影院票页为准；首次开票时间未核。",
+      "summary": "杭州导演祝新与香港填词人小克追寻苏轼《江城子》的古音和曲调，逐渐转向记忆里的故乡。导演访谈可从 19:30 听起。",
+      "map": {
+        "poiId": "B0HADOGYLE",
+        "url": "https://www.amap.com/place/B0HADOGYLE"
+      },
+      "sources": [
+        [
+          "猫眼：嘉里中心 8 号厅排片",
+          "https://www.maoyan.com/cinema/16309"
+        ],
+        [
+          "猫眼影院地址",
+          "https://eldermovie.maoyan.com/cinemadetailpage/16309"
+        ],
+        [
+          "西湖国际纪录片大会：片介",
+          "https://www.westlakeidf.com/movie/1155"
+        ],
+        [
+          "导演访谈：19:30 一节",
+          "https://www.xiaoyuzhoufm.com/episode/66f6ed4fe27add2172c3c3b7"
+        ]
+      ],
+      "status": "archived",
+      "checkedAt": "2026-11-28",
+      "images": [],
+      "imageNote": "暂无已核实的小红书配图。",
+      "archivedAt": "2026-11-30"
+    },
     {"id":"southern-song-kiln-two-exhibitions-20261126","title":"南宋官窑新双展｜御苑青辉、鎏金华彩","kind":"展览","area":"上城区","dateStart":"2026-11-26","dateEnd":"2027-06-14","venue":"南宋官窑博物馆 6、7 号厅","address":"南复路60号","subtitle":"免费 · 免预约","schedule":"2026/11/26 起；6号厅《御苑青辉》至2027/06/14，7号厅《鎏金华彩》至2027/05/31。通常 08:30–16:30，16:00 停止入场，周二闭馆（节假日除外）。","price":"两展免费。","booking":"个人无需预约。","summary":"先在6号厅找「亥」字款青瓷敞口碗，再去7号厅看俄罗斯皇家瓷器；有时间可看同馆郊坛下窑址。","map":{"poiId":"B023B09JLI","url":"https://www.amap.com/place/B023B09JLI"},"sources":[["现场展讯：两个展厅及不同展期","https://hznews.hangzhou.com.cn/wenti/content/2026-11/27/content_9377268.htm"],["浙江在线：开幕与免费免预约","https://zjnews.zjol.com.cn/yc/qmt/202611/t20261126_32052293.shtml"],["馆方：开放时间","https://www.westlakemuseum.com/"]],"status":"active","checkedAt":"2026-11-28","images":[],"imageNote":"暂无已核实的小红书配图。","exhibitionType":"历史文物"},
     {
       "id": "zheli-youxi-rare-opera-hangzhou-20261201",
@@ -208,10 +403,10 @@
       "dateEnd": "2026-12-05",
       "venue": "云谷中心 B1 栋二楼魔搭开发者中心",
       "address": "西湖区灯彩街 1009 号",
-      "subtitle": "下周六 · 建议 11/29 前申请",
+      "subtitle": "12/5 周六 09:30 · 申请状态待查",
       "schedule": "2026/12/05（周六）09:30–18:30，北京时间；10:00 正式开始。",
       "price": "费用未核",
-      "booking": "主办方称 11/30 前申请，建议 11/29 前提交。筛选 30 人，12/02 短信通知；实时名额未知。",
+      "booking": "此前建议 11/29 前提交；现在报名是否开放以表单为准。筛选 30 人，12/02 短信通知；实时名额未知。",
       "summary": "自带电脑，用 Lightning 做可试玩的游戏或互动课本，下午动手与展示。",
       "map": {
         "poiId": "B0JGFUQ5DH",
@@ -227,6 +422,10 @@
         [
           "魔搭报名入口",
           "https://www.modelscope.cn/events/440/?wx"
+        ],
+        [
+          "报名表（开放状态待核）",
+          "https://fm.alibaba-inc.com/nu/agora?activityId=113007&s=AD"
         ]
       ]
     },
@@ -302,7 +501,7 @@
       "area": "西湖区",
       "dateStart": "2026-09-30",
       "dateEnd": "2026-11-29",
-      "status": "active",
+      "status": "archived",
       "checkedAt": "2026-11-26",
       "venue": "浙江省非物质文化遗产馆 B1 临展厅",
       "address": "江涵路 300 号，之江文化中心",
@@ -335,9 +534,51 @@
           "高德：浙江省非遗馆",
           "https://www.amap.com/place/B0J6PH0V4H"
         ]
-      ]
+      ],
+      "archivedAt": "2026-11-30"
     },
-    {"id":"aiplay-72h-hangzhou-open-day-20261129","kind":"体验","area":"西湖区","dateStart":"2026-11-29","dateEnd":"2026-11-29","status":"active","checkedAt":"2026-11-25","imageNote":"暂无已核实的小红书配图。","title":"AI PLAY 72H｜游戏与互动剧开放日","venue":"西投·云城犀谷","address":"三墩镇西园七路、八路一带；高德定位园区，具体入口以观众招募页为准。","subtitle":"周日 · 免费试玩 · 需报名","schedule":"2026/11/29（周日）为观众开放日；公开议程汇总列下午路演。普通观众签到时间未核。11/27–28为专业观众日。","price":"观众试玩免费，余位未知。","booking":"走 LinkLike 的活动行观众招募页；入场条件以报名页为准。参赛报名不是这个入口。","summary":"周日看游戏原型、带分支的互动剧和项目路演。","map":{"poiId":"B0IAGS4PQZ","url":"https://www.amap.com/place/B0IAGS4PQZ","navigation_target_type":"building"},"sources":[["LinkLike 活动行：免费试玩观众招募","https://www.huodongxing.com/event/9887549891000"],["LinkLike 原文转载：赛事日期与创作方向","https://www.enjoy.link/detail/news/20261113AIGaming"],["公开议程汇总：周日开放日","https://antonailog.com/more/ai-events/e/580910637c/"],["高德：西投·云城犀谷","https://www.amap.com/place/B0IAGS4PQZ"]]},
+    {
+      "id": "aiplay-72h-hangzhou-open-day-20261129",
+      "kind": "体验",
+      "area": "西湖区",
+      "dateStart": "2026-11-29",
+      "dateEnd": "2026-11-29",
+      "status": "archived",
+      "checkedAt": "2026-11-25",
+      "imageNote": "暂无已核实的小红书配图。",
+      "title": "AI PLAY 72H｜游戏与互动剧开放日",
+      "venue": "西投·云城犀谷",
+      "address": "三墩镇西园七路、八路一带；高德定位园区，具体入口以观众招募页为准。",
+      "subtitle": "周日 · 免费试玩 · 需报名",
+      "schedule": "2026/11/29（周日）为观众开放日；公开议程汇总列下午路演。普通观众签到时间未核。11/27–28为专业观众日。",
+      "price": "观众试玩免费，余位未知。",
+      "booking": "走 LinkLike 的活动行观众招募页；入场条件以报名页为准。参赛报名不是这个入口。",
+      "summary": "周日看游戏原型、带分支的互动剧和项目路演。",
+      "map": {
+        "poiId": "B0IAGS4PQZ",
+        "url": "https://www.amap.com/place/B0IAGS4PQZ",
+        "navigation_target_type": "building"
+      },
+      "sources": [
+        [
+          "LinkLike 活动行：免费试玩观众招募",
+          "https://www.huodongxing.com/event/9887549891000"
+        ],
+        [
+          "LinkLike 原文转载：赛事日期与创作方向",
+          "https://www.enjoy.link/detail/news/20261113AIGaming"
+        ],
+        [
+          "公开议程汇总：周日开放日",
+          "https://antonailog.com/more/ai-events/e/580910637c/"
+        ],
+        [
+          "高德：西投·云城犀谷",
+          "https://www.amap.com/place/B0IAGS4PQZ"
+        ]
+      ],
+      "archivedAt": "2026-11-30"
+    },
     {
       "id": "seeconf-ant-hangzhou-20261128",
       "kind": "体验",
@@ -596,8 +837,9 @@
           "https://www.amap.com/place/B0L2O5VV1C"
         ]
       ],
-      "status": "active",
-      "checkedAt": "2026-11-21"
+      "status": "archived",
+      "checkedAt": "2026-11-21",
+      "archivedAt": "2026-11-30"
     },
     {
       "id": "style-kaleidoscope-hangzhou-20261121-22",
@@ -1252,7 +1494,7 @@
       "schedule": "官方开学说明海报：11/20–22、11/27–29 每日11:00–20:00；主海报总范围11/20–29，不代表中间周一至周四营业。分项课程时段未知。",
       "price": "课程及体验收费未知。",
       "booking": "既有资料的报名入口为“目里🍊-目里演出”；本轮尚未核实具体课程报名、名额及收费。未代报名或购票。",
-      "status": "active",
+      "status": "archived",
       "checkedAt": "2026-11-17",
       "summary": "11/27–29 11:00–20:00 再开；11/23–26 不营业。分项课程报名及收费尚未核实。",
       "images": [
@@ -1281,7 +1523,8 @@
           "高德搜索场地（非精确POI）",
           "https://www.amap.com/search?query=%E5%A4%A9%E7%9B%AE%E9%87%8C%E5%9B%BD%E9%99%85%E8%A1%97%E5%8C%BA%E5%8D%97%E5%B2%B8%E5%85%AC%E5%9B%AD"
         ]
-      ]
+      ],
+      "archivedAt": "2026-11-30"
     },
     {
       "id": "liangzhu-nuancun-markets-20261120-22",
@@ -3305,26 +3548,30 @@
       "dateStart": "2026-12-09",
       "dateEnd": "2026-12-13",
       "venue": "杭州奥体中心体育馆",
-      "address": "杭州奥体中心体育馆",
-      "subtitle": "已报活动恢复入库；非购票或预约结果",
-      "schedule": "12月9–13日；具体开赛时间和对阵待核",
+      "address": "萧山区博奥路2657号",
+      "subtitle": "12/9–13 · 12/5 11:00 抽小组签",
+      "schedule": "北京时间：12/5 11:00 小组抽签；12/9–11 每天 09:30、17:00 小组赛；小组赛后抽半决赛签，12/12 半决赛 09:30、17:00；12/13 决赛 14:00。对阵及分场待公布。",
       "price": "官方正价单场80元起；不代表周末决赛最低价。限量双人套票8折、全程通票6折，具体票档待核",
-      "booking": "2026-11-13 15:00 大麦开售；实时余票与当前退改条款须购票时核对。与羽超联赛是不同赛事。 未代购票或预约。",
+      "booking": "11/13 15:00 大麦开售。主办方票务公告：至 12/6 23:59:59 退票手续费 20%，12/7 起不退；新购余票未核。想看指定组合，先确认分场；12/5 抽的是小组签。未代购票。",
       "status": "active",
-      "checkedAt": "2026-11-16",
-      "summary": "本次重新读取公开来源核对。具体信息及临时变动以主办方为准。",
+      "checkedAt": "2026-11-30",
+      "summary": "这是世界羽联总决赛，不是羽超。",
       "images": [],
       "imageNote": "尚未补充可展示图片；不使用无关示意图。",
       "sources": [
         [
-          "活动公开来源（核查 2026-11-16）",
-          "https://www.sina.cn/news/detail/5364809286550498.html"
+          "主办票务公告：场次及退票",
+          "https://www.thepaper.cn/newsDetail_forward_34451619"
         ],
         [
-          "高德搜索场馆（非精确POI）",
-          "https://www.amap.com/search?query=%E6%9D%AD%E5%B7%9E%E5%A5%A5%E4%BD%93%E4%B8%AD%E5%BF%83%E4%BD%93%E8%82%B2%E9%A6%86"
+          "BWF：竞赛规程存档",
+          "https://web.archive.org/web/20261023065804if_/https://extranet.bwf.sport/docs/events/5566/docs/HSBC%20BWF%20World%20Tour%20Finals%202026_Prospectus_Final.pdf"
         ]
-      ]
+      ],
+      "map": {
+        "poiId": "B0G1LH6QE1",
+        "url": "https://www.amap.com/place/B0G1LH6QE1"
+      }
     },
     {
       "id": "aire-wangyitai-hangzhou-20261226",
@@ -3585,7 +3832,7 @@
       "schedule": "11/27–29每晚19:00–21:30（北京时间）",
       "price": "已公布套票596/896元；LIVE单票398/598/798元；FES单票未核",
       "booking": "11/12 18:00套票，11/13 18:00 LIVE单票；FES单票11/13 20:00和11/15 18:00两轮。主办方称仅哔哩哔哩会员购，无现场票。实名及人脸核验；当前余票和具体退票费率待核。 未代购票或预约。",
-      "status": "active",
+      "status": "archived",
       "checkedAt": "2026-11-11",
       "summary": "根据此前已核日报恢复；本次未重读票页，保留原核查日期。具体信息及临时变动以主办方为准。",
       "images": [],
@@ -3599,7 +3846,8 @@
           "高德搜索场馆（非精确POI）",
           "https://www.amap.com/search?query=%E6%9D%AD%E5%B7%9E%E5%A4%A7%E4%BC%9A%E5%B1%95%E4%B8%AD%E5%BF%835%E3%80%816%E5%8F%B7%E9%A6%86"
         ]
-      ]
+      ],
+      "archivedAt": "2026-11-30"
     },
     {
       "id": "chentianrun-re01-hangzhou-20261218",
@@ -4265,17 +4513,51 @@
       "address": "余杭区良渚街道美丽洲路1号 · 临展厅",
       "price": "免费 · 需持身份证件",
       "booking": "个人免预约，持有效身份证件入馆；团队须通过「良渚古城」微信小程序预约。",
-      "status": "active",
+      "status": "archived",
       "summary": "免费特展；以“起、合、承、转”四单元追溯玉琮从史前礼器到后世审美载体。",
-      "map": {"poiId": "B023B0A45Y", "url": "https://www.amap.com/place/B023B0A45Y", "checkedAt": "2026-10-17"},
+      "map": {
+        "poiId": "B023B0A45Y",
+        "url": "https://www.amap.com/place/B023B0A45Y",
+        "checkedAt": "2026-10-17"
+      },
       "images": [
-        {"src":"https://www.lzmuseum.cn/upload/image/20260928/6392621026850051684241667.png","source":"https://www.lzmuseum.cn/LiangBoXinWen/2026105243109.html","caption":"参观资讯海报 · 良渚博物院官方"},
-        {"src":"https://www.lzmuseum.cn/upload/image/20260928/6392621030800049572440861.jpg","source":"https://www.lzmuseum.cn/LiangBoXinWen/2026105243109.html","caption":"玉琮展品图 · 良渚博物院官方导览"},
-        {"src":"https://www.lzmuseum.cn/upload/image/20260928/6392621033160987431894046.jpg","source":"https://www.lzmuseum.cn/LiangBoXinWen/2026105243109.html","caption":"玉琮形制示意 · 良渚博物院官方导览"},
-        {"src":"https://www.lzmuseum.cn/upload/image/20260928/6392621047245362236132611.jpg","source":"https://www.lzmuseum.cn/LiangBoXinWen/2026105243109.html","caption":"“外方内圆”前言墙 · 良渚博物院官方导览"},
-        {"src":"https://www.lzmuseum.cn/upload/image/20260928/6392621050117241491925994.jpg","source":"https://www.lzmuseum.cn/LiangBoXinWen/2026105243109.html","caption":"神徽投影展陈 · 良渚博物院官方导览"}
+        {
+          "src": "https://www.lzmuseum.cn/upload/image/20260928/6392621026850051684241667.png",
+          "source": "https://www.lzmuseum.cn/LiangBoXinWen/2026105243109.html",
+          "caption": "参观资讯海报 · 良渚博物院官方"
+        },
+        {
+          "src": "https://www.lzmuseum.cn/upload/image/20260928/6392621030800049572440861.jpg",
+          "source": "https://www.lzmuseum.cn/LiangBoXinWen/2026105243109.html",
+          "caption": "玉琮展品图 · 良渚博物院官方导览"
+        },
+        {
+          "src": "https://www.lzmuseum.cn/upload/image/20260928/6392621033160987431894046.jpg",
+          "source": "https://www.lzmuseum.cn/LiangBoXinWen/2026105243109.html",
+          "caption": "玉琮形制示意 · 良渚博物院官方导览"
+        },
+        {
+          "src": "https://www.lzmuseum.cn/upload/image/20260928/6392621047245362236132611.jpg",
+          "source": "https://www.lzmuseum.cn/LiangBoXinWen/2026105243109.html",
+          "caption": "“外方内圆”前言墙 · 良渚博物院官方导览"
+        },
+        {
+          "src": "https://www.lzmuseum.cn/upload/image/20260928/6392621050117241491925994.jpg",
+          "source": "https://www.lzmuseum.cn/LiangBoXinWen/2026105243109.html",
+          "caption": "神徽投影展陈 · 良渚博物院官方导览"
+        }
       ],
-      "sources": [["iCity 展讯（日期、场馆、免费信息）","https://art.icity.ly/events/0tr04g3"], ["良渚博物院：展期与个人、团队入馆规则", "https://www.lzmuseum.cn/LiangBoXinWen/2026105243109.html"]]
+      "sources": [
+        [
+          "iCity 展讯（日期、场馆、免费信息）",
+          "https://art.icity.ly/events/0tr04g3"
+        ],
+        [
+          "良渚博物院：展期与个人、团队入馆规则",
+          "https://www.lzmuseum.cn/LiangBoXinWen/2026105243109.html"
+        ]
+      ],
+      "archivedAt": "2026-11-30"
     },
     {
       "id": "yujia-museum-zhili",
