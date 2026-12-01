@@ -62,14 +62,14 @@
         {
           "date": "2026-12-05",
           "label": "周六 12/5",
-          "condition": "晴",
-          "low": 19,
-          "high": 27
+          "condition": "晴转多云",
+          "low": 18,
+          "high": 28
         },
         {
           "date": "2026-12-06",
           "label": "周日 12/6",
-          "condition": "多云转雨，临近再核",
+          "condition": "小雨，临近再核",
           "low": 16,
           "high": 27
         }
