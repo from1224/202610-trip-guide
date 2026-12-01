@@ -1,6 +1,9 @@
 {
   "schemaVersion": 1,
   "items": {
+    "hangzhou-philharmonic-tchaikovsky-20261206": {"status":"not_found","reason":"公开搜索节目名、独奏家和日期，未找到可核实的小红书同场原图；不以售票图或旧演出图替代。","checkedAt":"2026-12-01","sources":["https://detail.damai.cn/item.htm?id=1094319812703"]},
+    "hangzhou-library-bald-mountain-20261206": {"status":"not_found","reason":"公开以杭图、曲名、活动日期检索，未找到可核实的小红书同场原图。","checkedAt":"2026-12-01","sources":["https://www.zjhzlib.cn/hdyghz/8286.htm"]},
+    "style-kaleidoscope-spring-small-town-20261209": {"status":"unreviewed","reason":"确认排片，尚未核小红书该场原图，不复用其他影院或场次图。","checkedAt":"2026-12-01","sources":[]},
     "nanqian-opera-hangzhou-20261202-03": {"status": "not_found", "reason": "按剧名、杭州场、演出日期公开检索，未找到可核实的小红书同场图；不以购票海报替代。", "checkedAt": "2026-11-30", "sources": ["https://www.goupiaotong.com.cn/Product/67586.shtml", "https://detail.damai.cn/item.htm?id=1090543202985", "https://www.dpm.org.cn/topic/move_south/index.html"]},
     "qingyin-street-ginkgo-hangzhou-20261130": {"status": "not_found", "reason": "以清吟街及 11 月底叶况检索，未找到可核实的当期小红书原图；记者照片仅供叶况佐证。", "checkedAt": "2026-11-30", "sources": ["https://zjnews.zjol.com.cn/yc/qmt/202611/t20261129_32056464.shtml", "https://www.hzzx.gov.cn/zxyw/content/2026-11/16/content_9372169.htm", "https://ditu.amap.com/place/BV11197171"]},
     "style-kaleidoscope-kerry-hangzhou-20261205-06": {"status": "not_found", "reason": "以影展、影院、场次公开检索，未找到可核实的小红书原图；不复用西湖文化广场旧场素材。", "checkedAt": "2026-11-30", "sources": ["https://www.maoyan.com/cinema/16309", "https://www.chinafilm.gov.cn/xwzx/hyzx/202611/t20261102_1015397.html", "https://www.criterion.com/films/650-mon-oncle"]},

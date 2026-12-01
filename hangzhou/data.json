@@ -10,7 +10,9 @@
       "guozhuang-huajian-moyun-20261119",
       "zhejiang-museum-endless-pursuit-20261120",
       "hzcac-mamianqun-20261120-20270321",
-      "silk-textile-conservation-20261121"
+      "silk-textile-conservation-20261121",
+      "hangzhou-philharmonic-tchaikovsky-20261206",
+      "hangzhou-library-bald-mountain-20261206"
     ],
     "priorWeekendXhsIds": [
       "zjam-zhangshijian-centenary-20261101-21",
@@ -50,31 +52,135 @@
     ],
     "city": "杭州",
     "timezone": "Asia/Shanghai",
-    "checkedAt": "2026-11-30",
+    "checkedAt": "2026-12-01",
     "weekLabel": "本周 · 11月30日–12月6日",
     "weather": {
-      "checkedAt": "2026-11-30 核查（北京时间）",
-      "validThrough": "2026-12-01",
-      "source": "https://tianqi.eastday.com/hangzhou/30/",
+      "checkedAt": "2026-12-01 核查（北京时间）",
+      "validThrough": "2026-12-06",
+      "source": "https://www.nmc.cn/publish/forecast/AZJ/hangzhou.html?ad_check=1",
       "days": [
         {
-          "date": "2026-11-30",
-          "label": "周一 11/30",
+          "date": "2026-12-05",
+          "label": "周六 12/5",
           "condition": "晴",
-          "low": 10,
-          "high": 24
+          "low": 19,
+          "high": 27
         },
         {
-          "date": "2026-12-01",
-          "label": "周二 12/1",
-          "condition": "晴转多云",
-          "low": 11,
-          "high": 23
+          "date": "2026-12-06",
+          "label": "周日 12/6",
+          "condition": "多云转雨，临近再核",
+          "low": 16,
+          "high": 27
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "hangzhou-philharmonic-tchaikovsky-20261206",
+      "title": "杭州爱乐｜张国勇演绎柴可夫斯基",
+      "kind": "演出",
+      "area": "上城区",
+      "dateStart": "2026-12-06",
+      "dateEnd": "2026-12-06",
+      "venue": "杭州大剧院·歌剧院",
+      "address": "上城区新业路39号",
+      "subtitle": "周日 19:30 · 票面 ¥80–380",
+      "schedule": "演出：2026/12/06 19:30。大麦项目列开售：2026/11/23 15:59。均为北京时间。",
+      "price": "大麦票面 ¥80–380；实时余座及最低可买档未核。",
+      "booking": "大麦选座；不退换。大麦单注明需换纸票，按购票渠道的入场说明。",
+      "summary": "张国勇指挥杭州爱乐。先听《斯拉夫进行曲》和陈亦柏的大提琴《洛可可主题变奏曲》，中场后是《第四交响曲》。可先试听陈亦柏 2022 年演过的同一曲。",
+      "sources": [
+        [
+          "大麦：场次与选座",
+          "https://detail.damai.cn/item.htm?id=1094319812703"
+        ],
+        [
+          "试听：陈亦柏演同一曲",
+          "https://queenelisabethcompetition.be/en/competitions-details-watch-listen/events/cello-2022/#:~:text=Closing%20concert%20Cello%202022%20-%20Yibai%20Chen"
+        ],
+        [
+          "购票通：完整曲目",
+          "https://www.goupiaotong.com.cn/mobile/Product/68699.shtml"
+        ]
+      ],
+      "status": "active",
+      "checkedAt": "2026-12-01",
+      "images": [],
+      "imageNote": "暂无已核实的小红书配图。",
+      "map": {
+        "poiId": "B023B03DMD",
+        "url": "https://www.amap.com/place/B023B03DMD"
+      }
+    },
+    {
+      "id": "hangzhou-library-bald-mountain-20261206",
+      "title": "杭图 Hi-Fi｜《荒山之夜》欣赏",
+      "kind": "体验",
+      "area": "上城区",
+      "dateStart": "2026-12-06",
+      "dateEnd": "2026-12-06",
+      "venue": "杭州图书馆（市民中心）二楼 HIFI 室二",
+      "address": "上城区市民中心 J 座二楼",
+      "subtitle": "周日 14:00 · 无需报名",
+      "schedule": "2026/12/06 周日 14:00 开始（北京时间），结束时间未公布。",
+      "price": "馆方月表未标费用或票档。",
+      "booking": "馆方列无需报名；座位数未公布。",
+      "summary": "听里姆斯基-科萨科夫改编版，是图书馆的录音欣赏，不是现场演奏。与周日下午嘉里中心电影撞时段。",
+      "sources": [
+        [
+          "杭图：12 月官方活动表",
+          "https://www.zjhzlib.cn/hdyghz/8286.htm"
+        ]
+      ],
+      "status": "active",
+      "checkedAt": "2026-12-01",
+      "images": [],
+      "imageNote": "暂无已核实的小红书配图。",
+      "map": {
+        "poiId": "B023B0BN0M",
+        "url": "https://www.amap.com/place/B023B0BN0M",
+        "location": [
+          120.208202,
+          30.246364
+        ],
+        "checkedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "style-kaleidoscope-spring-small-town-20261209",
+      "title": "风格万相｜《小城之春》4K",
+      "kind": "演出",
+      "area": "拱墅区",
+      "dateStart": "2026-12-09",
+      "dateEnd": "2026-12-09",
+      "venue": "百美汇影城（LUXE 嘉里中心店）6号厅",
+      "address": "延安路385号，嘉里中心3号楼4层",
+      "subtitle": "12/9 周三 19:30 · 费穆 4K 修复",
+      "schedule": "2026/12/09 19:30–21:09（北京时间）。首次开票时间未核。",
+      "price": "猫眼排片可见，票价与实时余座未核。",
+      "booking": "在猫眼选嘉里中心店及对应场次；首次开票时间、退改未核。",
+      "summary": "据馆藏 35 毫米硝酸底片修复，首度完整还原配乐。",
+      "sources": [
+        [
+          "猫眼：嘉里中心影院与排片",
+          "https://www.maoyan.com/cinema/16309?_v_=yes&merCode=1000152&movieId=1478428"
+        ],
+        [
+          "国家电影局：全国艺联影展",
+          "https://www.chinafilm.gov.cn/xwzx/hyzx/202611/t20261102_1015397.html"
+        ]
+      ],
+      "status": "active",
+      "checkedAt": "2026-12-01",
+      "images": [],
+      "imageNote": "暂无已核实的小红书配图。",
+      "map": {
+        "poiId": "B0HADOGYLE",
+        "url": "https://www.amap.com/place/B0HADOGYLE"
+      }
+    },
     {
       "id": "nanqian-opera-hangzhou-20261202-03",
       "title": "歌剧《南迁》｜故宫文物南迁",
@@ -147,22 +253,22 @@
     },
     {
       "id": "style-kaleidoscope-kerry-hangzhou-20261205-06",
-      "title": "风格万相｜嘉里中心三场经典电影",
+      "title": "风格万相｜嘉里中心经典电影",
       "kind": "演出",
       "area": "拱墅区",
-      "dateStart": "2026-12-05",
+      "dateStart": "2026-12-01",
       "dateEnd": "2026-12-06",
       "venue": "百美汇影城（LUXE 嘉里中心店）6号厅",
       "address": "延安路385号，嘉里中心3号楼4层",
       "subtitle": "周日 13:30《我的舅舅》4K",
-      "schedule": "12/5 周六 15:10–16:41《野草莓》4K；17:00–18:31 侯孝贤《在那河畔青草青》。12/6 周日 13:30–15:27《我的舅舅》4K。均为北京时间。",
+      "schedule": "12/5 周六 15:10–16:41《野草莓》4K；17:00–18:31 侯孝贤《在那河畔青草青》。12/6 周日 13:30–15:27《我的舅舅》4K。15:50–18:48 同厅放映《狗镇》4K。12/1 周二 19:30–21:24《太太万岁》4K。均为北京时间。",
       "price": "猫眼排片可见，票价与实时余座未核。",
       "booking": "在猫眼选嘉里中心店及对应场次；首次开票时间、退改未核。",
       "summary": "周日看雅克·塔蒂怎么拿一座满是自动装置的房子开玩笑。周六《野草莓》与《万川归海》午场撞时，可以改选 17:00 的侯孝贤。",
       "sources": [
         [
-          "猫眼：嘉里中心影院排片",
-          "https://www.maoyan.com/cinema/16309"
+          "猫眼：嘉里中心影院与排片",
+          "https://www.maoyan.com/cinema/16309?_v_=yes&merCode=1000152&movieId=1478428"
         ],
         [
           "国家电影局：全国艺联影展",
@@ -174,7 +280,7 @@
         ]
       ],
       "status": "active",
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-01",
       "images": [],
       "imageNote": "暂无已核实的小红书配图。",
       "map": {
@@ -238,7 +344,7 @@
       "subtitle": "12/5 周六 · 午场 ¥100 起",
       "schedule": "2026/12/05 午场 14:30–15:50；浙江文旅另公布 19:00 晚场。均为北京时间。",
       "price": "午场票档 ¥100/180/280/380，实时余票未知；晚场票价未核。",
-      "booking": "午场见秀动，首次开票时间未核，票售出一般不退；晚场购票入口未核。",
+      "booking": "午场见秀动，首次开票时间未核，票售出一般不退；19:00 已公告，大麦项目晚场及余票待核。",
       "summary": "《白苎》《苏幕遮》等从唐宋古曲重新编创，可以听古谱怎样变成今天的舞台音乐。午场与同日云谷训练营、杭图《汉密尔顿》欣赏撞时段。",
       "map": {
         "poiId": "B023B1EF8H",
@@ -254,12 +360,16 @@
           "https://m.weibo.cn/2/detail/5367276086760165"
         ],
         [
+          "大麦：项目入口，晚场购票待核",
+          "https://detail.damai.cn/item.htm?id=1097327132711"
+        ],
+        [
           "节目资料：曲目与主创",
           "https://huodong.com/event/detail/gewiuj"
         ]
       ],
       "status": "active",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "images": [],
       "imageNote": "暂无已核实的小红书配图。"
     },
@@ -315,10 +425,10 @@
       "dateEnd": "2026-12-01",
       "venue": "杭州剧院",
       "address": "武林广场29号，地铁武林广场站E口",
-      "subtitle": "12/1 周二 19:30 · 购票／赠票抽选",
+      "subtitle": "12/1 周二 19:30 · 浙里票务",
       "schedule": "演出：2026/12/01 19:30。开票：2026/11/25 09:00。均为北京时间。",
       "price": "公开正文未列票档金额，余量未知。",
-      "booking": "常规购票：节目单内「浙里票务」。另可在 11/30 12:00（北京时间）前登录潮新闻 App，在赠票原文评论想看的剧种和原因；抽 10 人、每人 2 张。截止后仅看常规购票。",
+      "booking": "常规购票见节目单内「浙里票务」，实时余票未知。11/30 赠票抽选已截止。",
       "summary": "浙江六市九种地方戏同台，每种演一折，可听甬剧、新昌调腔、台州乱弹；节目间有剧种介绍。 看宁海平调《小宴》时，可以留意吕布头上两根翎子怎样用动作传情。",
       "map": {
         "poiId": "B023B1EF8H",
@@ -4136,7 +4246,7 @@
       "address": "西湖区杭州植物园；精品菊集中在玉泉鱼跃鱼乐园长廊、晴空细雨池、古珍珠泉畔；入口和园内具体路线待核",
       "price": "本届单次入园票价及是否另收展览费用未知。2026年公园年卡政策列杭州植物园为适用公园（不含夜游），不据此承诺本届所有项目免费。",
       "booking": "首次开票时间、单次购票/预约原页与当前预约要求未知；出发前核对杭州植物园官方公告。年卡按本人有效卡及当日规则使用，未代购票或预约。",
-      "status": "active",
+      "status": "archived",
       "checkedAt": "2026-11-04",
       "summary": "11/3现场报道确认第六届长三角菊花精品展暨杭州第十二届菊花艺术展开幕，持续至11/30。主会场杭州植物园玉泉鱼跃展示1500余盆精品菊，全园散布14组菊艺小品；报道的9万余盆、700余品种是主分会场合计，不作为植物园单馆数量。",
       "imageNote": "原报道有现场实拍，未取得转载授权；请从来源原页查看，不以示意图冒充现场。",
@@ -4153,7 +4263,8 @@
           "高德搜索：杭州植物园玉泉鱼跃（精确入口未定点）",
           "https://www.amap.com/search?query=%E6%9D%AD%E5%B7%9E%E6%A4%8D%E7%89%A9%E5%9B%AD%20%E7%8E%89%E6%B3%89%E9%B1%BC%E8%B7%83"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-01"
     },
     {
       "id": "zhejiang-henan-csl-huanglong-20261108",
@@ -5847,7 +5958,50 @@
     {"id":"zju-art-museum-wumen","checkedAt":"2026-10-18","kind":"展览","area":"西湖区","title":"盛世修典：\"中国历代绘画大系\"成果展·吴门四家专题展","subtitle":"浙大艺博官网当前展讯；与梅花知己同馆不同展厅。","dateStart":"2026-07-15","dateEnd":null,"schedule":"周二至周日 09:00–17:00 · 16:30 停止入馆","venue":"浙江大学艺术与考古博物馆（紫金港）","address":"余杭塘路866号 · 展厅四","price":"免费","booking":"预约信息待官网进一步核验","status":"active","images":[{"src":"./images/zju-wumen-official.jpg","source":"https://zjumaa.zju.edu.cn/_s186/main.psp","caption":"吴门四家专题展海报 · 浙江大学艺术与考古博物馆官方"}],"sources":[["浙大艺博官方展讯","https://zjumaa.zju.edu.cn/_s186/main.psp"]],"map":{"poiId":"B0FFKZ2KRA","url":"https://www.amap.com/place/B0FFKZ2KRA","checkedAt":"2026-10-17"}},
     {"id":"zhejiang-natural-seashells","checkedAt":"2026-10-26","kind":"展览","area":"拱墅区","title":"沧海遗贝","subtitle":"浙江自然博物院公告：展期原定至12月2日，调整为10月25日闭展；10月25日当天正常开放。","dateStart":"2026-09-03","dateEnd":"2026-10-25","schedule":"展期已于 10/25 结束","venue":"浙江自然博物院","address":"西湖文化广场6号 · 一楼临展B","price":"费用以馆方当日规则为准（未取得本特展明确收费说明）","booking":"展期已结束；场馆当日规则以馆方公告为准","status":"archived","summary":"馆方公告明确调整为 10/25 闭展；归档的是本特展，不表示博物院日常闭馆。","images":[{"src":"./images/seashells-official-poster.jpg","source":"https://www.zmnh.com/web/findImgs?id=28834&page=1&limit=20","caption":"沧海遗贝展览海报 · 浙江自然博物院官方"},{"src":"./images/seashells-official-hall-1.jpg","source":"https://www.zmnh.com/web/findImgs?id=28834&page=1&limit=20","caption":"沧海遗贝展厅现场 1 · 浙江自然博物院官方"},{"src":"./images/seashells-official-hall-2.jpg","source":"https://www.zmnh.com/web/findImgs?id=28834&page=1&limit=20","caption":"沧海遗贝展厅现场 2 · 浙江自然博物院官方"},{"src":"./images/seashells-official-hall-3.jpg","source":"https://www.zmnh.com/web/findImgs?id=28834&page=1&limit=20","caption":"沧海遗贝展厅现场 3 · 浙江自然博物院官方"}],"sources":[["浙江自然博物院展期调整公告","https://www.zmnh.com/news/news_info.html?category=14&id=28864&infotype=9"],["浙江自然博物院预约公告","https://www.zmnh.com/news/news_info.html?category=14&id=28830&infotype=9"],["浙江自然博物院官方展图","https://www.zmnh.com/web/findImgs?id=28834&page=1&limit=20"],["iCity 展讯","https://art.icity.ly/events/e2wivc0"]],"map":{"poiId":"B023B15DKJ","url":"https://www.amap.com/place/B023B15DKJ","checkedAt":"2026-10-17"}},
     {"id":"zhejiang-museum-jinshi-shuhua-8","checkedAt":"2026-10-26","kind":"展览","area":"西湖区","title":"金石书画第八期","subtitle":"iCity 展讯：浙博之江书画厅限期展，10月25日前可看。","dateStart":"2026-08-15","dateEnd":"2026-10-25","schedule":"展期已于 10/25 结束","venue":"浙江省博物馆（之江馆区）","address":"之江文化中心 · 四楼书画厅C","price":"免费（iCity 展讯）","booking":"展期已结束；馆方入馆规则请以当日公告为准","status":"archived","summary":"归档的是 10 月 25 日截止的限期展，不表示浙江省博物馆日常闭馆。","imageNote":"已读 iCity 详情；其图片不获授权嵌入，官方图待核。","sources":[["iCity 展讯","https://art.icity.ly/events/3sbal6m"]],"map":{"poiId":"B0I15SU50Z","url":"https://www.amap.com/place/B0I15SU50Z","checkedAt":"2026-10-17"}},
-    {"id":"china-tea-museum-fengwu-changxin","checkedAt":"2026-10-18","kind":"展览","area":"西湖区","title":"风物长新","subtitle":"iCity 展讯：中国茶博双峰馆临展，至11月30日。","dateStart":"2026-07-17","dateEnd":"2026-11-30","schedule":"开放时间以场馆当日公告为准","venue":"中国茶叶博物馆（双峰馆区）","address":"龙井路88号 · 临展厅","price":"免费（iCity 展讯）","booking":"预约信息待核","status":"active","images":[{"src":"./images/fengwu-changxin-official.jpg","source":"https://www.teamuseum.cn/mobile/information/tempDetail.htm?id=8436","caption":"风物长新展览海报 · 中国茶叶博物馆官方"}],"sources":[["中国茶叶博物馆官方展讯","https://www.teamuseum.cn/mobile/information/tempDetail.htm?id=8436"],["iCity 展讯","https://art.icity.ly/events/4rscg2x"]],"map":{"poiId":"B023B13PFT","url":"https://www.amap.com/place/B023B13PFT","location":[120.120532,30.232381],"checkedAt":"2026-10-18","note":"高德 Web Service POI：中国茶叶博物馆（双峰馆区，龙井路88号）"}},
+    {
+      "id": "china-tea-museum-fengwu-changxin",
+      "checkedAt": "2026-10-18",
+      "kind": "展览",
+      "area": "西湖区",
+      "title": "风物长新",
+      "subtitle": "iCity 展讯：中国茶博双峰馆临展，至11月30日。",
+      "dateStart": "2026-07-17",
+      "dateEnd": "2026-11-30",
+      "schedule": "开放时间以场馆当日公告为准",
+      "venue": "中国茶叶博物馆（双峰馆区）",
+      "address": "龙井路88号 · 临展厅",
+      "price": "免费（iCity 展讯）",
+      "booking": "预约信息待核",
+      "status": "archived",
+      "images": [
+        {
+          "src": "./images/fengwu-changxin-official.jpg",
+          "source": "https://www.teamuseum.cn/mobile/information/tempDetail.htm?id=8436",
+          "caption": "风物长新展览海报 · 中国茶叶博物馆官方"
+        }
+      ],
+      "sources": [
+        [
+          "中国茶叶博物馆官方展讯",
+          "https://www.teamuseum.cn/mobile/information/tempDetail.htm?id=8436"
+        ],
+        [
+          "iCity 展讯",
+          "https://art.icity.ly/events/4rscg2x"
+        ]
+      ],
+      "map": {
+        "poiId": "B023B13PFT",
+        "url": "https://www.amap.com/place/B023B13PFT",
+        "location": [
+          120.120532,
+          30.232381
+        ],
+        "checkedAt": "2026-10-18",
+        "note": "高德 Web Service POI：中国茶叶博物馆（双峰馆区，龙井路88号）"
+      },
+      "archivedAt": "2026-12-01"
+    },
     {"id":"design-museum-montage","checkedAt":"2026-10-22","kind":"展览","area":"西湖区","title":"蒙太奇","subtitle":"iCity 展讯：国际设计博物馆 0–4 厅，10月20日截止。","dateStart":"2026-04-10","dateEnd":"2026-10-20","schedule":"展期已于 10/20 结束","venue":"中国国际设计博物馆","address":"象山路352号 · 0–4厅","price":"免费，但需入馆门票（iCity 展讯）","booking":"展期已结束；入馆规则待场馆当日确认","status":"archived","summary":"展期至 10 月 20 日，现已结束；归档保留已核场馆与来源记录，不表示场馆日常闭馆。","imageNote":"已读 iCity 详情；其图片不获授权嵌入，官方图待核。","sources":[["iCity 展讯","https://art.icity.ly/events/xo5u03k"]],"map":{"poiId":"B0FFHG8EPA","url":"https://www.amap.com/place/B0FFHG8EPA","location":[120.080129,30.152022],"checkedAt":"2026-10-18","note":"高德 Web Service POI：中国美术学院象山校区中国国际设计博物馆（象山路352号）"}},
     {"id":"zhejiang-museum-gushan-timin","checkedAt":"2026-10-18","kind":"展览","area":"西湖区","title":"梯旻初志","subtitle":"iCity 展讯：浙博孤山主楼长期展。","dateStart":"2025-07-25","dateEnd":"2031-08-30","schedule":"开放与停入以当日馆方公告为准","venue":"浙江省博物馆（孤山馆区）","address":"孤山路25号 · 主楼一层","price":"免费（iCity 展讯）","booking":"需身份证（iCity 展讯；官方预约页待核）","status":"active","imageNote":"已读 iCity 详情；其图片不获授权嵌入，官方图待核。","sources":[["iCity 展讯","https://art.icity.ly/events/ipaflke"]],"map":{"poiId":"B023B06XVX","url":"https://www.amap.com/place/B023B06XVX","location":[120.143778,30.251243],"checkedAt":"2026-10-18","note":"高德 Web Service POI：浙江省博物馆（孤山馆区，孤山路25号）"}},
     {"id":"zju-art-museum-zhizhi-shangxiang","checkedAt":"2026-10-17","kind":"展览","area":"西湖区","title":"制器尚象","subtitle":"iCity 常设展；浙大艺博展厅一。","schedule":"开放与预约以当日馆方公告为准","venue":"浙江大学艺术与考古博物馆（紫金港）","address":"余杭塘路866号 · 展厅一","price":"免费（iCity 展讯）","booking":"暑期需预约（iCity 展讯；当前规则待核）","status":"permanent","imageNote":"已读 iCity 详情；其图片不获授权嵌入，官方图待核。","sources":[["iCity 常设展","https://art.icity.ly/events/kdxnbhz"]],"map":{"poiId":"B0FFKZ2KRA","url":"https://www.amap.com/place/B0FFKZ2KRA","checkedAt":"2026-10-17"}},
