@@ -1,6 +1,24 @@
 {
   "schemaVersion": 1,
   "items": {
+    "kongdi-liangzhu-20261206": {
+      "status": "not_found",
+      "reason": "按本场活动名、地点与日期检索公开索引，未发现可核实的同场小红书原图；官方或主办方信息只用于核对活动。",
+      "checkedAt": "2026-12-02",
+      "sources": [
+        "https://www.douban.com/event/38193653/"
+      ]
+    },
+    "hangzhou-library-lianhuanhua-20261202-11": {
+      "status": "not_found",
+      "reason": "按本场活动名、地点与日期检索公开索引，未发现可核实的同场小红书原图；官方或主办方信息只用于核对活动。",
+      "checkedAt": "2026-12-02",
+      "sources": [
+        "https://www.zjhzlib.cn/hdyghz/8286.htm",
+        "https://www.zjhzlib.cn/dzfwkgsj.htm",
+        "https://www.zjhzlib.cn/dzfwjtzn.htm"
+      ]
+    },
     "hangzhou-philharmonic-tchaikovsky-20261206": {"status":"not_found","reason":"公开搜索节目名、独奏家和日期，未找到可核实的小红书同场原图；不以售票图或旧演出图替代。","checkedAt":"2026-12-01","sources":["https://detail.damai.cn/item.htm?id=1094319812703"]},
     "hangzhou-library-bald-mountain-20261206": {"status":"not_found","reason":"公开以杭图、曲名、活动日期检索，未找到可核实的小红书同场原图。","checkedAt":"2026-12-01","sources":["https://www.zjhzlib.cn/hdyghz/8286.htm"]},
     "style-kaleidoscope-spring-small-town-20261209": {"status":"unreviewed","reason":"确认排片，尚未核小红书该场原图，不复用其他影院或场次图。","checkedAt":"2026-12-01","sources":[]},

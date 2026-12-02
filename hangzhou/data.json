@@ -12,7 +12,9 @@
       "hzcac-mamianqun-20261120-20270321",
       "silk-textile-conservation-20261121",
       "hangzhou-philharmonic-tchaikovsky-20261206",
-      "hangzhou-library-bald-mountain-20261206"
+      "hangzhou-library-bald-mountain-20261206",
+      "kongdi-liangzhu-20261206",
+      "hangzhou-library-lianhuanhua-20261202-11"
     ],
     "priorWeekendXhsIds": [
       "zjam-zhangshijian-centenary-20261101-21",
@@ -52,7 +54,7 @@
     ],
     "city": "杭州",
     "timezone": "Asia/Shanghai",
-    "checkedAt": "2026-12-01",
+    "checkedAt": "2026-12-02",
     "weekLabel": "本周 · 11月30日–12月6日",
     "weather": {
       "checkedAt": "2026-12-01 核查（北京时间）",
@@ -77,6 +79,78 @@
     }
   },
   "items": [
+    {
+      "id": "kongdi-liangzhu-20261206",
+      "title": "良渚大屋顶｜李颖迪《空地》分享会",
+      "kind": "体验",
+      "area": "余杭区",
+      "dateStart": "2026-12-06",
+      "dateEnd": "2026-12-06",
+      "venue": "良渚文化艺术中心·大屋顶书馆",
+      "address": "余杭区良渚文化艺术中心",
+      "subtitle": "周日 15:00 · 免费扫码报名",
+      "schedule": "2026/12/06 周日 15:00–17:00（北京时间）。",
+      "price": "免费。",
+      "booking": "按主办方原页提示扫码报名；未核报名表与余位。",
+      "summary": "李颖迪、漫画创作者拟泥 nini 和编辑周劼婷聊长大、失去，以及如何借写作和画画重建生活。可和玉鸟集串游。",
+      "sources": [
+        [
+          "新经典：活动与报名",
+          "https://www.douban.com/event/38193653/"
+        ]
+      ],
+      "status": "active",
+      "checkedAt": "2026-12-02",
+      "images": [],
+      "imageNote": "暂无已核实的小红书配图。",
+      "map": {
+        "poiId": "B0FFIV6TS5",
+        "url": "https://www.amap.com/place/B0FFIV6TS5",
+        "location": [
+          120.032332,
+          30.365095
+        ],
+        "checkedAt": "2026-12-02"
+      }
+    },
+    {
+      "id": "hangzhou-library-lianhuanhua-20261202-11",
+      "title": "杭图生活主题分馆｜连环画文献展",
+      "kind": "展览",
+      "area": "上城区",
+      "dateStart": "2026-12-02",
+      "dateEnd": "2026-12-11",
+      "venue": "杭州图书馆生活主题分馆一楼大厅",
+      "address": "上城区浣纱路 254 号",
+      "subtitle": "龙翔桥 · 无需报名",
+      "schedule": "2026/12/02–12/11，分馆一楼周二至周日 09:00–21:00（北京时间），周一闭馆。",
+      "price": "馆方月表未列票价。",
+      "booking": "馆方列无需报名。",
+      "summary": "从连环画看几代人的童年阅读。就在龙翔桥旁，适合湖边散步后顺路看，不必为它单独跑一趟。",
+      "sources": [
+        [
+          "杭州图书馆：12 月官方活动表",
+          "https://www.zjhzlib.cn/hdyghz/8286.htm"
+        ],
+        [
+          "杭州图书馆：开馆时间",
+          "https://www.zjhzlib.cn/dzfwkgsj.htm"
+        ],
+        [
+          "杭州图书馆：交通指南",
+          "https://www.zjhzlib.cn/dzfwjtzn.htm"
+        ]
+      ],
+      "status": "active",
+      "checkedAt": "2026-12-02",
+      "images": [],
+      "imageNote": "暂无已核实的小红书配图。",
+      "map": {
+        "poiId": "B023B00819",
+        "url": "https://www.amap.com/place/B023B00819",
+        "checkedAt": "2026-12-02"
+      }
+    },
     {
       "id": "hangzhou-philharmonic-tchaikovsky-20261206",
       "title": "杭州爱乐｜张国勇演绎柴可夫斯基",
@@ -256,12 +330,12 @@
       "title": "风格万相｜嘉里中心经典电影",
       "kind": "演出",
       "area": "拱墅区",
-      "dateStart": "2026-12-01",
+      "dateStart": "2026-12-05",
       "dateEnd": "2026-12-06",
       "venue": "百美汇影城（LUXE 嘉里中心店）6号厅",
       "address": "延安路385号，嘉里中心3号楼4层",
       "subtitle": "周日 13:30《我的舅舅》4K",
-      "schedule": "12/5 周六 15:10–16:41《野草莓》4K；17:00–18:31 侯孝贤《在那河畔青草青》。12/6 周日 13:30–15:27《我的舅舅》4K。15:50–18:48 同厅放映《狗镇》4K。12/1 周二 19:30–21:24《太太万岁》4K。均为北京时间。",
+      "schedule": "12/5 周六 15:10–16:41《野草莓》4K；17:00–18:31 侯孝贤《在那河畔青草青》。12/6 周日 13:30–15:27《我的舅舅》4K。15:50–18:48 同厅放映《狗镇》4K。均为北京时间。",
       "price": "猫眼排片可见，票价与实时余座未核。",
       "booking": "在猫眼选嘉里中心店及对应场次；首次开票时间、退改未核。",
       "summary": "周日看雅克·塔蒂怎么拿一座满是自动装置的房子开玩笑。周六《野草莓》与《万川归海》午场撞时，可以改选 17:00 的侯孝贤。",
@@ -280,7 +354,7 @@
         ]
       ],
       "status": "active",
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-02",
       "images": [],
       "imageNote": "暂无已核实的小红书配图。",
       "map": {
@@ -452,10 +526,11 @@
           "https://tidenews.com.cn/news.html?id=3625576"
         ]
       ],
-      "status": "active",
+      "status": "archived",
       "checkedAt": "2026-11-29",
       "images": [],
-      "imageNote": "暂无已核实的小红书配图。"
+      "imageNote": "暂无已核实的小红书配图。",
+      "archivedAt": "2026-12-02"
     },
     {
       "status": "active",
