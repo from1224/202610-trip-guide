@@ -4,7 +4,7 @@
       "style-kaleidoscope-kerry-hangzhou-20261205-06",
       "hangzhou-wanchuanguihai-20261205",
       "hangzhou-library-hamilton-20261205",
-      "cloud-valley-ai-game-workshop-20261205",
+      "cloud-valley-wuying-agent-salon-20261205",
       "southern-song-kiln-two-exhibitions-20261126",
       "qingyin-street-ginkgo-hangzhou-20261130",
       "guozhuang-huajian-moyun-20261119",
@@ -14,7 +14,8 @@
       "hangzhou-philharmonic-tchaikovsky-20261206",
       "hangzhou-library-bald-mountain-20261206",
       "kongdi-liangzhu-20261206",
-      "hangzhou-library-lianhuanhua-20261202-11"
+      "hangzhou-library-lianhuanhua-20261202-11",
+      "victory-theater-kunqu-yishengyidan-20261206"
     ],
     "priorWeekendXhsIds": [
       "zjam-zhangshijian-centenary-20261101-21",
@@ -54,10 +55,10 @@
     ],
     "city": "杭州",
     "timezone": "Asia/Shanghai",
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-03",
     "weekLabel": "本周 · 11月30日–12月6日",
     "weather": {
-      "checkedAt": "2026-12-01 核查（北京时间）",
+      "checkedAt": "2026-12-03 核查（北京时间）",
       "validThrough": "2026-12-06",
       "source": "https://www.nmc.cn/publish/forecast/AZJ/hangzhou.html?ad_check=1",
       "days": [
@@ -65,20 +66,126 @@
           "date": "2026-12-05",
           "label": "周六 12/5",
           "condition": "晴转多云",
-          "low": 18,
-          "high": 28
+          "low": 17,
+          "high": 27
         },
         {
           "date": "2026-12-06",
           "label": "周日 12/6",
           "condition": "小雨，临近再核",
-          "low": 16,
+          "low": 17,
           "high": 27
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "cloud-valley-wuying-agent-salon-20261205",
+      "kind": "体验",
+      "area": "西湖区",
+      "title": "云谷｜无影 Agent 开发者沙龙",
+      "dateStart": "2026-12-05",
+      "dateEnd": "2026-12-05",
+      "venue": "阿里巴巴云谷园区·访客中心225",
+      "address": "西湖区灯彩街1008号",
+      "subtitle": "周六 14:00 · 扫码报名",
+      "schedule": "2026/12/05 周六 14:00–17:00（北京时间）。",
+      "price": "费用未核实。",
+      "booking": "主办方海报扫码报名。报名截止时刻的时区及剩余名额未核。",
+      "summary": "聊 Agent 如何在云端运行、跨应用操作和保留运行上下文。与上午在云谷中心的高校 AI 游戏集训营不是同一场。",
+      "map": {
+        "poiId": "B0IAYCVGZ8",
+        "url": "https://www.amap.com/place/B0IAYCVGZ8",
+        "checkedAt": "2026-12-03"
+      },
+      "sources": [
+        [
+          "魔搭活动原页 · 报名海报",
+          "https://www.modelscope.cn/events/446/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D?from=list"
+        ]
+      ],
+      "status": "active",
+      "checkedAt": "2026-12-03",
+      "images": [],
+      "imageNote": "暂无已核实的小红书配图。"
+    },
+    {
+      "id": "victory-theater-kunqu-yishengyidan-20261206",
+      "kind": "演出",
+      "area": "上城区",
+      "title": "浙江胜利剧院｜昆曲《一生一旦》",
+      "dateStart": "2026-12-06",
+      "dateEnd": "2026-12-06",
+      "venue": "浙江胜利剧院",
+      "address": "上城区延安路279号",
+      "subtitle": "周日 19:30 · 需购票",
+      "schedule": "演出：2026/12/06 周日 19:30（北京时间）。",
+      "price": "票面 ¥80–320；余票未知。",
+      "booking": "需购票；首开时间和实时余票未核实。",
+      "summary": "浙江昆剧团青年演员王恒涛、吴心怡演四出折子戏，包括《白蛇传·断桥》和《牡丹亭·寻梦》。",
+      "map": {
+        "poiId": "B023B04E8V",
+        "url": "https://www.amap.com/place/B023B04E8V",
+        "checkedAt": "2026-12-03"
+      },
+      "sources": [
+        [
+          "大麦购票入口 · 销售状态未核",
+          "https://detail.damai.cn/item.htm?id=1096263206415"
+        ],
+        [
+          "节目与票面价格",
+          "https://huodong.com/event/detail/wmzszu"
+        ],
+        [
+          "时刻交叉核对",
+          "https://qianpiaotong.cn/mobile/Product/69389.shtml"
+        ]
+      ],
+      "status": "active",
+      "checkedAt": "2026-12-03",
+      "images": [],
+      "imageNote": "暂无已核实的小红书配图。"
+    },
+    {
+      "id": "hangzhou-yue-opera-70th-redstar-20261215-17",
+      "kind": "演出",
+      "area": "上城区",
+      "title": "杭州越剧院70周年｜红星剧院三场",
+      "dateStart": "2026-12-15",
+      "dateEnd": "2026-12-17",
+      "venue": "杭州演艺·红星剧院",
+      "address": "上城区建国南路280号，近城站",
+      "subtitle": "12/15–17 · 统一票价 ¥70",
+      "schedule": "2026/12/15《五女拜寿》、12/16《梁山伯与祝英台》、12/17《盘夫索夫》；具体开演时刻未核实。",
+      "price": "各场座位统一票面 ¥70；余票未知。",
+      "booking": "杭州日报 12/02 已确认开票；具体首开时刻未公布，余票未核。",
+      "summary": "第一次看越剧可先选 12/16 的《梁祝》，不同代演员分场接演；想看老派唱腔可选《盘夫索夫》。",
+      "map": {
+        "poiId": "B023B03PDY",
+        "url": "https://www.amap.com/place/B023B03PDY",
+        "checkedAt": "2026-12-03"
+      },
+      "sources": [
+        [
+          "杭州日报 · 三场节目与开票报道",
+          "https://hznews.hangzhou.com.cn/wenti/content/2026-12/02/content_9379439.htm"
+        ],
+        [
+          "《梁祝》票务入口",
+          "https://huodong.com/event/detail/rpcvzy"
+        ],
+        [
+          "《盘夫索夫》票务入口",
+          "https://huodong.com/event/detail/uihman"
+        ]
+      ],
+      "status": "active",
+      "checkedAt": "2026-12-03",
+      "images": [],
+      "imageNote": "暂无已核实的小红书配图。"
+    },
     {
       "id": "kongdi-liangzhu-20261206",
       "title": "良渚大屋顶｜李颖迪《空地》分享会",
@@ -810,7 +917,7 @@
       ],
       "archivedAt": "2026-11-29"
     },
-    {"id": "hangzhou-low-carbon-west-lake-art-20261118-1202", "kind": "展览", "area": "滨江区", "title": "画说西湖·美丽杭州", "dateStart": "2026-11-18", "dateEnd": "2026-12-02", "venue": "中国杭州低碳科技馆", "address": "江汉路1888号。地铁6号线江汉路站 B/C 口，馆方估计步行约13分钟。", "subtitle": "免费 · 11国艺术家的西湖题材作品", "schedule": "2026/11/18–12/02；周三至周日 09:15–16:30，周一、周二闭馆。", "price": "展览免费。", "booking": "馆方个人入口说明：持实体身份证、市民卡等有效证件安检入馆；团队需预约。", "status": "active", "checkedAt": "2026-11-24", "summary": "馆方11/23发布展讯：展出国画、书法、油画、版画和水彩等130件作品。适合滨江江边散步时顺路安排。", "exhibitionType": "艺术", "imageNote": "暂无已核实的小红书配图。", "map": {"poiId": "B023B1944R", "url": "https://www.amap.com/place/B023B1944R"}, "sources": [["馆方11/23展讯：展期、内容及免费开放", "https://www.dtkjg.org.cn/en/bgdt/6757.html"], ["馆方开放与交通", "https://www.dtkjg.org.cn/kfsj.html"], ["馆方个人入馆说明", "https://www.dtkjg.org.cn/index"], ["高德准确点位", "https://www.amap.com/place/B023B1944R"]]},
+    {"id": "hangzhou-low-carbon-west-lake-art-20261118-1202", "kind": "展览", "area": "滨江区", "title": "画说西湖·美丽杭州", "dateStart": "2026-11-18", "dateEnd": "2026-12-02", "venue": "中国杭州低碳科技馆", "address": "江汉路1888号。地铁6号线江汉路站 B/C 口，馆方估计步行约13分钟。", "subtitle": "免费 · 11国艺术家的西湖题材作品", "schedule": "2026/11/18–12/02；周三至周日 09:15–16:30，周一、周二闭馆。", "price": "展览免费。", "booking": "馆方个人入口说明：持实体身份证、市民卡等有效证件安检入馆；团队需预约。", "status": "archived", "archivedAt": "2026-12-03", "checkedAt": "2026-11-24", "summary": "馆方11/23发布展讯：展出国画、书法、油画、版画和水彩等130件作品。适合滨江江边散步时顺路安排。", "exhibitionType": "艺术", "imageNote": "暂无已核实的小红书配图。", "map": {"poiId": "B023B1944R", "url": "https://www.amap.com/place/B023B1944R"}, "sources": [["馆方11/23展讯：展期、内容及免费开放", "https://www.dtkjg.org.cn/en/bgdt/6757.html"], ["馆方开放与交通", "https://www.dtkjg.org.cn/kfsj.html"], ["馆方个人入馆说明", "https://www.dtkjg.org.cn/index"], ["高德准确点位", "https://www.amap.com/place/B023B1944R"]]},
     {
       "id": "qiantang-bay-mural-exchange-20261020-1128",
       "kind": "展览",

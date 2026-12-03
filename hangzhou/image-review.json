@@ -1,6 +1,30 @@
 {
   "schemaVersion": 1,
   "items": {
+    "cloud-valley-wuying-agent-salon-20261205": {
+      "status": "not_found",
+      "reason": "按活动名、地点和日期查公开小红书索引，未找到可核实的同场配图；活动页海报不作替图。",
+      "checkedAt": "2026-12-03",
+      "sources": [
+        "https://www.modelscope.cn/events/446/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D?from=list"
+      ]
+    },
+    "victory-theater-kunqu-yishengyidan-20261206": {
+      "status": "not_found",
+      "reason": "按活动名、地点和日期查公开小红书索引，未找到可核实的同场配图；活动页海报不作替图。",
+      "checkedAt": "2026-12-03",
+      "sources": [
+        "https://detail.damai.cn/item.htm?id=1096263206415"
+      ]
+    },
+    "hangzhou-yue-opera-70th-redstar-20261215-17": {
+      "status": "not_found",
+      "reason": "按活动名、地点和日期查公开小红书索引，未找到可核实的同场配图；活动页海报不作替图。",
+      "checkedAt": "2026-12-03",
+      "sources": [
+        "https://hznews.hangzhou.com.cn/wenti/content/2026-12/02/content_9379439.htm"
+      ]
+    },
     "kongdi-liangzhu-20261206": {
       "status": "not_found",
       "reason": "按本场活动名、地点与日期检索公开索引，未发现可核实的同场小红书原图；官方或主办方信息只用于核对活动。",
