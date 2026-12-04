@@ -15,7 +15,8 @@
       "hangzhou-library-bald-mountain-20261206",
       "kongdi-liangzhu-20261206",
       "hangzhou-library-lianhuanhua-20261202-11",
-      "victory-theater-kunqu-yishengyidan-20261206"
+      "victory-theater-kunqu-yishengyidan-20261206",
+      "hangzhou-shadow-puppetry-nezha-20261205"
     ],
     "priorWeekendXhsIds": [
       "zjam-zhangshijian-centenary-20261101-21",
@@ -55,26 +56,26 @@
     ],
     "city": "杭州",
     "timezone": "Asia/Shanghai",
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-04",
     "weekLabel": "本周 · 11月30日–12月6日",
     "weather": {
-      "checkedAt": "2026-12-03 核查（北京时间）",
+      "checkedAt": "2026-12-04 核查（北京时间）",
       "validThrough": "2026-12-06",
-      "source": "https://www.nmc.cn/publish/forecast/AZJ/hangzhou.html?ad_check=1",
+      "source": "https://www.nmc.cn/publish/forecast/AZJ/hangzhou.html",
       "days": [
         {
           "date": "2026-12-05",
           "label": "周六 12/5",
-          "condition": "晴转多云",
-          "low": 17,
-          "high": 27
+          "condition": "小雨转晴",
+          "low": 19,
+          "high": 28
         },
         {
           "date": "2026-12-06",
           "label": "周日 12/6",
-          "condition": "小雨，临近再核",
-          "low": 17,
-          "high": 27
+          "condition": "小雨",
+          "low": 18,
+          "high": 29
         }
       ]
     }
@@ -194,7 +195,7 @@
       "dateStart": "2026-12-06",
       "dateEnd": "2026-12-06",
       "venue": "良渚文化艺术中心·大屋顶书馆",
-      "address": "余杭区良渚文化艺术中心",
+      "address": "良渚文化艺术中心内；地铁2号线良渚站 B/D 换 389 路（七贤郡中方向），良渚文化村东下车。",
       "subtitle": "周日 15:00 · 免费扫码报名",
       "schedule": "2026/12/06 周日 15:00–17:00（北京时间）。",
       "price": "免费。",
@@ -204,10 +205,18 @@
         [
           "新经典：活动与报名",
           "https://www.douban.com/event/38193653/"
+        ],
+        [
+          "高德｜良渚文化村东公交站",
+          "https://ditu.amap.com/place/BV11073540"
+        ],
+        [
+          "389 路区间｜站序与方向",
+          "https://www.modiauto.com.cn/cx/bus_94412.html"
         ]
       ],
       "status": "active",
-      "checkedAt": "2026-12-02",
+      "checkedAt": "2026-12-04",
       "images": [],
       "imageNote": "暂无已核实的小红书配图。",
       "map": {
@@ -390,14 +399,15 @@
           "https://www.dpm.org.cn/topic/move_south/index.html"
         ]
       ],
-      "status": "active",
+      "status": "archived",
       "checkedAt": "2026-11-30",
       "images": [],
       "imageNote": "暂无已核实的小红书配图。",
       "map": {
         "poiId": "B023B03DMD",
         "url": "https://www.amap.com/place/B023B03DMD"
-      }
+      },
+      "archivedAt": "2026-12-04"
     },
     {
       "id": "qingyin-street-ginkgo-hangzhou-20261130",
@@ -520,13 +530,13 @@
       "area": "拱墅区",
       "dateStart": "2026-12-05",
       "dateEnd": "2026-12-05",
-      "venue": "杭州剧院",
+      "venue": "杭州剧院·小剧场",
       "address": "武林广场29号，地铁武林广场站E口",
       "subtitle": "12/5 周六 · 午场 ¥100 起",
       "schedule": "2026/12/05 午场 14:30–15:50；浙江文旅另公布 19:00 晚场。均为北京时间。",
       "price": "午场票档 ¥100/180/280/380，实时余票未知；晚场票价未核。",
       "booking": "午场见秀动，首次开票时间未核，票售出一般不退；19:00 已公告，大麦项目晚场及余票待核。",
-      "summary": "《白苎》《苏幕遮》等从唐宋古曲重新编创，可以听古谱怎样变成今天的舞台音乐。午场与同日云谷训练营、杭图《汉密尔顿》欣赏撞时段。",
+      "summary": "《白苎》《苏幕遮》等从唐宋古曲重新编创，可以听古谱怎样变成今天的舞台音乐。午场与同日无影 Agent 沙龙、杭图《汉密尔顿》欣赏撞时段。",
       "map": {
         "poiId": "B023B1EF8H",
         "url": "https://www.amap.com/place/B023B1EF8H"
@@ -550,7 +560,7 @@
         ]
       ],
       "status": "active",
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-04",
       "images": [],
       "imageNote": "暂无已核实的小红书配图。"
     },
@@ -723,7 +733,7 @@
     },
     {
       "status": "active",
-      "checkedAt": "2026-11-27",
+      "checkedAt": "2026-12-04",
       "images": [],
       "imageNote": "暂无已核实的小红书配图。",
       "id": "hangzhou-library-hamilton-20261205",
@@ -734,7 +744,7 @@
       "dateEnd": "2026-12-05",
       "venue": "杭州图书馆（市民中心）二楼 HIFI 室二",
       "address": "上城区市民中心 J 座二楼",
-      "subtitle": "下周六 · 无需报名 · 非现场演出",
+      "subtitle": "周六 14:00 · 无需报名 · 非现场演出",
       "schedule": "2026/12/05（周六）14:00 开始（北京时间）；结束时间未公布。",
       "price": "费用未公布",
       "booking": "无需报名，现场席位未知。",
@@ -7021,6 +7031,39 @@
         ]
       ],
       "note": "图片：未取得可用于本页的展陈图片；精确冠军楼高德地点待核。"
+    },
+    {
+      "id": "hangzhou-shadow-puppetry-nezha-20261205",
+      "title": "非遗皮影《哪吒闹海：龙火重生》",
+      "kind": "演出",
+      "area": "上城区",
+      "dateStart": "2026-12-05",
+      "dateEnd": "2026-12-05",
+      "venue": "杭州大剧院·音乐厅",
+      "address": "新业路39号，地铁市民中心站 L 口",
+      "subtitle": "周六 15:00 · 先核余票",
+      "schedule": "演出：2026/12/05 周六 15:00（北京时间），约 70 分钟。",
+      "price": "公开票务页列 ¥80–280 票面；余票未知。",
+      "booking": "首次开票与实时余票未核；购票入口见来源，低价档不等于仍有票。",
+      "summary": "传统皮影和多媒体光影结合。与同天下午古乐及云谷沙龙撞时段。",
+      "sources": [
+        [
+          "活动页：场次、票档与大麦跳转",
+          "https://huodong.com/event/detail/zmbvkl"
+        ],
+        [
+          "购票通：场地和演出时间",
+          "https://goupiaotong.com.cn/mobile/Product/66648.shtml"
+        ]
+      ],
+      "status": "active",
+      "checkedAt": "2026-12-04",
+      "images": [],
+      "imageNote": "暂无已核实的小红书配图。",
+      "map": {
+        "poiId": "B023B03DMD",
+        "url": "https://www.amap.com/place/B023B03DMD"
+      }
     }
   ],
   "foodItems": [

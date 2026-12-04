@@ -1,6 +1,14 @@
 {
   "schemaVersion": 1,
   "items": {
+    "hangzhou-shadow-puppetry-nezha-20261205": {
+      "status": "not_found",
+      "reason": "用剧名、场馆、日期查公开小红书索引，未找到可核实的同场图，不以票务海报替代。",
+      "checkedAt": "2026-12-04",
+      "sources": [
+        "https://huodong.com/event/detail/zmbvkl"
+      ]
+    },
     "cloud-valley-wuying-agent-salon-20261205": {
       "status": "not_found",
       "reason": "按活动名、地点和日期查公开小红书索引，未找到可核实的同场配图；活动页海报不作替图。",
