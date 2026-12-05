@@ -16,7 +16,10 @@
       "kongdi-liangzhu-20261206",
       "hangzhou-library-lianhuanhua-20261202-11",
       "victory-theater-kunqu-yishengyidan-20261206",
-      "hangzhou-shadow-puppetry-nezha-20261205"
+      "hangzhou-shadow-puppetry-nezha-20261205",
+      "song-history-xiaofeng-mingyuan-20261205",
+      "tang-poetry-yuejian-west-lake-20261205",
+      "zjam-wang-yiya-20261128-1211"
     ],
     "priorWeekendXhsIds": [
       "zjam-zhangshijian-centenary-20261101-21",
@@ -56,31 +59,132 @@
     ],
     "city": "杭州",
     "timezone": "Asia/Shanghai",
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-05",
     "weekLabel": "本周 · 11月30日–12月6日",
     "weather": {
-      "checkedAt": "2026-12-04 核查（北京时间）",
+      "checkedAt": "2026-12-05 核查（北京时间）",
       "validThrough": "2026-12-06",
-      "source": "https://www.nmc.cn/publish/forecast/AZJ/hangzhou.html",
+      "source": "https://m.nmc.cn/publish/forecast/AZJ/hangzhou.html",
       "days": [
         {
           "date": "2026-12-05",
           "label": "周六 12/5",
-          "condition": "小雨转晴",
-          "low": 19,
-          "high": 28
+          "condition": "晴",
+          "low": 18,
+          "high": 27
         },
         {
           "date": "2026-12-06",
           "label": "周日 12/6",
           "condition": "小雨",
-          "low": 18,
-          "high": 29
+          "low": 17,
+          "high": 28
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "song-history-xiaofeng-mingyuan-20261205",
+      "kind": "体验",
+      "area": "西湖区",
+      "title": "晓风·明远BOOK｜《大宋之变》对谈",
+      "dateStart": "2026-12-05",
+      "dateEnd": "2026-12-05",
+      "venue": "晓风·明远BOOK",
+      "address": "体育场路533号弥陀寺公园内北侧 · 地铁2/3号线武林门",
+      "subtitle": "周六 15:00 · 扫码预约",
+      "schedule": "2026/12/05 周六 15:00–17:00（北京时间）。",
+      "price": "费用未公布。",
+      "booking": "主办方原文「参与方式」扫码预约，余位未核。",
+      "summary": "赵冬梅从司马光与王安石变法讲北宋变局，郑嘉励从宋元考古切入；姚永辉主持。",
+      "map": {
+        "poiId": "B0FFH151QO",
+        "url": "https://www.amap.com/place/B0FFH151QO",
+        "checkedAt": "2026-12-05"
+      },
+      "sources": [
+        [
+          "钱报读书会 · 预约二维码",
+          "https://tidenews.com.cn/news.html?id=3632706"
+        ],
+        [
+          "广西师大出版社 · 活动预告",
+          "https://weibo.com/2/detail/5372120383361618"
+        ]
+      ],
+      "status": "active",
+      "checkedAt": "2026-12-05",
+      "images": [],
+      "imageNote": "暂无已核实的小红书配图。"
+    },
+    {
+      "id": "tang-poetry-yuejian-west-lake-20261205",
+      "kind": "体验",
+      "area": "西湖区",
+      "title": "阅见西湖｜勒克莱齐奥与董强谈《唐诗之路》",
+      "dateStart": "2026-12-05",
+      "dateEnd": "2026-12-05",
+      "venue": "阅见西湖一楼中庭",
+      "address": "曙光路184号 · 阅见西湖一楼中庭",
+      "subtitle": "周六 16:00 · 入场待核",
+      "schedule": "2026/12/05 周六 16:00 开始（北京时间）；结束时间未公布。",
+      "price": "费用未知。",
+      "booking": "预约方式和余位未核；不作免预约备选。",
+      "summary": "诺奖得主勒克莱齐奥和董强聊法国读者怎样读唐诗。与《大宋之变》时段重叠，二选一。",
+      "sources": [
+        [
+          "澎湃新闻 · 讲座原页",
+          "https://www.thepaper.cn/newsDetail_forward_34617005"
+        ],
+        [
+          "高德搜索 · 阅见西湖",
+          "https://www.amap.com/search?query=%E9%98%85%E8%A7%81%E8%A5%BF%E6%B9%96&city=330100"
+        ]
+      ],
+      "status": "active",
+      "checkedAt": "2026-12-05",
+      "images": [],
+      "imageNote": "暂无已核实的小红书配图。"
+    },
+    {
+      "id": "zjam-wang-yiya-20261128-1211",
+      "kind": "展览",
+      "area": "西湖区",
+      "title": "浙江美术馆｜《长生》王依雅作品展",
+      "dateStart": "2026-11-28",
+      "dateEnd": "2026-12-11",
+      "venue": "浙江美术馆11、12号展厅",
+      "address": "南山路138号 · 浙江美术馆11、12号展厅",
+      "subtitle": "周末可看 · 个人免预约",
+      "schedule": "展期 2026/11/28–12/11；通常周二至周日 09:00–17:00，16:30 停止入馆，周一闭馆。",
+      "price": "馆方常规免费；未见本展另收费。",
+      "booking": "个人免预约，带有效身份证件核验。",
+      "summary": "50余件当代作品，从皇后冠、仕女到花卉和山水；适合雨天慢慢看。",
+      "map": {
+        "poiId": "B023B0BMJ6",
+        "url": "https://www.amap.com/place/B023B0BMJ6",
+        "checkedAt": "2026-12-05"
+      },
+      "sources": [
+        [
+          "浙江美术馆 · 展览原页",
+          "https://www.zjam.org.cn/Site/Exbition/ExbitionDetail.aspx?etid=2921&type=1"
+        ],
+        [
+          "浙江美术馆 · 参观须知",
+          "https://www.zjam.org.cn/Site/news/intro/notice.shtml"
+        ],
+        [
+          "个人预约说明",
+          "https://ws.taoart.com/carPlate/index.htm"
+        ]
+      ],
+      "status": "active",
+      "checkedAt": "2026-12-05",
+      "images": [],
+      "imageNote": "暂无已核实的小红书配图。"
+    },
     {
       "id": "cloud-valley-wuying-agent-salon-20261205",
       "kind": "体验",

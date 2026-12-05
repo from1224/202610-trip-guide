@@ -1,6 +1,28 @@
 {
   "schemaVersion": 1,
   "items": {
+    "song-history-xiaofeng-mingyuan-20261205": {
+      "status": "not_found",
+      "reason": "按书店及活动地点搜索公开小红书索引，未取得可核实原图；报道图不作替图。",
+      "checkedAt": "2026-12-05",
+      "sources": [
+        "https://tidenews.com.cn/news.html?id=3632706"
+      ]
+    },
+    "tang-poetry-yuejian-west-lake-20261205": {
+      "status": "not_found",
+      "reason": "按书店及活动地点搜索公开小红书索引，未取得可核实原图；报道图不作替图。",
+      "checkedAt": "2026-12-05",
+      "sources": [
+        "https://www.thepaper.cn/newsDetail_forward_34617005"
+      ]
+    },
+    "zjam-wang-yiya-20261128-1211": {
+      "status": "unreviewed",
+      "reason": "已核展览事实，尚未核对同展小红书原图。",
+      "checkedAt": "2026-12-05",
+      "sources": []
+    },
     "hangzhou-shadow-puppetry-nezha-20261205": {
       "status": "not_found",
       "reason": "用剧名、场馆、日期查公开小红书索引，未找到可核实的同场图，不以票务海报替代。",
