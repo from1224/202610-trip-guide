@@ -73,29 +73,190 @@
         "https://www.zjhzlib.cn/dzfwjtzn.htm"
       ]
     },
-    "hangzhou-philharmonic-tchaikovsky-20261206": {"status":"not_found","reason":"公开搜索节目名、独奏家和日期，未找到可核实的小红书同场原图；不以售票图或旧演出图替代。","checkedAt":"2026-12-01","sources":["https://detail.damai.cn/item.htm?id=1094319812703"]},
-    "hangzhou-library-bald-mountain-20261206": {"status":"not_found","reason":"公开以杭图、曲名、活动日期检索，未找到可核实的小红书同场原图。","checkedAt":"2026-12-01","sources":["https://www.zjhzlib.cn/hdyghz/8286.htm"]},
-    "style-kaleidoscope-spring-small-town-20261209": {"status":"unreviewed","reason":"确认排片，尚未核小红书该场原图，不复用其他影院或场次图。","checkedAt":"2026-12-01","sources":[]},
-    "nanqian-opera-hangzhou-20261202-03": {"status": "not_found", "reason": "按剧名、杭州场、演出日期公开检索，未找到可核实的小红书同场图；不以购票海报替代。", "checkedAt": "2026-11-30", "sources": ["https://www.goupiaotong.com.cn/Product/67586.shtml", "https://detail.damai.cn/item.htm?id=1090543202985", "https://www.dpm.org.cn/topic/move_south/index.html"]},
-    "qingyin-street-ginkgo-hangzhou-20261130": {"status": "not_found", "reason": "以清吟街及 11 月底叶况检索，未找到可核实的当期小红书原图；记者照片仅供叶况佐证。", "checkedAt": "2026-11-30", "sources": ["https://zjnews.zjol.com.cn/yc/qmt/202611/t20261129_32056464.shtml", "https://www.hzzx.gov.cn/zxyw/content/2026-11/16/content_9372169.htm", "https://ditu.amap.com/place/BV11197171"]},
-    "style-kaleidoscope-kerry-hangzhou-20261205-06": {"status": "not_found", "reason": "以影展、影院、场次公开检索，未找到可核实的小红书原图；不复用西湖文化广场旧场素材。", "checkedAt": "2026-11-30", "sources": ["https://www.maoyan.com/cinema/16309", "https://www.chinafilm.gov.cn/xwzx/hyzx/202611/t20261102_1015397.html", "https://www.criterion.com/films/650-mon-oncle"]},
-    "waytoagi-ai-jam-hangzhou-20261129": {"status": "unreviewed", "reason": "本轮只核活动、地点及参与信息，未在小红书原帖逐张核验；不展示非小红书图片。", "checkedAt": "2026-11-29", "sources": []},
-    "hangzhou-wanchuanguihai-20261205": {"status": "unreviewed", "reason": "本轮只核活动、地点及参与信息，未在小红书原帖逐张核验；不展示非小红书图片。", "checkedAt": "2026-11-29", "sources": []},
-    "fenghuangshan-ci-hangzhou-20261128-29": {"status":"unreviewed","reason":"公开活动来源已核，尚未核对可用的小红书原图。","checkedAt":"2026-11-28","sources":["https://www.maoyan.com/cinema/16309"]},
-    "southern-song-kiln-two-exhibitions-20261126": {"status":"unreviewed","reason":"公开活动来源已核，尚未核对可用的小红书原图。","checkedAt":"2026-11-28","sources":["https://hznews.hangzhou.com.cn/wenti/content/2026-11/27/content_9377268.htm"]},
-    "zheli-youxi-rare-opera-hangzhou-20261201": {"status":"unreviewed","reason":"公开活动来源已核，尚未核对可用的小红书原图。","checkedAt":"2026-11-28","sources":["https://tidenews.com.cn/news.html?id=3624544"]},
-    "silk-textile-conservation-20261121": {"status":"not_found","reason":"公开索引按展名查找未找到同场小红书原图；不以 iMuseum 图替代。","checkedAt":"2026-11-27","sources":["https://art.icity.ly/events/8oo3mlm"]},
-    "cloud-valley-ai-game-workshop-20261205": {"status":"unreviewed","reason":"官方活动信息已核，尚未逐张核对小红书原图。","checkedAt":"2026-11-27","sources":["https://modelscope.cn/events/440/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D?from=list"]},
-    "hangzhou-library-hamilton-20261205": {"status":"unreviewed","reason":"官方活动信息已核，尚未逐张核对小红书原图。","checkedAt":"2026-11-27","sources":["https://www.zjhzlib.cn/hdyghz/8286.htm"]},
-    "haichuang-book-fair-story-ai-20261128": {"status": "unreviewed", "reason": "公开展讯或节目已核，尚未逐张核对同场小红书图片。", "checkedAt": "2026-11-26", "sources": ["https://tidenews.com.cn/news.html?from_channel=5d8b4d25cf8dfd0001a4143c&id=3623044&top_id=3623053"]},
-    "danube-hungarian-heritage-20260930-1129": {"status": "unreviewed", "reason": "公开展讯或节目已核，尚未逐张核对同场小红书图片。", "checkedAt": "2026-11-26", "sources": ["https://zjnews.zjol.com.cn/yc/qmt/202610/t20261001_31945748.shtml"]},
-    "hangzhou-low-carbon-west-lake-art-20261118-1202": {"status": "unreviewed", "reason": "活动事实已核，尚未独立寻找或核对同场小红书图片。", "checkedAt": "2026-11-24", "sources": ["https://www.dtkjg.org.cn/en/bgdt/6757.html"]},
-    "qiantang-bay-mural-exchange-20261020-1128": {"status": "unreviewed", "reason": "活动事实已核，尚未独立寻找或核对同场小红书图片。", "checkedAt": "2026-11-24", "sources": ["https://tidenews.com.cn/tmh_news.html?id=6b0026842897a00001993b14"]},
-    "hzcac-mamianqun-20261120-20270321": {"status": "unreviewed", "reason": "事实来源已记录，尚无已核定小红书原图", "checkedAt": "2026-11-23", "sources": ["https://ori.hangzhou.com.cn/ornews/content/2026-11/20/content_9374590.htm"]},
-    "cncf-kcd-hangzhou-20261128": {"status": "unreviewed", "reason": "事实来源已记录，尚无已核定小红书原图", "checkedAt": "2026-11-23", "sources": ["https://community2.cncf.io/events/details/cncf-kcd-hangzhou-presents-kcd-hangzhou-2026/"]},
-    "zhejiang-museum-endless-pursuit-20261120": {"status": "unreviewed", "reason": "展讯可核，尚无已核定小红书原图", "checkedAt": "2026-11-23", "sources": ["https://ori.hangzhou.com.cn/ornews/content/2026-11/20/content_9374692.htm"]},
-    "guozhuang-huajian-moyun-20261119": {"status": "unreviewed", "reason": "展讯可核，尚无已核定小红书原图", "checkedAt": "2026-11-23", "sources": ["https://ori.hangzhou.com.cn/ornews/content/2026-11/20/content_9374673.htm"]},
-    "bjiff-tiantan-hangzhou-20261128-29": {"status": "unreviewed", "reason": "票务与展映可核，尚无已核定小红书原图", "checkedAt": "2026-11-23", "sources": ["https://m.weibo.cn/2/detail/5367312337339437"]},
+    "hangzhou-philharmonic-tchaikovsky-20261206": {
+      "status": "not_found",
+      "reason": "公开搜索节目名、独奏家和日期，未找到可核实的小红书同场原图；不以售票图或旧演出图替代。",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        "https://detail.damai.cn/item.htm?id=1094319812703"
+      ]
+    },
+    "hangzhou-library-bald-mountain-20261206": {
+      "status": "not_found",
+      "reason": "公开以杭图、曲名、活动日期检索，未找到可核实的小红书同场原图。",
+      "checkedAt": "2026-12-01",
+      "sources": [
+        "https://www.zjhzlib.cn/hdyghz/8286.htm"
+      ]
+    },
+    "style-kaleidoscope-spring-small-town-20261209": {
+      "status": "unreviewed",
+      "reason": "确认排片，尚未核小红书该场原图，不复用其他影院或场次图。",
+      "checkedAt": "2026-12-01",
+      "sources": []
+    },
+    "nanqian-opera-hangzhou-20261202-03": {
+      "status": "not_found",
+      "reason": "按剧名、杭州场、演出日期公开检索，未找到可核实的小红书同场图；不以购票海报替代。",
+      "checkedAt": "2026-11-30",
+      "sources": [
+        "https://www.goupiaotong.com.cn/Product/67586.shtml",
+        "https://detail.damai.cn/item.htm?id=1090543202985",
+        "https://www.dpm.org.cn/topic/move_south/index.html"
+      ]
+    },
+    "qingyin-street-ginkgo-hangzhou-20261130": {
+      "status": "not_found",
+      "reason": "以清吟街及 11 月底叶况检索，未找到可核实的当期小红书原图；记者照片仅供叶况佐证。",
+      "checkedAt": "2026-11-30",
+      "sources": [
+        "https://zjnews.zjol.com.cn/yc/qmt/202611/t20261129_32056464.shtml",
+        "https://www.hzzx.gov.cn/zxyw/content/2026-11/16/content_9372169.htm",
+        "https://ditu.amap.com/place/BV11197171"
+      ]
+    },
+    "style-kaleidoscope-kerry-hangzhou-20261205-06": {
+      "status": "not_found",
+      "reason": "以影展、影院、场次公开检索，未找到可核实的小红书原图；不复用西湖文化广场旧场素材。",
+      "checkedAt": "2026-11-30",
+      "sources": [
+        "https://www.maoyan.com/cinema/16309",
+        "https://www.chinafilm.gov.cn/xwzx/hyzx/202611/t20261102_1015397.html",
+        "https://www.criterion.com/films/650-mon-oncle"
+      ]
+    },
+    "waytoagi-ai-jam-hangzhou-20261129": {
+      "status": "unreviewed",
+      "reason": "本轮只核活动、地点及参与信息，未在小红书原帖逐张核验；不展示非小红书图片。",
+      "checkedAt": "2026-11-29",
+      "sources": []
+    },
+    "hangzhou-wanchuanguihai-20261205": {
+      "status": "unreviewed",
+      "reason": "本轮只核活动、地点及参与信息，未在小红书原帖逐张核验；不展示非小红书图片。",
+      "checkedAt": "2026-11-29",
+      "sources": []
+    },
+    "fenghuangshan-ci-hangzhou-20261128-29": {
+      "status": "unreviewed",
+      "reason": "公开活动来源已核，尚未核对可用的小红书原图。",
+      "checkedAt": "2026-11-28",
+      "sources": [
+        "https://www.maoyan.com/cinema/16309"
+      ]
+    },
+    "southern-song-kiln-two-exhibitions-20261126": {
+      "status": "unreviewed",
+      "reason": "公开活动来源已核，尚未核对可用的小红书原图。",
+      "checkedAt": "2026-11-28",
+      "sources": [
+        "https://hznews.hangzhou.com.cn/wenti/content/2026-11/27/content_9377268.htm"
+      ]
+    },
+    "zheli-youxi-rare-opera-hangzhou-20261201": {
+      "status": "unreviewed",
+      "reason": "公开活动来源已核，尚未核对可用的小红书原图。",
+      "checkedAt": "2026-11-28",
+      "sources": [
+        "https://tidenews.com.cn/news.html?id=3624544"
+      ]
+    },
+    "silk-textile-conservation-20261121": {
+      "status": "not_found",
+      "reason": "公开索引按展名查找未找到同场小红书原图；不以 iMuseum 图替代。",
+      "checkedAt": "2026-11-27",
+      "sources": [
+        "https://art.icity.ly/events/8oo3mlm"
+      ]
+    },
+    "cloud-valley-ai-game-workshop-20261205": {
+      "status": "unreviewed",
+      "reason": "官方活动信息已核，尚未逐张核对小红书原图。",
+      "checkedAt": "2026-11-27",
+      "sources": [
+        "https://modelscope.cn/events/440/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D?from=list"
+      ]
+    },
+    "hangzhou-library-hamilton-20261205": {
+      "status": "unreviewed",
+      "reason": "官方活动信息已核，尚未逐张核对小红书原图。",
+      "checkedAt": "2026-11-27",
+      "sources": [
+        "https://www.zjhzlib.cn/hdyghz/8286.htm"
+      ]
+    },
+    "haichuang-book-fair-story-ai-20261128": {
+      "status": "unreviewed",
+      "reason": "公开展讯或节目已核，尚未逐张核对同场小红书图片。",
+      "checkedAt": "2026-11-26",
+      "sources": [
+        "https://tidenews.com.cn/news.html?from_channel=5d8b4d25cf8dfd0001a4143c&id=3623044&top_id=3623053"
+      ]
+    },
+    "danube-hungarian-heritage-20260930-1129": {
+      "status": "unreviewed",
+      "reason": "公开展讯或节目已核，尚未逐张核对同场小红书图片。",
+      "checkedAt": "2026-11-26",
+      "sources": [
+        "https://zjnews.zjol.com.cn/yc/qmt/202610/t20261001_31945748.shtml"
+      ]
+    },
+    "hangzhou-low-carbon-west-lake-art-20261118-1202": {
+      "status": "unreviewed",
+      "reason": "活动事实已核，尚未独立寻找或核对同场小红书图片。",
+      "checkedAt": "2026-11-24",
+      "sources": [
+        "https://www.dtkjg.org.cn/en/bgdt/6757.html"
+      ]
+    },
+    "qiantang-bay-mural-exchange-20261020-1128": {
+      "status": "unreviewed",
+      "reason": "活动事实已核，尚未独立寻找或核对同场小红书图片。",
+      "checkedAt": "2026-11-24",
+      "sources": [
+        "https://tidenews.com.cn/tmh_news.html?id=6b0026842897a00001993b14"
+      ]
+    },
+    "hzcac-mamianqun-20261120-20270321": {
+      "status": "unreviewed",
+      "reason": "事实来源已记录，尚无已核定小红书原图",
+      "checkedAt": "2026-11-23",
+      "sources": [
+        "https://ori.hangzhou.com.cn/ornews/content/2026-11/20/content_9374590.htm"
+      ]
+    },
+    "cncf-kcd-hangzhou-20261128": {
+      "status": "unreviewed",
+      "reason": "事实来源已记录，尚无已核定小红书原图",
+      "checkedAt": "2026-11-23",
+      "sources": [
+        "https://community2.cncf.io/events/details/cncf-kcd-hangzhou-presents-kcd-hangzhou-2026/"
+      ]
+    },
+    "zhejiang-museum-endless-pursuit-20261120": {
+      "status": "unreviewed",
+      "reason": "展讯可核，尚无已核定小红书原图",
+      "checkedAt": "2026-11-23",
+      "sources": [
+        "https://ori.hangzhou.com.cn/ornews/content/2026-11/20/content_9374692.htm"
+      ]
+    },
+    "guozhuang-huajian-moyun-20261119": {
+      "status": "unreviewed",
+      "reason": "展讯可核，尚无已核定小红书原图",
+      "checkedAt": "2026-11-23",
+      "sources": [
+        "https://ori.hangzhou.com.cn/ornews/content/2026-11/20/content_9374673.htm"
+      ]
+    },
+    "bjiff-tiantan-hangzhou-20261128-29": {
+      "status": "unreviewed",
+      "reason": "票务与展映可核，尚无已核定小红书原图",
+      "checkedAt": "2026-11-23",
+      "sources": [
+        "https://m.weibo.cn/2/detail/5367312337339437"
+      ]
+    },
     "hangzhou-confucius-temple-book-market-20261121-22": {
       "status": "ready",
       "reason": "11/21 逐张目视核对与小红书原帖同场，2 张原图已获本 Guide 用途确认并备妥；未独立核实开放许可；待线上核验。",
@@ -108,7 +269,7 @@
         "当期原帖共4图": "采用第1、2张当期物料；第3、4张有可辨认访客或疑似未成年人，未采用。"
       }
     },
-      "style-kaleidoscope-hangzhou-20261121-22": {
+    "style-kaleidoscope-hangzhou-20261121-22": {
       "status": "ready",
       "reason": "11/21 逐张目视核对与小红书原帖同场，4 张原图已获本 Guide 用途确认并备妥；未独立核实开放许可；待线上核验。",
       "checkedAt": "2026-11-21",
@@ -120,7 +281,7 @@
         "AlienHao原帖共6图": "采用第2、3、5、6张；第5为恢复取得的主题票夹设计图；第1张总片单与第3张信息重复、第4张同人图未用。"
       }
     },
-      "hangzhou-historic-industries-expo-20261120-22": {
+    "hangzhou-historic-industries-expo-20261120-22": {
       "status": "ready",
       "reason": "11/21 逐张目视核对与小红书原帖同场，16 张原图已获本 Guide 用途确认并备妥；未独立核实开放许可；待线上核验。",
       "checkedAt": "2026-11-21",
@@ -132,9 +293,31 @@
         "颗颗原帖已发布组": "第1–10、13–18张为同场照片并已取得稳定文件；第11张戏剧服饰展位已目视但资产清单两次无项，仍无稳定文件；第12张可见个体健康评估详情，无法核实为匿名演示，未转载。"
       }
     },
-      "zhejiang-museum-taipingnian-phase2-20261125": {"status":"ready","reason":"留存的潮新闻宣传图是历史参考，不能作为本周小红书配图；公开搜索没有找到可核对的同一二期原图。","checkedAt":"2026-11-25","sources":["https://tidenews.com.cn/news.html?id=3615267"]},
-    "aiplay-72h-hangzhou-open-day-20261129": {"status":"unusable","reason":"LinkLike 小红书原帖未能打开核图；不以报名页海报替代。","checkedAt":"2026-11-25","sources":["https://www.xiaohongshu.com/explore/6af2ef7b000000002a024881","https://www.huodongxing.com/event/9887549891000"]},
-    "seeconf-ant-hangzhou-20261128": {"status":"not_found","reason":"公开搜索未找到能核对的本届小红书原图，不使用会务站图片替代。","checkedAt":"2026-11-25","sources":["https://seeconf.antgroup.com/"]},
+    "zhejiang-museum-taipingnian-phase2-20261125": {
+      "status": "ready",
+      "reason": "留存的潮新闻宣传图是历史参考，不能作为本周小红书配图；公开搜索没有找到可核对的同一二期原图。",
+      "checkedAt": "2026-11-25",
+      "sources": [
+        "https://tidenews.com.cn/news.html?id=3615267"
+      ]
+    },
+    "aiplay-72h-hangzhou-open-day-20261129": {
+      "status": "unusable",
+      "reason": "LinkLike 小红书原帖未能打开核图；不以报名页海报替代。",
+      "checkedAt": "2026-11-25",
+      "sources": [
+        "https://www.xiaohongshu.com/explore/6af2ef7b000000002a024881",
+        "https://www.huodongxing.com/event/9887549891000"
+      ]
+    },
+    "seeconf-ant-hangzhou-20261128": {
+      "status": "not_found",
+      "reason": "公开搜索未找到能核对的本届小红书原图，不使用会务站图片替代。",
+      "checkedAt": "2026-11-25",
+      "sources": [
+        "https://seeconf.antgroup.com/"
+      ]
+    },
     "festival-german-cinema-hangzhou-20261114-23": {
       "status": "ready",
       "reason": "11/21 逐张目视核对与小红书原帖同场，11 张原图已获本 Guide 用途确认并备妥；未独立核实开放许可；待线上核验。",
@@ -515,6 +698,18 @@
       "sources": [
         "https://www.goupiaotong.com.cn/Product/68706.shtml"
       ]
+    },
+    "hangzhou-xiaofeng-fushui-penicillin-20261206": {
+      "status": "unreviewed",
+      "reason": "仅核实活动来源，本轮未核验小红书原图。",
+      "checkedAt": "2026-12-06",
+      "sources": []
+    },
+    "hangzhou-museum-buda-pest-20261211-20270315": {
+      "status": "unreviewed",
+      "reason": "仅核实活动来源，本轮未核验小红书原图。",
+      "checkedAt": "2026-12-06",
+      "sources": []
     }
   }
 }

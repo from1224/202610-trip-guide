@@ -2,9 +2,6 @@
   "meta": {
     "weekendSelection": [
       "style-kaleidoscope-kerry-hangzhou-20261205-06",
-      "hangzhou-wanchuanguihai-20261205",
-      "hangzhou-library-hamilton-20261205",
-      "cloud-valley-wuying-agent-salon-20261205",
       "southern-song-kiln-two-exhibitions-20261126",
       "qingyin-street-ginkgo-hangzhou-20261130",
       "guozhuang-huajian-moyun-20261119",
@@ -16,10 +13,8 @@
       "kongdi-liangzhu-20261206",
       "hangzhou-library-lianhuanhua-20261202-11",
       "victory-theater-kunqu-yishengyidan-20261206",
-      "hangzhou-shadow-puppetry-nezha-20261205",
-      "song-history-xiaofeng-mingyuan-20261205",
-      "tang-poetry-yuejian-west-lake-20261205",
-      "zjam-wang-yiya-20261128-1211"
+      "zjam-wang-yiya-20261128-1211",
+      "hangzhou-xiaofeng-fushui-penicillin-20261206"
     ],
     "priorWeekendXhsIds": [
       "zjam-zhangshijian-centenary-20261101-21",
@@ -59,7 +54,7 @@
     ],
     "city": "杭州",
     "timezone": "Asia/Shanghai",
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2026-12-06",
     "weekLabel": "本周 · 11月30日–12月6日",
     "weather": {
       "checkedAt": "2026-12-05 核查（北京时间）",
@@ -84,6 +79,65 @@
     }
   },
   "items": [
+    {
+      "id": "hangzhou-museum-buda-pest-20261211-20270315",
+      "kind": "展览",
+      "area": "上城区",
+      "title": "杭州博物馆｜《布达与佩斯》",
+      "dateStart": "2026-12-11",
+      "dateEnd": "2027-03-15",
+      "venue": "杭州博物馆南馆二楼临展厅",
+      "address": "粮道山18号 · 南馆二楼临展厅",
+      "subtitle": "12/11 开展 · 入场规则待核",
+      "schedule": "展期 2026/12/11–2027/03/15；开幕具体时刻未公布。",
+      "price": "展览预告未公布费用。",
+      "booking": "展览预告未公布本展入场细则；可关注「杭州博物馆」公众号。",
+      "summary": "从展品认识多瑙河两岸的布达与佩斯。馆方预告已公布部分重点展品。",
+      "map": {
+        "poiId": "B023B014F0",
+        "url": "https://www.amap.com/place/B023B014F0",
+        "checkedAt": "2026-12-06"
+      },
+      "sources": [
+        [
+          "杭州博物馆 · 展览预告",
+          "https://weibo.com/2/detail/5372123033897141"
+        ]
+      ],
+      "status": "active",
+      "checkedAt": "2026-12-06",
+      "images": [],
+      "imageNote": "暂无已核实的小红书配图。"
+    },
+    {
+      "id": "hangzhou-xiaofeng-fushui-penicillin-20261206",
+      "kind": "体验",
+      "area": "西湖区",
+      "title": "晓风书屋｜《符水与盘尼西林》分享会",
+      "dateStart": "2026-12-06",
+      "dateEnd": "2026-12-06",
+      "venue": "晓风书屋·茶书空间",
+      "address": "学院路77号 · 黄龙国际中心G座北侧附楼1",
+      "subtitle": "周日 15:00 · 入场待核",
+      "schedule": "2026/12/06 周日 15:00–17:00（北京时间）。",
+      "price": "费用未核。",
+      "booking": "报名方式和余位未核。",
+      "summary": "吴晓璐、杨舒蕙、郭三圻从战时重庆的一个病例出发，聊普通人当年如何选择求医。",
+      "sources": [
+        [
+          "广西师大出版社 · 活动预告",
+          "https://weibo.com/2/detail/5372120383361618"
+        ],
+        [
+          "澎湃 · 时间与地址",
+          "https://www.thepaper.cn/newsDetail_forward_34617005"
+        ]
+      ],
+      "status": "active",
+      "checkedAt": "2026-12-06",
+      "images": [],
+      "imageNote": "暂无已核实的小红书配图。"
+    },
     {
       "id": "song-history-xiaofeng-mingyuan-20261205",
       "kind": "体验",
@@ -113,10 +167,11 @@
           "https://weibo.com/2/detail/5372120383361618"
         ]
       ],
-      "status": "active",
+      "status": "archived",
       "checkedAt": "2026-12-05",
       "images": [],
-      "imageNote": "暂无已核实的小红书配图。"
+      "imageNote": "暂无已核实的小红书配图。",
+      "archivedAt": "2026-12-06"
     },
     {
       "id": "tang-poetry-yuejian-west-lake-20261205",
@@ -142,10 +197,11 @@
           "https://www.amap.com/search?query=%E9%98%85%E8%A7%81%E8%A5%BF%E6%B9%96&city=330100"
         ]
       ],
-      "status": "active",
+      "status": "archived",
       "checkedAt": "2026-12-05",
       "images": [],
-      "imageNote": "暂无已核实的小红书配图。"
+      "imageNote": "暂无已核实的小红书配图。",
+      "archivedAt": "2026-12-06"
     },
     {
       "id": "zjam-wang-yiya-20261128-1211",
@@ -210,10 +266,11 @@
           "https://www.modelscope.cn/events/446/%E6%B4%BB%E5%8A%A8%E4%BB%8B%E7%BB%8D?from=list"
         ]
       ],
-      "status": "active",
+      "status": "archived",
       "checkedAt": "2026-12-03",
       "images": [],
-      "imageNote": "暂无已核实的小红书配图。"
+      "imageNote": "暂无已核实的小红书配图。",
+      "archivedAt": "2026-12-06"
     },
     {
       "id": "victory-theater-kunqu-yishengyidan-20261206",
@@ -663,10 +720,11 @@
           "https://huodong.com/event/detail/gewiuj"
         ]
       ],
-      "status": "active",
+      "status": "archived",
       "checkedAt": "2026-12-04",
       "images": [],
-      "imageNote": "暂无已核实的小红书配图。"
+      "imageNote": "暂无已核实的小红书配图。",
+      "archivedAt": "2026-12-06"
     },
     {
       "id": "fenghuangshan-ci-hangzhou-20261128-29",
@@ -797,7 +855,7 @@
       ]
     },
     {
-      "status": "active",
+      "status": "archived",
       "checkedAt": "2026-11-27",
       "images": [],
       "imageNote": "暂无已核实的小红书配图。",
@@ -833,10 +891,11 @@
           "报名表（开放状态待核）",
           "https://fm.alibaba-inc.com/nu/agora?activityId=113007&s=AD"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-06"
     },
     {
-      "status": "active",
+      "status": "archived",
       "checkedAt": "2026-12-04",
       "images": [],
       "imageNote": "暂无已核实的小红书配图。",
@@ -867,7 +926,8 @@
           "杭州图书馆官方 12 月排期",
           "https://www.zjhzlib.cn/hdyghz/8286.htm"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-06"
     },
     {
       "id": "haichuang-book-fair-story-ai-20261128",
@@ -7160,14 +7220,15 @@
           "https://goupiaotong.com.cn/mobile/Product/66648.shtml"
         ]
       ],
-      "status": "active",
+      "status": "archived",
       "checkedAt": "2026-12-04",
       "images": [],
       "imageNote": "暂无已核实的小红书配图。",
       "map": {
         "poiId": "B023B03DMD",
         "url": "https://www.amap.com/place/B023B03DMD"
-      }
+      },
+      "archivedAt": "2026-12-06"
     }
   ],
   "foodItems": [
