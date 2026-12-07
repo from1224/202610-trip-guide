@@ -1,20 +1,14 @@
 {
   "meta": {
     "weekendSelection": [
-      "style-kaleidoscope-kerry-hangzhou-20261205-06",
+      "hangzhou-museum-buda-pest-20261211-20270315",
+      "xixi-listen-reeds-20261107-1213",
+      "hangzhou-library-vinyl-20261212",
+      "hangzhou-library-guqin-20261212",
       "southern-song-kiln-two-exhibitions-20261126",
-      "qingyin-street-ginkgo-hangzhou-20261130",
-      "guozhuang-huajian-moyun-20261119",
-      "zhejiang-museum-endless-pursuit-20261120",
       "hzcac-mamianqun-20261120-20270321",
-      "silk-textile-conservation-20261121",
-      "hangzhou-philharmonic-tchaikovsky-20261206",
-      "hangzhou-library-bald-mountain-20261206",
-      "kongdi-liangzhu-20261206",
-      "hangzhou-library-lianhuanhua-20261202-11",
-      "victory-theater-kunqu-yishengyidan-20261206",
-      "zjam-wang-yiya-20261128-1211",
-      "hangzhou-xiaofeng-fushui-penicillin-20261206"
+      "bwf-world-tour-finals-hangzhou-20261209-13",
+      "jianlai-concert-hangzhou-20261211-12"
     ],
     "priorWeekendXhsIds": [
       "zjam-zhangshijian-centenary-20261101-21",
@@ -54,31 +48,124 @@
     ],
     "city": "杭州",
     "timezone": "Asia/Shanghai",
-    "checkedAt": "2026-12-06",
-    "weekLabel": "本周 · 11月30日–12月6日",
+    "checkedAt": "2026-12-07",
+    "weekLabel": "本周 · 12月7日–12月13日",
     "weather": {
-      "checkedAt": "2026-12-05 核查（北京时间）",
-      "validThrough": "2026-12-06",
-      "source": "https://m.nmc.cn/publish/forecast/AZJ/hangzhou.html",
+      "checkedAt": "2026-12-07 核查（北京时间，提前预报）",
+      "validThrough": "2026-12-13",
+      "source": "https://www.weather.com.cn/textFC/zhejiang.shtml",
       "days": [
         {
-          "date": "2026-12-05",
-          "label": "周六 12/5",
-          "condition": "晴",
-          "low": 18,
-          "high": 27
+          "date": "2026-12-12",
+          "label": "周六 12/12",
+          "condition": "多云转小雨",
+          "low": 7,
+          "high": 9
         },
         {
-          "date": "2026-12-06",
-          "label": "周日 12/6",
-          "condition": "小雨",
-          "low": 17,
-          "high": 28
+          "date": "2026-12-13",
+          "label": "周日 12/13",
+          "condition": "中雨",
+          "low": 6,
+          "high": 12
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "hangzhou-library-guqin-20261212",
+      "kind": "体验",
+      "area": "上城区",
+      "title": "杭图｜古琴新声 · 线下第六期",
+      "dateStart": "2026-12-12",
+      "dateEnd": "2026-12-12",
+      "venue": "杭州图书馆 · 读者交流区1",
+      "address": "解放东路18号 · 市民中心 J 座",
+      "subtitle": "周六 14:00 · 公众号报名",
+      "schedule": "2026/12/12 周六 14:00 开始（北京时间），与黑胶同时间。",
+      "price": "月表未注明费用。",
+      "booking": "「杭州图书馆」微信公众号报名；余位未核。",
+      "summary": "市民古琴艺术讲堂；和同一栋楼的黑胶欣赏二选一。",
+      "map": {
+        "poiId": "B023B0BN0M",
+        "url": "https://www.amap.com/place/B023B0BN0M",
+        "checkedAt": "2026-12-07"
+      },
+      "sources": [
+        [
+          "杭州图书馆 · 12 月活动表",
+          "https://www.zjhzlib.cn/hdyghz/8286.htm"
+        ]
+      ],
+      "checkedAt": "2026-12-07",
+      "status": "active",
+      "images": [],
+      "imageNote": "暂无已核实的小红书配图。"
+    },
+    {
+      "id": "hangzhou-library-vinyl-20261212",
+      "kind": "体验",
+      "area": "上城区",
+      "title": "杭图｜闻音知乐 · 黑胶唱片欣赏",
+      "dateStart": "2026-12-12",
+      "dateEnd": "2026-12-12",
+      "venue": "杭州图书馆 · 二楼 HIFI 室一",
+      "address": "解放东路18号 · 市民中心 J 座",
+      "subtitle": "周六 14:00 · 无需报名",
+      "schedule": "2026/12/12 周六 14:00 开始（北京时间）。",
+      "price": "月表未注明费用。",
+      "booking": "馆方月表注明无需报名；曲目、座位和散场时间未公布。",
+      "summary": "在图书馆的听音室听黑胶，不是现场演奏。",
+      "map": {
+        "poiId": "B023B0BN0M",
+        "url": "https://www.amap.com/place/B023B0BN0M",
+        "checkedAt": "2026-12-07"
+      },
+      "sources": [
+        [
+          "杭州图书馆 · 12 月活动表",
+          "https://www.zjhzlib.cn/hdyghz/8286.htm"
+        ]
+      ],
+      "checkedAt": "2026-12-07",
+      "status": "active",
+      "images": [],
+      "imageNote": "暂无已核实的小红书配图。"
+    },
+    {
+      "id": "xixi-listen-reeds-20261107-1213",
+      "kind": "体验",
+      "area": "西湖区",
+      "title": "西溪听芦｜坐船登秋雪庵",
+      "dateStart": "2026-11-07",
+      "dateEnd": "2026-12-13",
+      "venue": "西溪国家湿地公园 · 秋雪庵",
+      "address": "地铁3号线西溪湿地南站 → 周家村；也可从北门码头乘船",
+      "subtitle": "12/13 收官 · 晴窗备选",
+      "schedule": "听芦活动至 2026/12/13；12/12–13 为最后一个周末。据园方受访信息，周末有「芦雪会红楼」游园；具体时刻待核。",
+      "price": "景区及船票费用未核，勿按免费安排。",
+      "booking": "当日航班、停航条件及游园会预约未核；先核景区购票信息。",
+      "summary": "看的是岛边芦荡，不是只在入口远望。周家村和北门均有电瓶船到秋雪庵。周日若下雨，优先室内。",
+      "sources": [
+        [
+          "杭州政协网 · 活动日期及秋雪庵",
+          "https://www.hzzx.gov.cn/content/2026-11/13/content_9371265.htm"
+        ],
+        [
+          "杭州网 · 景区运营方介绍船线",
+          "https://hznews.hangzhou.com.cn/chengshi/content/2026-11/13/content_9371001.htm"
+        ],
+        [
+          "高德 · 周家村入口搜索",
+          "https://www.amap.com/search?query=%E6%9D%AD%E5%B7%9E%E8%A5%BF%E6%BA%AA%E6%B9%BF%E5%9C%B0%E5%91%A8%E5%AE%B6%E6%9D%91%E5%85%A5%E5%8F%A3"
+        ]
+      ],
+      "checkedAt": "2026-12-07",
+      "status": "active",
+      "images": [],
+      "imageNote": "暂无已核实的小红书配图。"
+    },
     {
       "id": "hangzhou-museum-buda-pest-20261211-20270315",
       "kind": "展览",
@@ -92,7 +179,7 @@
       "schedule": "展期 2026/12/11–2027/03/15；开幕具体时刻未公布。",
       "price": "展览预告未公布费用。",
       "booking": "展览预告未公布本展入场细则；可关注「杭州博物馆」公众号。",
-      "summary": "从展品认识多瑙河两岸的布达与佩斯。馆方预告已公布部分重点展品。",
+      "summary": "从地图、版画与影像认识合并前的布达与佩斯，以及多瑙河两岸的城市生活。",
       "map": {
         "poiId": "B023B014F0",
         "url": "https://www.amap.com/place/B023B014F0",
@@ -102,10 +189,14 @@
         [
           "杭州博物馆 · 展览预告",
           "https://weibo.com/2/detail/5372123033897141"
+        ],
+        [
+          "澎湃 · 展期与展览内容",
+          "https://www.thepaper.cn/newsDetail_forward_34639788"
         ]
       ],
       "status": "active",
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "images": [],
       "imageNote": "暂无已核实的小红书配图。"
     },
@@ -133,10 +224,11 @@
           "https://www.thepaper.cn/newsDetail_forward_34617005"
         ]
       ],
-      "status": "active",
+      "status": "archived",
       "checkedAt": "2026-12-06",
       "images": [],
-      "imageNote": "暂无已核实的小红书配图。"
+      "imageNote": "暂无已核实的小红书配图。",
+      "archivedAt": "2026-12-07"
     },
     {
       "id": "song-history-xiaofeng-mingyuan-20261205",
@@ -305,10 +397,11 @@
           "https://qianpiaotong.cn/mobile/Product/69389.shtml"
         ]
       ],
-      "status": "active",
+      "status": "archived",
       "checkedAt": "2026-12-03",
       "images": [],
-      "imageNote": "暂无已核实的小红书配图。"
+      "imageNote": "暂无已核实的小红书配图。",
+      "archivedAt": "2026-12-07"
     },
     {
       "id": "hangzhou-yue-opera-70th-redstar-20261215-17",
@@ -376,7 +469,7 @@
           "https://www.modiauto.com.cn/cx/bus_94412.html"
         ]
       ],
-      "status": "active",
+      "status": "archived",
       "checkedAt": "2026-12-04",
       "images": [],
       "imageNote": "暂无已核实的小红书配图。",
@@ -388,7 +481,8 @@
           30.365095
         ],
         "checkedAt": "2026-12-02"
-      }
+      },
+      "archivedAt": "2026-12-07"
     },
     {
       "id": "hangzhou-library-lianhuanhua-20261202-11",
@@ -456,14 +550,15 @@
           "https://www.goupiaotong.com.cn/mobile/Product/68699.shtml"
         ]
       ],
-      "status": "active",
+      "status": "archived",
       "checkedAt": "2026-12-01",
       "images": [],
       "imageNote": "暂无已核实的小红书配图。",
       "map": {
         "poiId": "B023B03DMD",
         "url": "https://www.amap.com/place/B023B03DMD"
-      }
+      },
+      "archivedAt": "2026-12-07"
     },
     {
       "id": "hangzhou-library-bald-mountain-20261206",
@@ -485,7 +580,7 @@
           "https://www.zjhzlib.cn/hdyghz/8286.htm"
         ]
       ],
-      "status": "active",
+      "status": "archived",
       "checkedAt": "2026-12-01",
       "images": [],
       "imageNote": "暂无已核实的小红书配图。",
@@ -497,7 +592,8 @@
           30.246364
         ],
         "checkedAt": "2026-11-27"
-      }
+      },
+      "archivedAt": "2026-12-07"
     },
     {
       "id": "style-kaleidoscope-spring-small-town-20261209",
@@ -598,10 +694,11 @@
           "https://ditu.amap.com/place/BV11197171"
         ]
       ],
-      "status": "active",
+      "status": "archived",
       "checkedAt": "2026-11-30",
       "images": [],
-      "imageNote": "暂无已核实的小红书配图。"
+      "imageNote": "暂无已核实的小红书配图。",
+      "archivedAt": "2026-12-07"
     },
     {
       "id": "style-kaleidoscope-kerry-hangzhou-20261205-06",
@@ -631,14 +728,15 @@
           "https://www.criterion.com/films/650-mon-oncle"
         ]
       ],
-      "status": "active",
+      "status": "archived",
       "checkedAt": "2026-12-02",
       "images": [],
       "imageNote": "暂无已核实的小红书配图。",
       "map": {
         "poiId": "B0HADOGYLE",
         "url": "https://www.amap.com/place/B0HADOGYLE"
-      }
+      },
+      "archivedAt": "2026-12-07"
     },
     {
       "id": "waytoagi-ai-jam-hangzhou-20261129",
@@ -4015,12 +4113,12 @@
       "dateEnd": "2026-12-13",
       "venue": "杭州奥体中心体育馆",
       "address": "萧山区博奥路2657号",
-      "subtitle": "12/9–13 · 12/5 11:00 抽小组签",
-      "schedule": "北京时间：12/5 11:00 小组抽签；12/9–11 每天 09:30、17:00 小组赛；小组赛后抽半决赛签，12/12 半决赛 09:30、17:00；12/13 决赛 14:00。对阵及分场待公布。",
+      "subtitle": "12/9–13 · 已核梁王前两场",
+      "schedule": "北京时间：12/9 1号场约17:50，梁伟铿／王昶对陈柏阳／刘毅（随前场浮动）；12/10 1号场17:00对 Alfian／Fikri。第三场场次待核。12/12 半决赛09:30、17:00；12/13 决赛14:00。",
       "price": "官方正价单场80元起；不代表周末决赛最低价。限量双人套票8折、全程通票6折，具体票档待核",
-      "booking": "11/13 15:00 大麦开售。主办方票务公告：至 12/6 23:59:59 退票手续费 20%，12/7 起不退；新购余票未核。想看指定组合，先确认分场；12/5 抽的是小组签。未代购票。",
+      "booking": "11/13 15:00 大麦开售；12/7 起不退。实时余票未核。优酷已列12/9早场1号场，晚场直播未核。未代购票。",
       "status": "active",
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-07",
       "summary": "这是世界羽联总决赛，不是羽超。",
       "images": [],
       "imageNote": "尚未补充可展示图片；不使用无关示意图。",
@@ -4032,6 +4130,14 @@
         [
           "BWF：竞赛规程存档",
           "https://web.archive.org/web/20261023065804if_/https://extranet.bwf.sport/docs/events/5566/docs/HSBC%20BWF%20World%20Tour%20Finals%202026_Prospectus_Final.pdf"
+        ],
+        [
+          "BWF · 第1场小组赛场次",
+          "https://bwfworldtourfinals.bwfbadminton.com/results/5602/hsbc-bwf-world-tour-finals-2026/2026-12-09"
+        ],
+        [
+          "BWF · 第2场小组赛场次",
+          "https://bwfworldtourfinals.bwfbadminton.com/results/5602/hsbc-bwf-world-tour-finals-2026/2026-12-10"
         ]
       ],
       "map": {
@@ -4198,7 +4304,7 @@
       "schedule": "2026/11/10–12/06，之江馆区四层富春山居馆。",
       "price": "展览费用未知",
       "booking": "普通个人入馆免预约，持实体身份证件刷卡。展项费用未单独确认。未代购票或预约。",
-      "status": "active",
+      "status": "archived",
       "checkedAt": "2026-11-26",
       "summary": "展柜里是真迹卷首；后段《无用师卷》藏于台北。同标题的《子明卷》是历史仿本，保留可与卷首对照的构图。",
       "images": [],
@@ -4225,7 +4331,8 @@
         "poiId": "B0I15SU50Z",
         "url": "https://www.amap.com/place/B0I15SU50Z",
         "note": "高德为之江馆区，展厅在四层"
-      }
+      },
+      "archivedAt": "2026-12-07"
     },
     {
       "id": "youshihuijin-hangzhou-20261119",
@@ -5094,7 +5201,7 @@
       "address": "拱墅区西湖文化广场6号 · 二楼油画展厅",
       "price": "免费参观。",
       "booking": "杭州馆散客周末及法定节假日需线上预约，参观日前 3 天开放，余量未核。工作日凭本人实体身份证等有效证件核验或实名登记，免预约。",
-      "status": "active",
+      "status": "archived",
       "summary": "室内自然科学展；从传说、形态到演化历程讲菊石，适合雨天。",
       "map": {
         "poiId": "B023B15DKJ",
@@ -5145,7 +5252,8 @@
           "浙江自然博物院：临展展讯",
           "https://www.zmnh.cn/lintezhan/zhanlan.html"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-07"
     },
     {
       "id": "kuahuqiao-wenjing-liuguang",

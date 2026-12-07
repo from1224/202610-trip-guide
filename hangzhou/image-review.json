@@ -710,6 +710,44 @@
       "reason": "仅核实活动来源，本轮未核验小红书原图。",
       "checkedAt": "2026-12-06",
       "sources": []
+    },
+    "xixi-listen-reeds-20261107-1213": {
+      "status": "not_found",
+      "reason": "按活动名或地点与日期查公开索引，未取得可验证的同场小红书原图；不以其他来源替代。",
+      "checkedAt": "2026-12-07",
+      "sources": [
+        "https://www.hzzx.gov.cn/content/2026-11/13/content_9371265.htm",
+        "https://hznews.hangzhou.com.cn/chengshi/content/2026-11/13/content_9371001.htm",
+        "https://www.amap.com/search?query=%E6%9D%AD%E5%B7%9E%E8%A5%BF%E6%BA%AA%E6%B9%BF%E5%9C%B0%E5%91%A8%E5%AE%B6%E6%9D%91%E5%85%A5%E5%8F%A3"
+      ]
+    },
+    "hangzhou-library-vinyl-20261212": {
+      "status": "not_found",
+      "reason": "按活动名或地点与日期查公开索引，未取得可验证的同场小红书原图；不以其他来源替代。",
+      "checkedAt": "2026-12-07",
+      "sources": [
+        "https://www.zjhzlib.cn/hdyghz/8286.htm"
+      ]
+    },
+    "hangzhou-library-guqin-20261212": {
+      "status": "not_found",
+      "reason": "按活动名或地点与日期查公开索引，未取得可验证的同场小红书原图；不以其他来源替代。",
+      "checkedAt": "2026-12-07",
+      "sources": [
+        "https://www.zjhzlib.cn/hdyghz/8286.htm"
+      ]
+    },
+    "bwf-world-tour-finals-hangzhou-20261209-13": {
+      "status": "unreviewed",
+      "reason": "场次或展期已核；尚未核实本周同场小红书原图。",
+      "checkedAt": "2026-12-07",
+      "sources": []
+    },
+    "jianlai-concert-hangzhou-20261211-12": {
+      "status": "unreviewed",
+      "reason": "场次或展期已核；尚未核实本周同场小红书原图。",
+      "checkedAt": "2026-12-07",
+      "sources": []
     }
   }
 }
