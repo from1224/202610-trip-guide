@@ -1,6 +1,6 @@
 const assert=require("node:assert/strict"),fs=require("node:fs"),data=require("./data.json");
 const by=s=>data.items.filter(x=>x.status===s);
-assert.equal(by("active").length,75);assert.equal(by("permanent").length,29);assert.equal(by("archived").length,79);assert.equal(by("pending").length,11);
+assert.equal(by("active").length,76);assert.equal(by("permanent").length,29);assert.equal(by("archived").length,79);assert.equal(by("pending").length,11);
 assert.equal(new Set(data.items.map(x=>x.id)).size,data.items.length);
 const iCityExpected={"8oo3mlm":"silk-textile-conservation-20261121",fl4ptxk:"zhejiang-museum-taipingnian",'0tr04g3':"liangzhu-museum-cong-spectrum",cxt8v0q:"yujia-museum-zhili",nvgi53u:"west-lake-museum-ten-scenes",erbi2jd:"zhejiang-natural-ammonite",dc7r0l8:"kuahuqiao-wenjing-liuguang",e2wivc0:"zhejiang-natural-seashells",'3sbal6m':"zhejiang-museum-jinshi-shuhua-8",'4rscg2x':"china-tea-museum-fengwu-changxin",xo5u03k:"design-museum-montage",ipaflke:"zhejiang-museum-gushan-timin",kdxnbhz:"zju-art-museum-zhizhi-shangxiang",'76blk2w':"yujia-museum-permanent",'3i4p0zl':"zhejiang-museum-gushan-huangbinhong",iqq50li:"wuyue-culture-museum-permanent",'7mk8h6d':"caa-shadow-puppetry",lbcq0kf:"zhejiang-museum-zhijiang-permanent",ffcytxo:"zhejiang-museum-gushan-lacquer",u9j01pb:"southern-song-kiln-permanent",'6rm4n3a':"china-silk-museum-permanent",q8jz0dg:"zhejiang-natural-wildlife-permanent",b1jgmmi:"hangzhou-museum-history",'9afymnl':"zhejiang-museum-gushan-leifeng",wln16mp:"hangzhou-museum-stamps",xov94g8:"hangzhou-museum-excavated-relics",'4rh84eq':"hangzhou-museum-heritage",bhs23ss:"hangzhou-museum-scholars-objects",xern6rm:"zhejiang-natural-permanent",dtdqbw5:"zjam-october-exhibitions"};
 const iCityTopLevel=data.items.filter(x=>x.sources?.some(s=>s[1]?.includes("art.icity.ly/events/")));assert.equal(iCityTopLevel.length,30);for(const [sourceId,stableId] of Object.entries(iCityExpected)){const x=data.items.find(x=>x.id===stableId);assert(x,`missing stable ID for iCity ${sourceId}`);assert(x.sources.some(s=>s[1].endsWith('/'+sourceId)),`missing iCity source ${sourceId}`)}assert.equal(Object.keys(iCityExpected).length,30);
@@ -49,7 +49,7 @@ const jinniuPoints=require("./banshan-jinniu-a-points.json");assert.equal(jinniu
 const whiteRoute=__dirname+"/images/banshan-white-route-extracted.svg",hanggangOverlay=__dirname+"/images/hanggang-south-route-overlay.svg";assert(fs.existsSync(whiteRoute));assert.equal(require("node:crypto").createHash("sha256").update(fs.readFileSync(whiteRoute)).digest("hex"),"6b549a6d339ec05dea3f4c80b003ed9c8f61264f8e484333c6d1ac7baab4e3c0");assert(page.includes("banshan-white-route-extracted.svg"));assert(page.includes("保留原图朝向"));assert(fs.existsSync(hanggangOverlay));const overlay=fs.readFileSync(hanggangOverlay,"utf8");assert(overlay.includes("viewBox=\"0 0 4723 2725\""));assert(page.includes("hanggang-south-route-overlay.svg"));assert(page.includes("width=\"4723\" height=\"2725\""));assert(page.includes("看游线"));assert(page.includes("看全园"));console.log("hangzhou activity data: ok");
 
 // October 20 official additions: opening time is distinct from performance time.
-assert(page.includes("fetch('./data.json?v=hangzhou-weekend-20261208-v93')"));
+assert(page.includes("fetch('./data.json?v=hangzhou-weekend-20261209-v94')"));
 const mengchuan=data.items.find(x=>x.id==="mengchuan-haobuhao-hangzhou-20261114");assert.equal(mengchuan.dateStart,"2026-11-14");assert(mengchuan.booking.includes("2026-10-20 14:00"));assert(mengchuan.price.includes("未知"));
 const luxiansen=data.items.find(x=>x.id==="luxiansen-outdoor-linping-20261031");assert.equal(luxiansen.dateStart,"2026-10-31");assert(luxiansen.price.includes("¥288")&&luxiansen.price.includes("¥388"));assert(!luxiansen.price.includes("¥188"));
 const moli=data.items.find(x=>x.id==="1024-moli-ai-community-day-20261024");assert.equal(moli.dateStart,"2026-10-24");assert.equal(moli.kind,"市集");assert(moli.venue.includes("云谷之芯"));assert(moli.booking.includes("二维码"));
@@ -71,7 +71,7 @@ for(const id of ["pending-kaguya","1024-moli-ai-community-day-20261024"])assert.
 const hushan=data.items.find(x=>x.id==="hushan-youci-library-salon-20261101");assert(hushan.schedule.includes("15:30")&&hushan.schedule.includes("16:00"));assert.equal(hushan.map.poiId,"B023B0BN0M");const jianlai=data.items.find(x=>x.id==="jianlai-concert-hangzhou-20261211-12");assert.equal(jianlai.dateEnd,"2026-12-12");assert(jianlai.booking.includes("2026-10-26 11:00"));
 
 // October 29 additions: preserve source certainty and distinguish attendance from registration.
-assert.equal(data.meta.checkedAt,'2026-12-08');
+assert.equal(data.meta.checkedAt,'2026-12-09');
 const career=data.items.find(x=>x.id==='career-persuasiveness-library-20261101');assert.equal(career.kind,'体验');assert.equal(career.dateStart,'2026-11-01');assert.equal(career.dateEnd,'2026-11-01');assert(career.schedule.includes('11/01（周日）10:30–12:00（北京时间）')&&career.schedule.includes('已于 2026-11-01 结束'));assert(career.booking.includes('20人')&&career.booking.includes('品质文化生活圈')&&career.booking.includes('余位未知'));assert(career.price.includes('未注明'));assert.equal(career.map.poiId,'B023B0BN0M');assert.equal(career.images[0].source,'https://www.zjhzlib.cn/hdygjz/8243.htm');
 const careerImage=fs.readFileSync(__dirname+'/images/career-persuasiveness-library-20261101.webp');assert(careerImage.length>100000);assert.equal(careerImage.subarray(0,4).toString(),'RIFF');assert.equal(careerImage.subarray(8,12).toString(),'WEBP');
 const museumCases=data.items.find(x=>x.id==='hangzhou-museum-city-cases-20261111-20270614');assert.equal(museumCases.kind,'展览');assert.equal(museumCases.dateStart,'2026-11-11');assert.equal(museumCases.dateEnd,'2027-06-14');assert(museumCases.address.includes('北馆二楼临展厅'));assert(museumCases.schedule.includes('每日开放时刻与闭馆安排待馆方确认'));assert(museumCases.price.includes('未知')&&museumCases.booking.includes('未知'));assert(!museumCases.map);assert(museumCases.sources[0][1].includes('9358292.htm'));assert(museumCases.sources[1][1].startsWith('https://www.amap.com/search?query='));assert(!museumCases.images?.length);
@@ -92,7 +92,7 @@ assert(zjam.title.includes('五项已结束'));assert(zjam.summary.includes('10/
 const xu=data.items.find(x=>x.id==='zjam-xuboqing-centenary-20261103');assert.equal(xu.dateStart,'2026-11-03');assert.equal(xu.dateEnd,null);assert(xu.schedule.includes('2027-10-15')&&xu.schedule.includes('待馆方复核'));assert(xu.booking.includes('2023')&&xu.price.includes('未知'));assert.equal(xu.map.poiId,'B023B0BMJ6');assert(xu.address.includes('7、8、9'));
 const marathon=data.items.find(x=>x.id==='hangzhou-marathon-memory-exhibition-20261029');assert.equal(marathon.dateStart,'2026-10-29');assert.equal(marathon.dateEnd,null);assert(marathon.venue.includes('原冠军楼'));assert(marathon.price.includes('不等于免费'));assert(marathon.booking.includes('未知'));assert(!marathon.map);assert(marathon.sources[1][1].startsWith('https://www.amap.com/search?query='));
 for(const x of [xu,marathon]){assert.equal(x.checkedAt,'2026-10-31');assert.equal(x.status,'active');assert(!x.images?.length)}
-assert(fs.readFileSync(__dirname+'/index.html','utf8').includes('hangzhou-weekend-20261208-v93'));
+assert(fs.readFileSync(__dirname+'/index.html','utf8').includes('hangzhou-weekend-20261209-v94'));
 console.log('PASS: October 31 museum additions, dated policy, unknown end/admission, and composite archive boundaries');
 
 // November 1: archive only ended dated events, preserving IDs and original source check dates.
@@ -111,7 +111,7 @@ const songci=data.items.find(x=>x.id==="songyun-liusheng-songci-library-20261107
 // November 3: distinguish XR film, dated ticket availability and refund uncertainty.
 const xr=data.items.find(x=>x.id==='wangsulong-romance-city-xr-hangzhou-20261114-1213');assert.equal(xr.kind,'体验');assert.equal(xr.dateStart,'2026-11-14');assert.equal(xr.dateEnd,'2026-12-13');assert(xr.subtitle.includes('非艺人真人到场'));assert(xr.booking.includes('2026-11-02 18:00')&&xr.booking.includes('有冲突'));assert(xr.price.includes('¥138')&&xr.price.includes('其他日期可购状态'));assert.equal(xr.map.poiId,'B0FFHSMO63');assert.equal(xr.map.navigation_target_type,'building');assert(xr.images[0].caption.includes('非现场实拍'));assert(xr.sources.some(s=>s[1]==='https://www.showstart.com/event/314336'));
 
-const football=data.items.find(x=>x.id==='zhejiang-henan-csl-huanglong-20261108');assert.equal(football.kind,'体验');assert.equal(football.dateStart,'2026-11-08');assert(football.schedule.includes('15:30'));assert(football.booking.includes('2026-11-03 14:00')&&football.booking.includes('退改规则未核'));assert(football.price.includes('主场票价、票档与余票未知')&&football.price.includes('不作为本场通用价格'));assert.equal(football.map.poiId,'B023B0283F');assert.equal(data.items.length,194);
+const football=data.items.find(x=>x.id==='zhejiang-henan-csl-huanglong-20261108');assert.equal(football.kind,'体验');assert.equal(football.dateStart,'2026-11-08');assert(football.schedule.includes('15:30'));assert(football.booking.includes('2026-11-03 14:00')&&football.booking.includes('退改规则未核'));assert(football.price.includes('主场票价、票档与余票未知')&&football.price.includes('不作为本场通用价格'));assert.equal(football.map.poiId,'B023B0283F');assert.equal(data.items.length,195);
 console.log('PASS: November 3 new ticket announcements, XR/football distinctions, and ticket-rule boundaries');
 
 // November 4: concrete ADM opening hours and outdoor chrysanthemums; no invented ticket terms.
@@ -129,7 +129,7 @@ const hamburg=data.items.find(x=>x.id==='hamburg-neue-philharmonie-linping-20270
 console.log('PASS: January concert stays distinct from November ticket release and discount exclusions');
 
 // November 16 recovery preserves old items, sources and historical check dates.
-assert.equal(data.items.length,194);
+assert.equal(data.items.length,195);
 for(const id of ["fanxiaoxuan-100-hangzhou-20270116", "bwf-world-tour-finals-hangzhou-20261209-13", "aire-wangyitai-hangzhou-20261226", "langlang-hangzhou-20270116", "archery-asia-cup-hangzhou-20261116-21", "karate-world-cup-hangzhou-20261120-22", "heideng-xianshangche-hangzhou-20261128", "fuchun-shengshantu-20261110-1206", "youshihuijin-hangzhou-20261119", "jiamu-hangzhou-20261211-12", "zenless-live-fes-hangzhou-20261127-29", "chentianrun-re01-hangzhou-20261218", "liangchen-guofeng-hangzhou-20261226"]){const x=data.items.find(x=>x.id===id);assert(x);assert(x.sources.length>=2);assert(x.booking.includes("未代"));assert(x.dateEnd>="2026-11-16");}
 
 // November 16 weekend selection: no silent archive loss or pass recommendations.
@@ -230,10 +230,10 @@ assert(page.includes('swipeCard.innerHTML=`\${eventVisual(x,true)}'));
 console.log('PASS: weekend list and swipe share 189 individually verified Xiaohongshu images; no other image fallback');
 
 // November 21: timed visit corrections, weather, and future events remain separate from weekend picks.
-assert.equal(data.meta.checkedAt,'2026-12-08');
-assert.match(data.meta.weather.checkedAt,/2026-12-08 核查/);
-assert.deepEqual(data.meta.weather.days.map(day=>[day.low,day.high]),[[7,10],[5,10]]);
-assert(data.meta.weather.days[0].condition==="多云转小雨" && data.meta.weather.days[1].condition.includes("雨"));
+assert.equal(data.meta.checkedAt,'2026-12-09');
+assert.match(data.meta.weather.checkedAt,/2026-12-09 核查/);
+assert.deepEqual(data.meta.weather.days.map(day=>[day.low,day.high]),[[7,11],[6,12]]);
+assert(data.meta.weather.days[0].condition==="小雨转中雨" && data.meta.weather.days[1].condition.includes("雨"));
 assert.match(parade.schedule,/14:00–15:00、17:30–18:30（仅该剧团）/);
 assert.match(parade.schedule,/市集时段、巡游集合点和路线未核/);
 assert(data.meta.priorWeekendXhsIds.includes(parade.id));
@@ -401,7 +401,7 @@ for(const x of [lowCarbon,mural]){assert.equal(reviews[x.id].status,'unreviewed'
 assert.equal(sundayLookup('festival-german-cinema-hangzhou-20261114-23').status,'archived');
 assert(!sundayLookup('bjiff-tiantan-hangzhou-20261128-29').subtitle.includes('下周末'));
 assert.equal(data.meta.weather.validThrough,'2026-12-13');
-assert.deepEqual(data.meta.weather.days.map(x=>[x.date,x.low,x.high]),[['2026-12-12',7,10],['2026-12-13',5,10]]);
+assert.deepEqual(data.meta.weather.days.map(x=>[x.date,x.low,x.high]),[['2026-12-12',7,11],['2026-12-13',6,12]]);
 console.log('PASS: Nov 24 art picks, confirmed event logistics, exact pins, weather window and image boundary');
 
 assert.equal(week77[0].id,'tianmuli-afterwork-sports-20261120-29');
@@ -494,7 +494,7 @@ assert.match(tang90.schedule,/16:00 开始/);assert.match(tang90.booking,/预约
 assert(tang90.address.includes('曙光路184号') && !tang90.map);
 assert.equal(longevity90.dateEnd,'2026-12-11');assert.match(longevity90.booking,/个人免预约/);
 for (const x of [song90,tang90,longevity90]) {assert.equal(current85.includes(x),x===longevity90);assert.equal(v85Visual.eventImages(x).length,0);assert(!['displayed','ready'].includes(reviews[x.id].status));}
-assert(page.includes('hangzhou-weekend-20261208-v93'));
+assert(page.includes('hangzhou-weekend-20261209-v94'));
 console.log('PASS: Dec 5 distinct reading venues and admission, museum fallback, current weather, and no substitute images');
 
 const talk91=sundayLookup('hangzhou-xiaofeng-fushui-penicillin-20261206'),buda91=sundayLookup('hangzhou-museum-buda-pest-20261211-20270315');
@@ -506,7 +506,7 @@ for(const x of [talk91,buda91]){assert.equal(reviews[x.id].status,'unreviewed');
 console.log('PASS: Dec 6 new talk, future museum exhibition, exact POI, image boundary and Dec 5 archive');
 
 const v92=data.meta.weekendSelection.map(sundayLookup);
-assert.equal(v92.length,8);
+assert.equal(v92.length,9);
 assert(v92.every(x=>x.status==='active'&&x.dateEnd>='2026-12-12'&&x.dateStart<='2026-12-13'&&reviews[x.id]));
 assert(data.items.filter(x=>x.dateEnd==='2026-12-06'&&x.status!=='pending').every(x=>x.status==='archived'));
 const vinyl92=sundayLookup('hangzhou-library-vinyl-20261212'),guqin92=sundayLookup('hangzhou-library-guqin-20261212'),reeds92=sundayLookup('xixi-listen-reeds-20261107-1213');
@@ -521,3 +521,11 @@ assert.match(xixiLogistics.schedule,/周家村码头 08:00–16:30，北门码�
 assert(xixiLogistics.sources.some(([label,url])=>label.includes("非码头")&&url==="https://ditu.amap.com/place/BX10036900"));
 assert.match(xixiLogistics.booking,/未核/);
 assert(!xixiLogistics.images.length);
+
+const photo94=sundayLookup('bafang-west-lake-photo-20261130');
+assert(v92.includes(photo94) && photo94.dateEnd==='2026-12-18' && photo94.schedule.includes('12/30'));
+assert(!photo94.map?.poiId && photo94.address.includes('振谷路 123 号'));
+assert.equal(reviews[photo94.id].status,'unreviewed');
+assert.equal(v85Visual.eventImages(photo94).length,0);
+assert.deepEqual(data.meta.weather.days.map(x=>x.condition),['小雨转中雨','中雨转小雨']);
+assert.match(xixiLogistics.summary,/先排室内/);

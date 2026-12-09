@@ -8,7 +8,8 @@
       "southern-song-kiln-two-exhibitions-20261126",
       "hzcac-mamianqun-20261120-20270321",
       "bwf-world-tour-finals-hangzhou-20261209-13",
-      "jianlai-concert-hangzhou-20261211-12"
+      "jianlai-concert-hangzhou-20261211-12",
+      "bafang-west-lake-photo-20261130"
     ],
     "priorWeekendXhsIds": [
       "zjam-zhangshijian-centenary-20261101-21",
@@ -48,31 +49,68 @@
     ],
     "city": "杭州",
     "timezone": "Asia/Shanghai",
-    "checkedAt": "2026-12-08",
+    "checkedAt": "2026-12-09",
     "weekLabel": "本周 · 12月7日–12月13日",
     "weather": {
-      "checkedAt": "2026-12-08 核查（据 12/7 18:00 预报，北京时间）",
+      "checkedAt": "2026-12-09 核查（据 12/8 18:00 预报，北京时间）",
       "validThrough": "2026-12-13",
       "source": "https://www.weather.com.cn/textFC/zhejiang.shtml",
       "days": [
         {
           "date": "2026-12-12",
           "label": "周六 12/12",
-          "condition": "多云转小雨",
+          "condition": "小雨转中雨",
           "low": 7,
-          "high": 10
+          "high": 11
         },
         {
           "date": "2026-12-13",
           "label": "周日 12/13",
           "condition": "中雨转小雨",
-          "low": 5,
-          "high": 10
+          "low": 6,
+          "high": 12
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "bafang-west-lake-photo-20261130",
+      "kind": "展览",
+      "area": "余杭区",
+      "title": "八方美术馆｜一湖映江南摄影展",
+      "dateStart": "2026-11-30",
+      "dateEnd": "2026-12-18",
+      "venue": "八方美术馆（八方图书馆 4 楼）",
+      "address": "余杭区振谷路 123 号",
+      "subtitle": "城西室内备选 · 免费",
+      "schedule": "杭州网报道每日 08:30–22:00。文化馆列表标至 12/18，部分媒体报道至 12/30；本攻略按较早日期列入。",
+      "price": "杭州市文化馆列为免费。",
+      "booking": "预约规则未公布。",
+      "summary": "74 位作者的 84 件作品。从老照片到今天的街景，看看不同年代怎么拍西湖。",
+      "sources": [
+        [
+          "杭州市文化馆 · 免费展览信息",
+          "https://weibo.com/2/detail/5372100710763841"
+        ],
+        [
+          "杭州网 · 场馆、时间和展期",
+          "https://ori.hangzhou.com.cn/ornews/content/2026-12/05/content_9381593.htm"
+        ],
+        [
+          "潮新闻 · 展出作品",
+          "https://zjnews.zjol.com.cn/zjnews/202612/t20261202_32063613.shtml"
+        ],
+        [
+          "高德 · 按地址搜八方图书馆（未核独立展馆定位）",
+          "https://www.amap.com/search?query=%E5%85%AB%E6%96%B9%E5%9B%BE%E4%B9%A6%E9%A6%86%20%E4%BD%99%E6%9D%AD%E5%8C%BA%E6%8C%AF%E8%B0%B7%E8%B7%AF123%E5%8F%B7"
+        ]
+      ],
+      "checkedAt": "2026-12-09",
+      "status": "active",
+      "images": [],
+      "imageNote": "暂无已核实的小红书配图。"
+    },
     {
       "id": "hangzhou-library-guqin-20261212",
       "kind": "体验",
@@ -146,7 +184,7 @@
       "schedule": "12/12–13 为听芦最后一个周末。周家村码头 08:00–16:30，北门码头 09:00–16:30，均每半小时一班（景区公布的活动期班表）。秋雪庵周末红楼游园，集体舞 12:00、13:30。",
       "price": "景区及船票费用未核，勿按免费安排。",
       "booking": "专线船票价格、当日余位及遇雨是否停航未核。",
-      "summary": "周家村和北门均可登船。周家村线路经烟水渔庄、深潭口到秋雪庵看岛边芦荡。周六白天可看天气安排；周日有雨，优先室内。",
+      "summary": "周家村和北门均可登船。周家村线路经烟水渔庄、深潭口到秋雪庵看岛边芦荡。周末两天都有雨，先排室内，若遇雨歇再核船班。",
       "sources": [
         [
           "杭州政协网 · 活动日期及秋雪庵",
@@ -169,7 +207,7 @@
           "https://ditu.amap.com/place/BX10036900"
         ]
       ],
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-09",
       "status": "active",
       "images": [],
       "imageNote": "暂无已核实的小红书配图。"

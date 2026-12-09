@@ -748,6 +748,12 @@
       "reason": "场次或展期已核；尚未核实本周同场小红书原图。",
       "checkedAt": "2026-12-07",
       "sources": []
+    },
+    "bafang-west-lake-photo-20261130": {
+      "status": "unreviewed",
+      "reason": "本轮只核公开展讯、场馆地址和天气，未启动小红书采集。",
+      "checkedAt": "2026-12-09",
+      "sources": []
     }
   }
 }
