@@ -4,7 +4,6 @@
       "hangzhou-museum-buda-pest-20261211-20270315",
       "xixi-listen-reeds-20261107-1213",
       "hangzhou-library-vinyl-20261212",
-      "hangzhou-library-guqin-20261212",
       "southern-song-kiln-two-exhibitions-20261126",
       "hzcac-mamianqun-20261120-20270321",
       "bwf-world-tour-finals-hangzhou-20261209-13",
@@ -49,17 +48,17 @@
     ],
     "city": "杭州",
     "timezone": "Asia/Shanghai",
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "weekLabel": "本周 · 12月7日–12月13日",
     "weather": {
-      "checkedAt": "2026-12-09 核查（据 12/8 18:00 预报，北京时间）",
+      "checkedAt": "2026-12-10 核查（据 12/9 18:00 预报，北京时间）",
       "validThrough": "2026-12-13",
-      "source": "https://www.weather.com.cn/textFC/zhejiang.shtml",
+      "source": "https://www.weather.com.cn/textFC/hd.shtml",
       "days": [
         {
           "date": "2026-12-12",
           "label": "周六 12/12",
-          "condition": "小雨转中雨",
+          "condition": "小雨",
           "low": 7,
           "high": 11
         },
@@ -68,7 +67,7 @@
           "label": "周日 12/13",
           "condition": "中雨转小雨",
           "low": 6,
-          "high": 12
+          "high": 13
         }
       ]
     }
@@ -82,7 +81,7 @@
       "dateStart": "2026-11-30",
       "dateEnd": "2026-12-18",
       "venue": "八方美术馆（八方图书馆 4 楼）",
-      "address": "余杭区振谷路 123 号",
+      "address": "余杭区振谷路 123 号 · 地铁 19 号线荆长路站 D2 口",
       "subtitle": "城西室内备选 · 免费",
       "schedule": "杭州网报道每日 08:30–22:00。文化馆列表标至 12/18，部分媒体报道至 12/30；本攻略按较早日期列入。",
       "price": "杭州市文化馆列为免费。",
@@ -102,11 +101,15 @@
           "https://zjnews.zjol.com.cn/zjnews/202612/t20261202_32063613.shtml"
         ],
         [
+          "同址展馆 · 地铁出口指引",
+          "https://www.zgmyq.com/h-nd-3187.html"
+        ],
+        [
           "高德 · 按地址搜八方图书馆（未核独立展馆定位）",
           "https://www.amap.com/search?query=%E5%85%AB%E6%96%B9%E5%9B%BE%E4%B9%A6%E9%A6%86%20%E4%BD%99%E6%9D%AD%E5%8C%BA%E6%8C%AF%E8%B0%B7%E8%B7%AF123%E5%8F%B7"
         ]
       ],
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
       "status": "active",
       "images": [],
       "imageNote": "暂无已核实的小红书配图。"
@@ -116,15 +119,15 @@
       "kind": "体验",
       "area": "上城区",
       "title": "杭图｜古琴新声 · 线下第六期",
-      "dateStart": "2026-12-12",
-      "dateEnd": "2026-12-12",
+      "dateStart": "2026-12-06",
+      "dateEnd": "2026-12-06",
       "venue": "杭州图书馆 · 读者交流区1",
       "address": "解放东路18号 · 市民中心 J 座",
-      "subtitle": "周六 14:00 · 公众号报名",
-      "schedule": "2026/12/12 周六 14:00 开始（北京时间），与黑胶同时间。",
-      "price": "月表未注明费用。",
-      "booking": "「杭州图书馆」微信公众号报名；余位未核。",
-      "summary": "市民古琴艺术讲堂；和同一栋楼的黑胶欣赏二选一。",
+      "subtitle": "12/6 场次 · 已归档",
+      "schedule": "按馆方 12/3 专场通知：2026/12/6 周日 14:00（北京时间）。",
+      "price": "专场通知未注明费用。",
+      "booking": "历史场次，不作本周预约入口。",
+      "summary": "馆方月表写 12/12；后发的同场专场通知明确为 12/6，未见 12/12 同场公告。",
       "map": {
         "poiId": "B023B0BN0M",
         "url": "https://www.amap.com/place/B023B0BN0M",
@@ -132,12 +135,20 @@
       },
       "sources": [
         [
+          "杭州图书馆 · 12/3 专场通知",
+          "https://weibo.com/2/detail/5372009774061599"
+        ],
+        [
+          "杭州图书馆 · 官网专场海报",
+          "https://www.zjhzlib.cn/hdygyy/8313.htm"
+        ],
+        [
           "杭州图书馆 · 12 月活动表",
           "https://www.zjhzlib.cn/hdyghz/8286.htm"
         ]
       ],
-      "checkedAt": "2026-12-07",
-      "status": "active",
+      "checkedAt": "2026-12-10",
+      "status": "archived",
       "images": [],
       "imageNote": "暂无已核实的小红书配图。"
     },
@@ -166,7 +177,7 @@
           "https://www.zjhzlib.cn/hdyghz/8286.htm"
         ]
       ],
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-10",
       "status": "active",
       "images": [],
       "imageNote": "暂无已核实的小红书配图。"
