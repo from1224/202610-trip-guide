@@ -48,26 +48,26 @@
     ],
     "city": "杭州",
     "timezone": "Asia/Shanghai",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "weekLabel": "本周 · 12月7日–12月13日",
     "weather": {
-      "checkedAt": "2026-12-10 核查（据 12/9 18:00 预报，北京时间）",
+      "checkedAt": "2026-12-11 核查（北京时间）",
       "validThrough": "2026-12-13",
       "source": "https://www.weather.com.cn/textFC/hd.shtml",
       "days": [
         {
           "date": "2026-12-12",
           "label": "周六 12/12",
-          "condition": "小雨",
-          "low": 7,
-          "high": 11
+          "condition": "小雨转中雨",
+          "low": 8,
+          "high": 14
         },
         {
           "date": "2026-12-13",
           "label": "周日 12/13",
           "condition": "中雨转小雨",
-          "low": 6,
-          "high": 13
+          "low": 7,
+          "high": 14
         }
       ]
     }
@@ -232,11 +232,11 @@
       "dateEnd": "2027-03-15",
       "venue": "杭州博物馆南馆二楼临展厅",
       "address": "粮道山18号 · 南馆二楼临展厅",
-      "subtitle": "12/11 开展 · 入场规则待核",
-      "schedule": "展期 2026/12/11–2027/03/15；开幕具体时刻未公布。",
-      "price": "展览预告未公布费用。",
-      "booking": "展览预告未公布本展入场细则；可关注「杭州博物馆」公众号。",
-      "summary": "从地图、版画与影像认识合并前的布达与佩斯，以及多瑙河两岸的城市生活。",
+      "subtitle": "免费 · 免预约",
+      "schedule": "展期 2026/12/11–2027/03/15。",
+      "price": "免费。",
+      "booking": "无需预约。",
+      "summary": "楼上看布达佩斯借展和杭博馆藏邮票，楼下对照杭州城市史。",
       "map": {
         "poiId": "B023B014F0",
         "url": "https://www.amap.com/place/B023B014F0",
@@ -248,12 +248,12 @@
           "https://weibo.com/2/detail/5372123033897141"
         ],
         [
-          "澎湃 · 展期与展览内容",
-          "https://www.thepaper.cn/newsDetail_forward_34639788"
+          "杭州网 · 入场与展品",
+          "https://ori.hangzhou.com.cn/ornews/content/2026-12/10/content_9403842.htm"
         ]
       ],
       "status": "active",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-11",
       "images": [],
       "imageNote": "暂无已核实的小红书配图。"
     },
@@ -361,7 +361,7 @@
       "dateEnd": "2026-12-11",
       "venue": "浙江美术馆11、12号展厅",
       "address": "南山路138号 · 浙江美术馆11、12号展厅",
-      "subtitle": "周末可看 · 个人免预约",
+      "subtitle": "周五 12/11 末日 · 个人免预约",
       "schedule": "展期 2026/11/28–12/11；通常周二至周日 09:00–17:00，16:30 停止入馆，周一闭馆。",
       "price": "馆方常规免费；未见本展另收费。",
       "booking": "个人免预约，带有效身份证件核验。",
