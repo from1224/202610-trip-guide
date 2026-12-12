@@ -105,12 +105,26 @@
         [
           "浙江美术馆 · 取消个人预约公告",
           "https://www.zjam.org.cn/Site/news/2023/0015/001788.shtml"
+        ],
+        [
+          "小红书 · 南山138同款海报",
+          "https://www.xiaohongshu.com/explore/6b17c53c0000000014018d66"
+        ],
+        [
+          "浙江美术馆 · 版权声明",
+          "https://www.zjam.org.cn/Site/Auxiliary/copyright.shtml"
         ]
       ],
       "checkedAt": "2026-12-12",
       "status": "active",
-      "images": [],
-      "imageNote": "暂无已核实的小红书配图。"
+      "images": [
+        {
+          "src": "./images/zjam-qiu-yu-20261212-poster.jpg",
+          "source": "https://www.xiaohongshu.com/explore/6b17c53c0000000014018d66",
+          "caption": "展览海报，非现场照。资料来源：浙江美术馆（www.zjam.org.cn）；与小红书「南山138」第1图同款。"
+        }
+      ],
+      "imageNote": "小红书「南山138」第1图同款；资料来源：浙江美术馆（www.zjam.org.cn）。"
     },
     {
       "id": "hzcac-wenxin-jianying-20261211-20270425",

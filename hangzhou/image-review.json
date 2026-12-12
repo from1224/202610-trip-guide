@@ -762,10 +762,14 @@
       "sources": []
     },
     "zjam-qiu-yu-20261212-20270112": {
-      "status": "unreviewed",
-      "reason": "未进行小红书图源核验；不使用替代图。",
+      "status": "ready",
+      "reason": "目视核对小红书南山138笔记第1/1图与浙美官网海报为同一构图、标题和展期；使用官网未修改原始文件，按版权声明注明资料来源与网址；待线上验收。",
       "checkedAt": "2026-12-12",
-      "sources": []
+      "sources": [
+        "https://www.xiaohongshu.com/explore/6b17c53c0000000014018d66",
+        "https://www.zjam.org.cn/site/exbition/ExbitionDetail.aspx?etid=2922&type=2",
+        "https://www.zjam.org.cn/Site/Auxiliary/copyright.shtml"
+      ]
     }
   }
 }
