@@ -754,6 +754,18 @@
       "reason": "本轮只核公开展讯、场馆地址和天气，未启动小红书采集。",
       "checkedAt": "2026-12-09",
       "sources": []
+    },
+    "hzcac-wenxin-jianying-20261211-20270425": {
+      "status": "unreviewed",
+      "reason": "未进行小红书图源核验；不使用替代图。",
+      "checkedAt": "2026-12-12",
+      "sources": []
+    },
+    "zjam-qiu-yu-20261212-20270112": {
+      "status": "unreviewed",
+      "reason": "未进行小红书图源核验；不使用替代图。",
+      "checkedAt": "2026-12-12",
+      "sources": []
     }
   }
 }

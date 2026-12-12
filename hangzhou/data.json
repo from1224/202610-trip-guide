@@ -2,13 +2,13 @@
   "meta": {
     "weekendSelection": [
       "hangzhou-museum-buda-pest-20261211-20270315",
-      "xixi-listen-reeds-20261107-1213",
+      "zjam-qiu-yu-20261212-20270112",
+      "hzcac-wenxin-jianying-20261211-20270425",
       "hangzhou-library-vinyl-20261212",
       "southern-song-kiln-two-exhibitions-20261126",
-      "hzcac-mamianqun-20261120-20270321",
-      "bwf-world-tour-finals-hangzhou-20261209-13",
       "jianlai-concert-hangzhou-20261211-12",
-      "bafang-west-lake-photo-20261130"
+      "bafang-west-lake-photo-20261130",
+      "xixi-listen-reeds-20261107-1213"
     ],
     "priorWeekendXhsIds": [
       "zjam-zhangshijian-centenary-20261101-21",
@@ -48,31 +48,105 @@
     ],
     "city": "杭州",
     "timezone": "Asia/Shanghai",
-    "checkedAt": "2026-12-11",
+    "checkedAt": "2026-12-12",
     "weekLabel": "本周 · 12月7日–12月13日",
     "weather": {
-      "checkedAt": "2026-12-11 核查（北京时间）",
+      "checkedAt": "2026-12-12 核查（北京时间）",
       "validThrough": "2026-12-13",
-      "source": "https://www.weather.com.cn/textFC/hd.shtml",
+      "source": "https://www.weather.com.cn/weather/101210101.shtml",
       "days": [
         {
           "date": "2026-12-12",
           "label": "周六 12/12",
           "condition": "小雨转中雨",
-          "low": 8,
-          "high": 14
+          "low": 7,
+          "high": 11
         },
         {
           "date": "2026-12-13",
           "label": "周日 12/13",
-          "condition": "中雨转小雨",
+          "condition": "大雨转小雨",
           "low": 7,
-          "high": 14
+          "high": 11
         }
       ]
     }
   },
   "items": [
+    {
+      "id": "zjam-qiu-yu-20261212-20270112",
+      "kind": "展览",
+      "exhibitionType": "当代艺术",
+      "area": "西湖区",
+      "title": "邱宇｜游弋于炽热之间",
+      "dateStart": "2026-12-12",
+      "dateEnd": "2027-01-12",
+      "venue": "浙江美术馆10号展厅",
+      "address": "南山路138号 · 浙江美术馆10号展厅",
+      "subtitle": "新展 · 免费 · 个人免预约",
+      "schedule": "2026/12/12–2027/01/12。馆方常规周二至周日 09:00–17:00，16:30 停止入馆。",
+      "price": "馆方常规免费，展览原页未见另行收费。",
+      "booking": "个人免预约，凭有效身份证件核验。",
+      "summary": "从《内经图》的身体图景切入，重新想象计算的热量、能量与人的感知。想看一点和技术相关的当代艺术，可以选它。",
+      "map": {
+        "poiId": "B023B0BMJ6",
+        "url": "https://www.amap.com/place/B023B0BMJ6",
+        "checkedAt": "2026-12-12"
+      },
+      "sources": [
+        [
+          "浙江美术馆 · 展览原页",
+          "https://www.zjam.org.cn/site/exbition/ExbitionDetail.aspx?etid=2922&type=2"
+        ],
+        [
+          "浙江美术馆 · 参观须知",
+          "https://www.zjam.org.cn/Site/news/intro/notice.shtml"
+        ],
+        [
+          "浙江美术馆 · 取消个人预约公告",
+          "https://www.zjam.org.cn/Site/news/2023/0015/001788.shtml"
+        ]
+      ],
+      "checkedAt": "2026-12-12",
+      "status": "active",
+      "images": [],
+      "imageNote": "暂无已核实的小红书配图。"
+    },
+    {
+      "id": "hzcac-wenxin-jianying-20261211-20270425",
+      "kind": "展览",
+      "exhibitionType": "文博",
+      "area": "拱墅区",
+      "title": "文心剑影｜从历史实物到戏台",
+      "dateStart": "2026-12-11",
+      "dateEnd": "2027-04-25",
+      "venue": "杭州工艺美术博物馆二楼临展厅",
+      "address": "小河路334号 · 地铁5号线大运河站 D 口步行约10分钟",
+      "subtitle": "免费 · 预约待核",
+      "schedule": "2026/12/11–2027/04/25。",
+      "price": "开幕报道确认免费。",
+      "booking": "周末规则和余位未核，先查「杭州工艺美术博物馆」公众号。",
+      "summary": "把历史文物、小说和越剧舞台道具对着看。同馆一楼还有马面裙展，下雨也不用换地方。",
+      "map": {
+        "poiId": "B023B0I02U",
+        "url": "https://www.amap.com/place/B023B0I02U",
+        "checkedAt": "2026-12-12"
+      },
+      "sources": [
+        [
+          "杭州网 · 开幕与展期",
+          "https://ori.hangzhou.com.cn/ornews/content/2026-12/11/content_9422456.htm"
+        ],
+        [
+          "杭州网 · 地铁出口与桥西地点",
+          "https://hznews.hangzhou.com.cn/wenti/content/2023-12/31/content_8668092.htm"
+        ]
+      ],
+      "checkedAt": "2026-12-12",
+      "status": "active",
+      "images": [],
+      "imageNote": "暂无已核实的小红书配图。"
+    },
     {
       "id": "bafang-west-lake-photo-20261130",
       "kind": "展览",
@@ -385,7 +459,7 @@
           "https://ws.taoart.com/carPlate/index.htm"
         ]
       ],
-      "status": "active",
+      "status": "archived",
       "checkedAt": "2026-12-05",
       "images": [],
       "imageNote": "暂无已核实的小红书配图。"
@@ -569,7 +643,7 @@
           "https://www.zjhzlib.cn/dzfwjtzn.htm"
         ]
       ],
-      "status": "active",
+      "status": "archived",
       "checkedAt": "2026-12-02",
       "images": [],
       "imageNote": "暂无已核实的小红书配图。",
@@ -4170,12 +4244,12 @@
       "dateEnd": "2026-12-13",
       "venue": "杭州奥体中心体育馆",
       "address": "萧山区博奥路2657号",
-      "subtitle": "12/9–13 · 已核梁王前两场",
-      "schedule": "北京时间：12/9 1号场约17:50，梁伟铿／王昶对陈柏阳／刘毅（随前场浮动）；12/10 1号场17:00对 Alfian／Fikri。第三场场次待核。12/12 半决赛09:30、17:00；12/13 决赛14:00。",
+      "subtitle": "12/12 半决赛 · 梁王小组止步",
+      "schedule": "北京时间：12/12 半决赛 09:30、17:00；12/13 决赛 14:00。梁伟铿／王昶小组赛 1胜2负，无淘汰赛场次。",
       "price": "官方正价单场80元起；不代表周末决赛最低价。限量双人套票8折、全程通票6折，具体票档待核",
-      "booking": "11/13 15:00 大麦开售；12/7 起不退。实时余票未核。优酷已列12/9早场1号场，晚场直播未核。未代购票。",
+      "booking": "11/13 15:00 大麦开售；12/7 起不退。周末实时余票未核。未代购票。",
       "status": "active",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-12",
       "summary": "这是世界羽联总决赛，不是羽超。",
       "images": [],
       "imageNote": "尚未补充可展示图片；不使用无关示意图。",
@@ -4195,6 +4269,10 @@
         [
           "BWF · 第2场小组赛场次",
           "https://bwfworldtourfinals.bwfbadminton.com/results/5602/hsbc-bwf-world-tour-finals-2026/2026-12-10"
+        ],
+        [
+          "优酷 · 梁王第三场回放",
+          "https://v.youku.com/v_show/id_XNjU5Njk2MjM2OA==.html?scm=20140719.manual.48558.native."
         ]
       ],
       "map": {
