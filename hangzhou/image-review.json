@@ -760,11 +760,13 @@
       ]
     },
     "hzcac-wenxin-jianying-20261211-20270425": {
-      "status": "unusable",
-      "reason": "已核同场原帖和图像，未核公开 Guide 的使用许可；仅列原帖，未发布配图。",
+      "status": "pending",
+      "reason": "同场馆方小红书原帖有 5 张图，另有观众图文 8 张；照片尚无已确认的公开复用或稳定嵌入，不计入已补图。",
       "checkedAt": "2026-12-12",
       "sources": [
-        "https://www.xiaohongshu.com/explore/6b1a72c3000000000b03a93a"
+        "https://www.xiaohongshu.com/explore/6b1a72c3000000000b03a93a",
+        "https://www.xiaohongshu.com/explore/6b1b8ac70000000029013519",
+        "https://www.xiaohongshu.com/explore/6b1b7b59000000000b007c20"
       ]
     },
     "zjam-qiu-yu-20261212-20270112": {

@@ -140,21 +140,42 @@
       "schedule": "2026/12/11–2027/04/25。",
       "price": "开幕报道确认免费。",
       "booking": "周末规则和余位未核，先查「杭州工艺美术博物馆」公众号。",
-      "summary": "把历史文物、小说和越剧舞台道具对着看。同馆一楼还有马面裙展，下雨也不用换地方。",
+      "summary": "历史实物对照《封神》《水浒》《三国》里的兵器和戏台道具。馆方记录三单元、160 件（套）展品；可顺路看同馆一楼马面裙展。",
       "map": {
         "poiId": "B023B0I02U",
         "url": "https://www.amap.com/place/B023B0I02U",
         "checkedAt": "2026-12-12"
       },
       "sources": [
-        ["杭州网 · 开幕与展期", "https://ori.hangzhou.com.cn/ornews/content/2026-12/11/content_9422456.htm"],
-        ["杭州网 · 地铁出口与桥西地点", "https://hznews.hangzhou.com.cn/wenti/content/2023-12/31/content_8668092.htm"],
-        ["小红书 · 展览海报", "https://www.xiaohongshu.com/explore/6b1a72c3000000000b03a93a"]
+        [
+          "杭州网 · 开幕与展期",
+          "https://ori.hangzhou.com.cn/ornews/content/2026-12/11/content_9422456.htm"
+        ],
+        [
+          "杭州网 · 地铁出口与桥西地点",
+          "https://hznews.hangzhou.com.cn/wenti/content/2023-12/31/content_8668092.htm"
+        ],
+        [
+          "小红书 · 展览海报",
+          "https://www.xiaohongshu.com/explore/6b1a72c3000000000b03a93a"
+        ],
+        [
+          "小红书 · 杭州工艺美术博物馆馆方图文（展厅／现场）",
+          "https://www.xiaohongshu.com/explore/6b1b8ac70000000029013519"
+        ],
+        [
+          "小红书 · 观众看展笔记",
+          "https://www.xiaohongshu.com/explore/6b1b7b59000000000b007c20"
+        ],
+        [
+          "小红书站内搜索 · 杭州工艺美术博物馆 文心剑影",
+          "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%AD%E5%B7%9E%E5%B7%A5%E8%89%BA%E7%BE%8E%E6%9C%AF%E5%8D%9A%E7%89%A9%E9%A6%86%20%E6%96%87%E5%BF%83%E5%89%91%E5%BD%B1"
+        ]
       ],
       "checkedAt": "2026-12-12",
       "status": "active",
       "images": [],
-      "imageNote": "暂无已核实的小红书配图。"
+      "imageNote": "已找到馆方图文（5 张）和观众看展笔记（8 张），可从来源看原帖；本卡没有嵌入图片。"
     },
     {
       "id": "bafang-west-lake-photo-20261130",
@@ -298,9 +319,22 @@
         "checkedAt": "2026-12-06"
       },
       "sources": [
-        ["杭州博物馆 · 展览预告", "https://weibo.com/2/detail/5372123033897141"],
-        ["杭州网 · 入场与展品", "https://ori.hangzhou.com.cn/ornews/content/2026-12/10/content_9403842.htm"],
-        ["小红书 · 海报及展厅平面图", "https://www.xiaohongshu.com/explore/6b14eeb50000000015025e15"]
+        [
+          "杭州博物馆 · 展览预告",
+          "https://weibo.com/2/detail/5372123033897141"
+        ],
+        [
+          "杭州网 · 入场与展品",
+          "https://ori.hangzhou.com.cn/ornews/content/2026-12/10/content_9403842.htm"
+        ],
+        [
+          "小红书 · 海报及展厅平面图",
+          "https://www.xiaohongshu.com/explore/6b14eeb50000000015025e15"
+        ],
+        [
+          "小红书 · 杭州博物馆官方重点展品图文",
+          "https://www.xiaohongshu.com/explore/6b138910000000002501e891"
+        ]
       ],
       "status": "active",
       "checkedAt": "2026-12-11",
@@ -5594,8 +5628,20 @@
         [
           "西溪湿地官网",
           "https://www.xixiwetland.com.cn/"
+        ],
+        [
+          "图片许可 · CC BY 4.0",
+          "https://creativecommons.org/licenses/by/4.0/"
         ]
-      ]
+      ],
+      "images": [
+        {
+          "src": "./images/venue-dec12-xixi-wetland-zhoujiacun.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Zhoujiacun_Entrance_of_Xixi_National_Wetland_Park_20250125.jpg",
+          "caption": "周家村入口实景（2025） · 4084470 0.smil / CC BY 4.0（缩放）"
+        }
+      ],
+      "imageNote": "开放授权的长期地点参考照片，不是近期活动照片，也不是小红书图。"
     },
     {
       "id": "liangzhu-museum",
@@ -5660,8 +5706,20 @@
         [
           "浙江自然博物院官网",
           "https://www.zmnh.com/"
+        ],
+        [
+          "图片许可 · CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
         ]
-      ]
+      ],
+      "images": [
+        {
+          "src": "./images/venue-dec12-zhejiang-natural-museum.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Zhejiang_natural_museum_Hangzhou_20240803_122842.jpg",
+          "caption": "杭州馆江山龙展品（2024） · Dlyj0604 / CC BY-SA 4.0（缩放）"
+        }
+      ],
+      "imageNote": "开放授权的长期地点参考照片，不是近期活动照片，也不是小红书图。"
     },
     {
       "id": "china-tea-museum",
@@ -5682,8 +5740,20 @@
         [
           "中国茶叶博物馆参观指南",
           "https://www.teamuseum.cn/mobile/basicIntroduction.htm"
+        ],
+        [
+          "图片许可 · CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
         ]
-      ]
+      ],
+      "images": [
+        {
+          "src": "./images/venue-dec12-china-tea-museum.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E8%8C%B6%E5%8F%B6%E5%8D%9A%E7%89%A9%E9%A6%86%E5%8F%8C%E5%B3%B0%E9%A6%86%E5%8C%BA,_2022-05-01_01.jpg",
+          "caption": "双峰馆区实景（2022） · Siyuwj / CC BY-SA 4.0（缩放）"
+        }
+      ],
+      "imageNote": "开放授权的长期地点参考照片，不是近期活动照片，也不是小红书图。"
     },
     {
       "id": "zhejiang-museum-zhijiang",
@@ -5704,8 +5774,20 @@
         [
           "浙江省博物馆官网",
           "https://www.zhejiangmuseum.com/"
+        ],
+        [
+          "图片许可 · CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
         ]
-      ]
+      ],
+      "images": [
+        {
+          "src": "./images/venue-dec12-zhejiang-museum-zhijiang.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Zhijiang_branch,_Zhejiang_Provincial_Museum_20231206114251.jpg",
+          "caption": "之江馆区场馆实景（2023） · XiaYZ2023 / CC BY-SA 4.0（缩放）"
+        }
+      ],
+      "imageNote": "开放授权的长期地点参考照片，不是近期活动照片，也不是小红书图。"
     },
     {
       "id": "zhejiang-art-museum",
@@ -5726,8 +5808,20 @@
         [
           "浙江美术馆官网",
           "https://www.zjam.org.cn/"
+        ],
+        [
+          "图片许可 · CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
         ]
-      ]
+      ],
+      "images": [
+        {
+          "src": "./images/venue-dec12-zhejiang-art-museum.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Zhejiang_Art_Museum_01.jpg",
+          "caption": "浙江美术馆外观 · Huandy618 / CC BY-SA 4.0（缩放）"
+        }
+      ],
+      "imageNote": "开放授权的长期地点参考照片，不是近期活动照片，也不是小红书图。"
     },
     {
       "id": "wuchang-workers-palace",
@@ -7282,6 +7376,10 @@
         [
           "高德搜索：杭州博物馆北馆（未核固定 POI 与具体入场口）",
           "https://www.amap.com/search?query=%E6%9D%AD%E5%B7%9E%E5%8D%9A%E7%89%A9%E9%A6%86%E5%8C%97%E9%A6%86"
+        ],
+        [
+          "杭州博物馆 · 馆方展览图文",
+          "https://m.weibo.cn/2/detail/5364202881421145"
         ]
       ]
     },
