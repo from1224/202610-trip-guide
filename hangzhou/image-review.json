@@ -146,11 +146,11 @@
       ]
     },
     "southern-song-kiln-two-exhibitions-20261126": {
-      "status": "unreviewed",
-      "reason": "公开活动来源已核，尚未核对可用的小红书原图。",
-      "checkedAt": "2026-11-28",
+      "status": "unusable",
+      "reason": "已核同场原帖和图像，未核公开 Guide 的使用许可；仅列原帖，未发布配图。",
+      "checkedAt": "2026-12-12",
       "sources": [
-        "https://hznews.hangzhou.com.cn/wenti/content/2026-11/27/content_9377268.htm"
+        "https://www.xiaohongshu.com/explore/6b081ce50000000024032d28"
       ]
     },
     "zheli-youxi-rare-opera-hangzhou-20261201": {
@@ -706,19 +706,19 @@
       "sources": []
     },
     "hangzhou-museum-buda-pest-20261211-20270315": {
-      "status": "unreviewed",
-      "reason": "仅核实活动来源，本轮未核验小红书原图。",
-      "checkedAt": "2026-12-06",
-      "sources": []
+      "status": "unusable",
+      "reason": "已核同场原帖和图像，未核公开 Guide 的使用许可；仅列原帖，未发布配图。",
+      "checkedAt": "2026-12-12",
+      "sources": [
+        "https://www.xiaohongshu.com/explore/6b14eeb50000000015025e15"
+      ]
     },
     "xixi-listen-reeds-20261107-1213": {
-      "status": "not_found",
-      "reason": "按活动名或地点与日期查公开索引，未取得可验证的同场小红书原图；不以其他来源替代。",
-      "checkedAt": "2026-12-07",
+      "status": "unusable",
+      "reason": "已核同场原帖和图像，未核公开 Guide 的使用许可；仅列原帖，未发布配图。",
+      "checkedAt": "2026-12-12",
       "sources": [
-        "https://www.hzzx.gov.cn/content/2026-11/13/content_9371265.htm",
-        "https://hznews.hangzhou.com.cn/chengshi/content/2026-11/13/content_9371001.htm",
-        "https://www.amap.com/search?query=%E6%9D%AD%E5%B7%9E%E8%A5%BF%E6%BA%AA%E6%B9%BF%E5%9C%B0%E5%91%A8%E5%AE%B6%E6%9D%91%E5%85%A5%E5%8F%A3"
+        "https://www.xiaohongshu.com/explore/6af68c46000000002303d233"
       ]
     },
     "hangzhou-library-vinyl-20261212": {
@@ -744,22 +744,28 @@
       "sources": []
     },
     "jianlai-concert-hangzhou-20261211-12": {
-      "status": "unreviewed",
-      "reason": "场次或展期已核；尚未核实本周同场小红书原图。",
-      "checkedAt": "2026-12-07",
-      "sources": []
+      "status": "unusable",
+      "reason": "已核同场原帖和图像，未核公开 Guide 的使用许可；仅列原帖，未发布配图。",
+      "checkedAt": "2026-12-12",
+      "sources": [
+        "https://www.xiaohongshu.com/explore/6b1c09ca0000000013008f57"
+      ]
     },
     "bafang-west-lake-photo-20261130": {
-      "status": "unreviewed",
-      "reason": "本轮只核公开展讯、场馆地址和天气，未启动小红书采集。",
-      "checkedAt": "2026-12-09",
-      "sources": []
+      "status": "unusable",
+      "reason": "已核同场原帖和图像，未核公开 Guide 的使用许可；仅列原帖，未发布配图。",
+      "checkedAt": "2026-12-12",
+      "sources": [
+        "https://www.xiaohongshu.com/explore/6b1952b700000000130083f9"
+      ]
     },
     "hzcac-wenxin-jianying-20261211-20270425": {
-      "status": "unreviewed",
-      "reason": "未进行小红书图源核验；不使用替代图。",
+      "status": "unusable",
+      "reason": "已核同场原帖和图像，未核公开 Guide 的使用许可；仅列原帖，未发布配图。",
       "checkedAt": "2026-12-12",
-      "sources": []
+      "sources": [
+        "https://www.xiaohongshu.com/explore/6b1a72c3000000000b03a93a"
+      ]
     },
     "zjam-qiu-yu-20261212-20270112": {
       "status": "ready",

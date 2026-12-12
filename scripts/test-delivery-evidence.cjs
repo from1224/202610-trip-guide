@@ -12,7 +12,9 @@ const receipt={goal:'Deliver requested image',scope:'a',version:'v1',outcome:'co
 assert.equal(audit(withImage,review,receipt).errors.length,0);
 receipt.imageChecks[0].assetCount=0;assert(audit(withImage,review,receipt).errors.length);
 row.status='unusable';row.reason='Public reuse not permitted';assert(audit(withImage,review,null).errors.length);
-assert.equal(audit(data,review,null).conclusion,'declared-evidence-consistent');
+assert.equal(audit(data,review,null).conclusion,'partial');
+row.status='not_found';assert.equal(audit(data,review,null).conclusion,'partial');
+assert(audit(data,review,receipt).errors.some(e=>e.includes('complete contradicts')));
 row.status='pending';receipt.outcome='complete';assert(audit(data,review,receipt).errors.length);
 receipt.outcome='partial';assert.equal(audit(data,review,receipt).conclusion,'partial');
-console.log('PASS: 9 delivery/image evidence regression scenarios');
+console.log('PASS: 11 delivery/image evidence regression scenarios');

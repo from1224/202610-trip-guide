@@ -17,7 +17,7 @@ function audit(data, review, receipt, root){
   if(!nonempty(r.reason)||!nonempty(r.checkedAt)) fail(`${id}: reason/date required`);
   if(!Array.isArray(r.sources)) fail(`${id}: source list required (empty only when unreviewed)`);
   if(r.status!=='unreviewed'&&!r.sources?.some(https)) fail(`${id}: reviewed status needs an inspected source`);
-  if(['unreviewed','pending','ready'].includes(r.status)) gaps.push(`${id}: ${r.status}`);
+  if(r.status!=='displayed') gaps.push(`${id}: ${r.status}`);
   if(['ready','displayed'].includes(r.status)){
    if(!item.images?.length) fail(`${id}: a source link is not an image`);
    for(const img of item.images||[]){

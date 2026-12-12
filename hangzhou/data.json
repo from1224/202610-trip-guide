@@ -147,14 +147,9 @@
         "checkedAt": "2026-12-12"
       },
       "sources": [
-        [
-          "杭州网 · 开幕与展期",
-          "https://ori.hangzhou.com.cn/ornews/content/2026-12/11/content_9422456.htm"
-        ],
-        [
-          "杭州网 · 地铁出口与桥西地点",
-          "https://hznews.hangzhou.com.cn/wenti/content/2023-12/31/content_8668092.htm"
-        ]
+        ["杭州网 · 开幕与展期", "https://ori.hangzhou.com.cn/ornews/content/2026-12/11/content_9422456.htm"],
+        ["杭州网 · 地铁出口与桥西地点", "https://hznews.hangzhou.com.cn/wenti/content/2023-12/31/content_8668092.htm"],
+        ["小红书 · 展览海报", "https://www.xiaohongshu.com/explore/6b1a72c3000000000b03a93a"]
       ],
       "checkedAt": "2026-12-12",
       "status": "active",
@@ -176,26 +171,12 @@
       "booking": "预约规则未公布。",
       "summary": "74 位作者的 84 件作品。从老照片到今天的街景，看看不同年代怎么拍西湖。",
       "sources": [
-        [
-          "杭州市文化馆 · 免费展览信息",
-          "https://weibo.com/2/detail/5372100710763841"
-        ],
-        [
-          "杭州网 · 场馆、时间和展期",
-          "https://ori.hangzhou.com.cn/ornews/content/2026-12/05/content_9381593.htm"
-        ],
-        [
-          "潮新闻 · 展出作品",
-          "https://zjnews.zjol.com.cn/zjnews/202612/t20261202_32063613.shtml"
-        ],
-        [
-          "同址展馆 · 地铁出口指引",
-          "https://www.zgmyq.com/h-nd-3187.html"
-        ],
-        [
-          "高德 · 按地址搜八方图书馆（未核独立展馆定位）",
-          "https://www.amap.com/search?query=%E5%85%AB%E6%96%B9%E5%9B%BE%E4%B9%A6%E9%A6%86%20%E4%BD%99%E6%9D%AD%E5%8C%BA%E6%8C%AF%E8%B0%B7%E8%B7%AF123%E5%8F%B7"
-        ]
+        ["杭州市文化馆 · 免费展览信息", "https://weibo.com/2/detail/5372100710763841"],
+        ["杭州网 · 场馆、时间和展期", "https://ori.hangzhou.com.cn/ornews/content/2026-12/05/content_9381593.htm"],
+        ["潮新闻 · 展出作品", "https://zjnews.zjol.com.cn/zjnews/202612/t20261202_32063613.shtml"],
+        ["同址展馆 · 地铁出口指引", "https://www.zgmyq.com/h-nd-3187.html"],
+        ["高德 · 按地址搜八方图书馆（未核独立展馆定位）", "https://www.amap.com/search?query=%E5%85%AB%E6%96%B9%E5%9B%BE%E4%B9%A6%E9%A6%86%20%E4%BD%99%E6%9D%AD%E5%8C%BA%E6%8C%AF%E8%B0%B7%E8%B7%AF123%E5%8F%B7"],
+        ["小红书 · 展厅现场照", "https://www.xiaohongshu.com/explore/6b1952b700000000130083f9"]
       ],
       "checkedAt": "2026-12-10",
       "status": "active",
@@ -285,26 +266,12 @@
       "booking": "专线船票价格、当日余位及遇雨是否停航未核。",
       "summary": "周家村和北门均可登船。周家村线路经烟水渔庄、深潭口到秋雪庵看岛边芦荡。周末两天都有雨，先排室内，若遇雨歇再核船班。",
       "sources": [
-        [
-          "杭州政协网 · 活动日期及秋雪庵",
-          "https://www.hzzx.gov.cn/content/2026-11/13/content_9371265.htm"
-        ],
-        [
-          "杭州网 · 专线发船及红楼游园时刻",
-          "https://ori.hangzhou.com.cn/ornews/content/2026-11/12/content_9370821.htm"
-        ],
-        [
-          "杭州网 · 景区运营方介绍船线",
-          "https://hznews.hangzhou.com.cn/chengshi/content/2026-11/13/content_9371001.htm"
-        ],
-        [
-          "高德 · 周家村入口搜索",
-          "https://www.amap.com/search?query=%E6%9D%AD%E5%B7%9E%E8%A5%BF%E6%BA%AA%E6%B9%BF%E5%9C%B0%E5%91%A8%E5%AE%B6%E6%9D%91%E5%85%A5%E5%8F%A3"
-        ],
-        [
-          "高德 · 西溪湿地南站 A 口（非码头）",
-          "https://ditu.amap.com/place/BX10036900"
-        ]
+        ["杭州政协网 · 活动日期及秋雪庵", "https://www.hzzx.gov.cn/content/2026-11/13/content_9371265.htm"],
+        ["杭州网 · 专线发船及红楼游园时刻", "https://ori.hangzhou.com.cn/ornews/content/2026-11/12/content_9370821.htm"],
+        ["杭州网 · 景区运营方介绍船线", "https://hznews.hangzhou.com.cn/chengshi/content/2026-11/13/content_9371001.htm"],
+        ["高德 · 周家村入口搜索", "https://www.amap.com/search?query=%E6%9D%AD%E5%B7%9E%E8%A5%BF%E6%BA%AA%E6%B9%BF%E5%9C%B0%E5%91%A8%E5%AE%B6%E6%9D%91%E5%85%A5%E5%8F%A3"],
+        ["高德 · 西溪湿地南站 A 口（非码头）", "https://ditu.amap.com/place/BX10036900"],
+        ["小红书 · 景区与酒店供图", "https://www.xiaohongshu.com/explore/6af68c46000000002303d233"]
       ],
       "checkedAt": "2026-12-09",
       "status": "active",
@@ -331,14 +298,9 @@
         "checkedAt": "2026-12-06"
       },
       "sources": [
-        [
-          "杭州博物馆 · 展览预告",
-          "https://weibo.com/2/detail/5372123033897141"
-        ],
-        [
-          "杭州网 · 入场与展品",
-          "https://ori.hangzhou.com.cn/ornews/content/2026-12/10/content_9403842.htm"
-        ]
+        ["杭州博物馆 · 展览预告", "https://weibo.com/2/detail/5372123033897141"],
+        ["杭州网 · 入场与展品", "https://ori.hangzhou.com.cn/ornews/content/2026-12/10/content_9403842.htm"],
+        ["小红书 · 海报及展厅平面图", "https://www.xiaohongshu.com/explore/6b14eeb50000000015025e15"]
       ],
       "status": "active",
       "checkedAt": "2026-12-11",
@@ -1011,7 +973,12 @@
       "imageNote": "暂无已核实的小红书配图。",
       "archivedAt": "2026-11-30"
     },
-    {"id":"southern-song-kiln-two-exhibitions-20261126","title":"南宋官窑新双展｜御苑青辉、鎏金华彩","kind":"展览","area":"上城区","dateStart":"2026-11-26","dateEnd":"2027-06-14","venue":"南宋官窑博物馆 6、7 号厅","address":"南复路60号","subtitle":"免费 · 免预约","schedule":"2026/11/26 起；6号厅《御苑青辉》至2027/06/14，7号厅《鎏金华彩》至2027/05/31。通常 08:30–16:30，16:00 停止入场，周二闭馆（节假日除外）。","price":"两展免费。","booking":"个人无需预约。","summary":"先在6号厅找「亥」字款青瓷敞口碗，再去7号厅看俄罗斯皇家瓷器；有时间可看同馆郊坛下窑址。","map":{"poiId":"B023B09JLI","url":"https://www.amap.com/place/B023B09JLI"},"sources":[["现场展讯：两个展厅及不同展期","https://hznews.hangzhou.com.cn/wenti/content/2026-11/27/content_9377268.htm"],["浙江在线：开幕与免费免预约","https://zjnews.zjol.com.cn/yc/qmt/202611/t20261126_32052293.shtml"],["馆方：开放时间","https://www.westlakemuseum.com/"]],"status":"active","checkedAt":"2026-11-28","images":[],"imageNote":"暂无已核实的小红书配图。","exhibitionType":"历史文物"},
+    {"id":"southern-song-kiln-two-exhibitions-20261126","title":"南宋官窑新双展｜御苑青辉、鎏金华彩","kind":"展览","area":"上城区","dateStart":"2026-11-26","dateEnd":"2027-06-14","venue":"南宋官窑博物馆 6、7 号厅","address":"南复路60号","subtitle":"免费 · 免预约","schedule":"2026/11/26 起；6号厅《御苑青辉》至2027/06/14，7号厅《鎏金华彩》至2027/05/31。通常 08:30–16:30，16:00 停止入场，周二闭馆（节假日除外）。","price":"两展免费。","booking":"个人无需预约。","summary":"先在6号厅找「亥」字款青瓷敞口碗，再去7号厅看俄罗斯皇家瓷器；有时间可看同馆郊坛下窑址。","map":{"poiId":"B023B09JLI","url":"https://www.amap.com/place/B023B09JLI"},"sources":[
+        ["现场展讯：两个展厅及不同展期", "https://hznews.hangzhou.com.cn/wenti/content/2026-11/27/content_9377268.htm"],
+        ["浙江在线：开幕与免费免预约", "https://zjnews.zjol.com.cn/yc/qmt/202611/t20261126_32052293.shtml"],
+        ["馆方：开放时间", "https://www.westlakemuseum.com/"],
+        ["小红书 · 两展官宣图", "https://www.xiaohongshu.com/explore/6b081ce50000000024032d28"]
+      ],"status":"active","checkedAt":"2026-11-28","images":[],"imageNote":"暂无已核实的小红书配图。","exhibitionType":"历史文物"},
     {
       "id": "zheli-youxi-rare-opera-hangzhou-20261201",
       "title": "浙里有戏｜九种稀有剧种折子戏汇演",
@@ -1369,7 +1336,12 @@
       ],
       "archivedAt": "2026-11-29"
     },
-    {"id": "zhejiang-museum-endless-pursuit-20261120", "title": "无尽的追寻：中国具象表现绘画三十三年", "kind": "展览", "exhibitionType": "艺术", "area": "西湖区", "dateStart": "2026-11-20", "dateEnd": "2027-02-22", "venue": "浙江省博物馆（之江馆区）", "address": "之江文化中心", "subtitle": "塞尚、贾科梅蒂、德朗、莫兰迪等原作20余件", "schedule": "2026/11/20–2027/02/22。馆区常规周二至周日 09:00–17:00，16:30 停止入馆，节假日安排另看馆方。", "price": "本展是否单独收费未核实。", "booking": "馆方列之江馆个人进馆免预约；本展若有单独要求待确认。", "status": "active", "checkedAt": "2026-11-23", "summary": "360余件文献与展品梳理具象表现绘画；法国与意大利艺术家原作是其中一部分。", "map": {"poiId": "B0I15SU50Z", "url": "https://www.amap.com/place/B0I15SU50Z"}, "sources": [["开幕现场与展览内容", "https://ori.hangzhou.com.cn/ornews/content/2026-11/20/content_9374692.htm"], ["都快展讯：展期与原作", "https://hznews.hangzhou.com.cn/wenti/content/2026-11/22/content_9375185.htm"], ["浙博入馆公告", "https://zjpc.zjmuseum.com.cn/museum/"]]},
+    {"id": "zhejiang-museum-endless-pursuit-20261120", "title": "无尽的追寻：中国具象表现绘画三十三年", "kind": "展览", "exhibitionType": "艺术", "area": "西湖区", "dateStart": "2026-11-20", "dateEnd": "2027-02-22", "venue": "浙江省博物馆（之江馆区）", "address": "之江文化中心", "subtitle": "塞尚、贾科梅蒂、德朗、莫兰迪等原作20余件", "schedule": "2026/11/20–2027/02/22。馆区常规周二至周日 09:00–17:00，16:30 停止入馆，节假日安排另看馆方。", "price": "本展是否单独收费未核实。", "booking": "馆方列之江馆个人进馆免预约；本展若有单独要求待确认。", "status": "active", "checkedAt": "2026-11-23", "summary": "360余件文献与展品梳理具象表现绘画；法国与意大利艺术家原作是其中一部分。", "map": {"poiId": "B0I15SU50Z", "url": "https://www.amap.com/place/B0I15SU50Z"}, "sources": [
+        ["开幕现场与展览内容", "https://ori.hangzhou.com.cn/ornews/content/2026-11/20/content_9374692.htm"],
+        ["都快展讯：展期与原作", "https://hznews.hangzhou.com.cn/wenti/content/2026-11/22/content_9375185.htm"],
+        ["浙博入馆公告", "https://zjpc.zjmuseum.com.cn/museum/"],
+        ["中国美院 · 主办方开幕现场图", "https://www.caa.edu.cn/info/26661/2419572.htm"]
+      ]},
     {"id": "guozhuang-huajian-moyun-20261119", "title": "花间墨韵：古代绘画中的花卉盆景题跋展", "kind": "展览", "exhibitionType": "艺术", "area": "西湖区", "dateStart": "2026-11-19", "dateEnd": "2026-12-10", "venue": "郭庄", "address": "杨公堤28号 · 卧龙桥旁", "subtitle": "古画复制与浙大师生题跋，可顺逛西湖园林", "schedule": "展至 2026/12/10；郭庄 08:00–17:00，16:30 停止入园。", "price": "2026 公园年卡可用于日间入园；普通票现价及本展有无附加费用未核。", "booking": "本展单独预约要求未核。", "status": "active", "checkedAt": "2026-11-23", "summary": "看古画花卉盆景的复制作品与浙大师生题跋，不是古画真迹展。若已错过郭庄入园时间，可改走旁边的曲院风荷。", "map": {"poiId": "B023B0A6HW", "url": "https://www.amap.com/place/B023B0A6HW", "location": [120.132267, 30.243918]}, "sources": [["展览开幕与停止入园时间", "https://ori.hangzhou.com.cn/ornews/content/2026-11/20/content_9374673.htm"], ["市民卡：2026 年卡使用范围", "https://www.96225.com/smknet/service/show_allGet.action?chanageCrd=1"]]},
     {
       "id": "hzcac-mamianqun-20261120-20270321",
@@ -7141,10 +7113,8 @@
         "note": "高德 Web Service POI：杭州大剧院，新业路39号"
       },
       "sources": [
-        [
-          "都市快报·高华荣采访报道（2026-10-26 08:08发布；10/27核查）",
-          "https://hznews.hangzhou.com.cn/wenti/content/2026-10/26/content_9354282.htm"
-        ]
+        ["都市快报·高华荣采访报道（2026-10-26 08:08发布；10/27核查）", "https://hznews.hangzhou.com.cn/wenti/content/2026-10/26/content_9354282.htm"],
+        ["小红书 · 观众现场实拍", "https://www.xiaohongshu.com/explore/6b1c09ca0000000013008f57"]
       ]
     },
     {
