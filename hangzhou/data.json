@@ -51,9 +51,9 @@
     "checkedAt": "2026-12-12",
     "weekLabel": "本周 · 12月7日–12月13日",
     "weather": {
-      "checkedAt": "2026-12-12 核查（北京时间）",
+      "checkedAt": "2026-12-13 08:00（北京时间）",
       "validThrough": "2026-12-13",
-      "source": "https://www.weather.com.cn/weather/101210101.shtml",
+      "source": "https://www.nmc.cn/publish/forecast/AZJ/hangzhou.html?ad_check=1",
       "days": [
         {
           "date": "2026-12-12",
@@ -65,7 +65,7 @@
         {
           "date": "2026-12-13",
           "label": "周日 12/13",
-          "condition": "大雨转小雨",
+          "condition": "中雨转小雨",
           "low": 7,
           "high": 11
         }
@@ -306,7 +306,7 @@
         ]
       ],
       "checkedAt": "2026-12-10",
-      "status": "active",
+      "status": "archived",
       "images": [],
       "imageNote": "暂无已核实的小红书配图。"
     },
@@ -4645,7 +4645,7 @@
       "schedule": "12/11 20:00–22:00；12/12开演时刻未核，不套用前一场",
       "price": "12/11普通288元、速通388元、VIP468元；12/12票价未核",
       "booking": "11/12 12:00与13:00分别开售两场；12/11秀动注明售出不退换，不可抗力取消或延期除外。实时余票、实名、限购未知。 未代购票或预约。",
-      "status": "active",
+      "status": "archived",
       "checkedAt": "2026-11-10",
       "summary": "根据此前已核日报恢复；本次未重读票页，保留原核查日期。具体信息及临时变动以主办方为准。",
       "images": [],
@@ -7330,7 +7330,7 @@
       "address": "新业路39号",
       "price": "杭州站票价与实时余票未知，不能据开票公告判断当前可购",
       "booking": "公布开票时间：2026-10-26 11:00；可信直接购票页、实名规则及当前销售状态待核。来源原文可查看定档公告，非购票入口。",
-      "status": "active",
+      "status": "archived",
       "checkedAt": "2026-10-27",
       "summary": "都市快报采访报道确认杭州站日期、地点与开票公告；杭州爱乐乐团参与改编运营，结合交响乐、民乐、影像、舞者与原版配音演员表演。票务细节尚未独立核实。",
       "imageNote": "原报道未附可核活动图片，未借用其他城市海报。",
