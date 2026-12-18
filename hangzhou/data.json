@@ -649,7 +649,8 @@
           "https://huodong.com/event/detail/uihman"
         ]
       ],
-      "status": "active",
+      "status": "archived",
+      "archivedAt": "2026-12-18",
       "checkedAt": "2026-12-03",
       "images": [],
       "imageNote": "暂无已核实的小红书配图。"
