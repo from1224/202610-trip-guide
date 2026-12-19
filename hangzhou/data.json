@@ -51,23 +51,23 @@
     "checkedAt": "2026-12-12",
     "weekLabel": "本周 · 12月7日–12月13日",
     "weather": {
-      "checkedAt": "2026-12-13 08:00（北京时间）",
-      "validThrough": "2026-12-13",
-      "source": "https://www.nmc.cn/publish/forecast/AZJ/hangzhou.html?ad_check=1",
+      "checkedAt": "2026-12-19 08:00（北京时间）",
+      "validThrough": "2026-12-20",
+      "source": "https://www.nmc.cn/publish/forecast/AZJ/hangzhou.html",
       "days": [
         {
-          "date": "2026-12-12",
-          "label": "周六 12/12",
-          "condition": "小雨转中雨",
-          "low": 7,
-          "high": 11
+          "date": "2026-12-19",
+          "label": "周六 12/19",
+          "condition": "雨夹雪",
+          "low": 0,
+          "high": 5
         },
         {
-          "date": "2026-12-13",
-          "label": "周日 12/13",
-          "condition": "中雨转小雨",
-          "low": 7,
-          "high": 11
+          "date": "2026-12-20",
+          "label": "周日 12/20",
+          "condition": "晴",
+          "low": 0,
+          "high": 5
         }
       ]
     }
@@ -4702,10 +4702,11 @@
       "venue": "杭州（具体场馆待核）",
       "address": "杭州（具体场馆待核）",
       "subtitle": "已报活动恢复入库；非购票或预约结果",
-      "schedule": "2026-12-18；具体时刻未核",
+      "schedule": "原定 2026-12-18，已过日期；具体时刻未核",
       "price": "票价未知",
       "booking": "官方公告11/16 15:00正式开售；已过优先购报名期。不保证可购，当前余票、实名及退改未核。 未代购票或预约。",
-      "status": "active",
+      "status": "archived",
+      "archivedAt": "2026-12-19",
       "checkedAt": "2026-11-12",
       "summary": "根据此前已核日报恢复；本次未重读票页，保留原核查日期。具体信息及临时变动以主办方为准。",
       "images": [],
