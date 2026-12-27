@@ -51,23 +51,23 @@
     "checkedAt": "2026-12-12",
     "weekLabel": "本周 · 12月7日–12月13日",
     "weather": {
-      "checkedAt": "2026-12-26 08:00（北京时间）",
-      "validThrough": "2026-12-27",
+      "checkedAt": "2026-12-27 08:00（北京时间）",
+      "validThrough": "2026-12-28",
       "source": "https://www.nmc.cn/publish/forecast/AZJ/hangzhou.html",
       "days": [
-        {
-          "date": "2026-12-26",
-          "label": "周六 12/26",
-          "condition": "晴",
-          "low": -2,
-          "high": 3
-        },
         {
           "date": "2026-12-27",
           "label": "周日 12/27",
           "condition": "晴",
           "low": 0,
-          "high": 6
+          "high": 7
+        },
+        {
+          "date": "2026-12-28",
+          "label": "周一 12/28",
+          "condition": "晴",
+          "low": 1,
+          "high": 11
         }
       ]
     }
@@ -4429,7 +4429,8 @@
       "schedule": "2026-12-26 19:00（北京时间）",
       "price": "票价未知",
       "booking": "官方公布2026-11-16 13:18预售，该时刻已过；实时余票、实名及退改未知。 未代购票或预约。",
-      "status": "active",
+      "status": "archived",
+      "archivedAt": "2026-12-27",
       "checkedAt": "2026-11-16",
       "summary": "本次重新读取公开来源核对。具体信息及临时变动以主办方为准。",
       "images": [],
@@ -4736,7 +4737,8 @@
       "schedule": "2026-12-26 19:00（北京时间）",
       "price": "188–688元；当前票档与余票未核",
       "booking": "11/8已开票；实名购票入场、不支持选座、每单最多6张；有条件退票，具体手续费及截止时间请下单前确认。 未代购票或预约。",
-      "status": "active",
+      "status": "archived",
+      "archivedAt": "2026-12-27",
       "checkedAt": "2026-11-12",
       "summary": "根据此前已核日报恢复；本次未重读票页，保留原核查日期。具体信息及临时变动以主办方为准。",
       "images": [],
