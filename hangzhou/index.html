@@ -106,7 +106,7 @@
 <main class="app">
 <header class="hero">
 <div class="hero-copy"><p id="week" class="hero-date">正在读取周末日期</p><h1>杭州周末指南</h1></div>
-<section class="weather" id="weather" aria-label="本周末杭州天气" hidden></section>
+<section class="weather" id="weather" aria-label="杭州天气" hidden></section>
 </header>
 <nav id="guideTabs" class="top-tabs" role="tablist" aria-label="杭州周末内容">
 <button id="guide-tab-play" class="top-tab" role="tab" type="button" data-top-tab="play" aria-controls="playPanel" aria-selected="true">这周去哪玩</button>
@@ -154,7 +154,7 @@
 <p class="context-note play-quick"><a class="context-link" href="?tab=after#beiruan-7017">城北 7017 · 江鲜与饭后散步 →</a></p>
 </div>
 <div class="play-group featured" data-play-group="weekendPicks">
-<div class="section"><h2 id="weekendPicksHeading">周末精选</h2><small id="checked"></small></div>
+<div class="section"><h2 id="weekendPicksHeading">近期精选</h2><small id="checked"></small></div>
 <section id="weekendPicks" class="stack" aria-labelledby="weekendPicksHeading"></section>
 </div>
 <div class="play-group" data-play-group="weekendPending">
@@ -585,7 +585,7 @@ function eventVisual(x,firstOnly=false){
   const embedded=gallery(x,firstOnly);
   if(embedded)return embedded;
   const links=(x.photoSourceLinks||[]).filter(([,href])=>/^https:\/\/www\.xiaohongshu\.com\/(?:explore\/[a-f0-9]{24}|search_result\?keyword=[A-Za-z0-9%]+)$/.test(href));
-  if(links.length)return `<div class="source-actions event-photo-sources" aria-label="图片原帖"><span class="research-status">原帖有图 · 本卡未嵌图</span>${links.map(([label,href])=>`<a class="source-action" href="${href}" target="_blank" rel="noreferrer">${label.replace(/[<>&"']/g,'')}</a>`).join('')}</div>`;
+  if(links.length){const direct=links.filter(([,href])=>href.includes("/explore/")),search=links.filter(([,href])=>href.includes("/search_result?"));const actions=group=>group.map(([label,href])=>`<a class="source-action" href="${href}" target="_blank" rel="noreferrer">${label.replace(/[<>&"']/g,'')}</a>`).join('');return `<div class="source-actions event-photo-sources" aria-label="图片线索">${direct.length?'<span class="research-status">原帖有图 · 本卡未嵌图</span>'+actions(direct):''}${search.length?'<span class="research-status">站内搜索线索（非原帖）</span>'+actions(search):''}</div>`;}
   return weekendIds.includes(x.id)||priorWeekendXhsIds.includes(x.id)
     ?'<p class="research-status">暂无已核实的小红书配图</p>'
     :`<p class="research-status">图片：${x.imageNote||'未记录'}</p>`;
@@ -714,8 +714,11 @@ function splitPlayItems(list,featuredIds){
   for(const item of list)if(!featured.has(item.id))groups[bucket(item)].push(item);
   return groups;
 }
+function featuredImageFirst(list){return [...list].sort((a,b)=>Number(eventImages(b).length>0)-Number(eventImages(a).length>0));}
 function render(){
   const groups=splitPlayItems(items,weekendIds);
+  groups.weekendPicks=featuredImageFirst(groups.weekendPicks);
+  groups.weekendPending=featuredImageFirst(groups.weekendPending);
   for(const [name,group] of Object.entries(groups)){
     const wrap=$('#'+name+'Wrap'),target=$('#'+name),html=group.map(card).join('');
     if(wrap)wrap.hidden=!group.length;
@@ -756,7 +759,7 @@ function initHikingPanel(){}
 document.querySelectorAll('[data-top-tab]').forEach(b=>b.onclick=()=>selectTop(b.dataset.topTab));
 const requestedDinner=new URLSearchParams(location.search).get('tab')==='after'&&location.hash==='#beiruan-7017';
 if(requestedDinner){selectTop('after',false);$('#beiruan-7017-details').open=true;requestAnimationFrame(()=>$('#beiruan-7017').scrollIntoView({block:'start'}))}
-fetch('./data.json?v=hangzhou-weekend-20261227-v113-weather-archive').then(r=>{if(!r.ok)throw Error('活动数据读取失败');return r.json()}).then(d=>{weekendIds=d.meta.weekendSelection||[];priorWeekendXhsIds=d.meta.priorWeekendXhsIds||[];items=d.items;items.forEach(x=>{if(!x.map&&activityVenueMaps[x.venue])x.map=activityVenueMaps[x.venue];let poi=x.map?.poiId;if(x.map&&!x.map.location&&activityPoiLocations[poi])x.map.location=activityPoiLocations[poi]});foodItems=d.foodItems||[];foodItems.forEach(x=>{let poi=x.map?.poiId;if(!x.images?.length&&foodPoiPhotos[poi])x.images=[foodPoiPhotos[poi]];if(x.map&&!x.map.location&&foodPoiLocations[poi])x.map.location=foodPoiLocations[poi];if(x.images?.length)x.note=(x.note||'').replace('图片：未查；','')});$('#week').textContent=guideWeekendLabel(d.meta);$('#checked').textContent='核查 '+d.meta.checkedAt;weather(d.meta);render();renderFood();renderAfter();initHikingPanel();if(!requestedDinner)selectTop(localStorage.getItem('hz:ui:top')||'play');window.initHangzhouSwipe?.()}).catch(()=>{applyFilters();const fallback=$('#playEmpty');fallback.textContent='活动数据暂时无法读取，请稍后重试。';fallback.hidden=false})
+fetch('./data.json?v=hangzhou-weekend-20261228-v114-weather-label').then(r=>{if(!r.ok)throw Error('活动数据读取失败');return r.json()}).then(d=>{weekendIds=d.meta.weekendSelection||[];priorWeekendXhsIds=d.meta.priorWeekendXhsIds||[];items=d.items;items.forEach(x=>{if(!x.map&&activityVenueMaps[x.venue])x.map=activityVenueMaps[x.venue];let poi=x.map?.poiId;if(x.map&&!x.map.location&&activityPoiLocations[poi])x.map.location=activityPoiLocations[poi]});foodItems=d.foodItems||[];foodItems.forEach(x=>{let poi=x.map?.poiId;if(!x.images?.length&&foodPoiPhotos[poi])x.images=[foodPoiPhotos[poi]];if(x.map&&!x.map.location&&foodPoiLocations[poi])x.map.location=foodPoiLocations[poi];if(x.images?.length)x.note=(x.note||'').replace('图片：未查；','')});$('#week').textContent=guideWeekendLabel(d.meta);$('#checked').textContent='核查 '+d.meta.checkedAt;weather(d.meta);render();renderFood();renderAfter();initHikingPanel();if(!requestedDinner)selectTop(localStorage.getItem('hz:ui:top')||'play');window.initHangzhouSwipe?.()}).catch(()=>{applyFilters();const fallback=$('#playEmpty');fallback.textContent='活动数据暂时无法读取，请稍后重试。';fallback.hidden=false})
 </script>
 
 <script>(()=>{
@@ -776,12 +779,12 @@ function start(){
   if(!items.length||document.querySelector('.swipe-panel'))return;
   let include=false,broad=false,done=false,undo=[];
   const host=document.createElement('section');
-  host.innerHTML='<button class="swipe-launch" type="button" aria-controls="weekendSwipePanel" aria-expanded="false">按偏好筛选（可选）</button><section id="weekendSwipePanel" class="swipe-panel" hidden><div class="swipe-controls"><button class="swipe-launch" data-swipe-scope type="button" aria-pressed="false">范围：本周末精选 · 切换全部活动</button><button class="swipe-launch" data-inc type="button" aria-pressed="false">待核线索：关</button></div><div class="swipe-card"></div><div class="swipe-actions"><button data-v="no">不感兴趣</button><button data-v="maybe">待定</button><button data-v="yes">感兴趣</button></div><div class="swipe-utility"><button data-u="undo">撤销上一张</button><button data-u="finish">结束筛选</button></div><div class="swipe-summary"></div></section>';
+  host.innerHTML='<button class="swipe-launch" type="button" aria-controls="weekendSwipePanel" aria-expanded="false">按偏好筛选（可选）</button><section id="weekendSwipePanel" class="swipe-panel" hidden><div class="swipe-controls"><button class="swipe-launch" data-swipe-scope type="button" aria-pressed="false">范围：近期精选 · 切换全部活动</button><button class="swipe-launch" data-inc type="button" aria-pressed="false">待核线索：关</button></div><div class="swipe-card"></div><div class="swipe-actions"><button data-v="no">不感兴趣</button><button data-v="maybe">待定</button><button data-v="yes">感兴趣</button></div><div class="swipe-utility"><button data-u="undo">撤销上一张</button><button data-u="finish">结束筛选</button></div><div class="swipe-summary"></div></section>';
   document.querySelector('#weekendSwipeMount').append(host);
   const panel=host.querySelector('.swipe-panel');
   const swipeCard=host.querySelector('.swipe-card');
   const summary=host.querySelector('.swipe-summary');
-  const pool=()=>weekendSwipePool(items,weekendIds,today,include,broad,bucket);
+  const pool=()=>{const p=weekendSwipePool(items,weekendIds,today,include,broad,bucket);return broad?p:featuredImageFirst(p)};
   const state=x=>localStorage.getItem(key(x))||'none';
   const queue=()=>pool().filter(x=>state(x)==='none');
   const source=x=>x.sources?.[0]||['来源与详情','#'];
@@ -799,7 +802,7 @@ function start(){
   function renderCard(){
     const q=queue();
     host.querySelectorAll('.swipe-actions button').forEach(button=>button.disabled=done||!q.length);
-    if(!pool().length){swipeCard.innerHTML=broad?'<p>没有符合条件的活动。</p>':'<p>没有仍有效的本周末精选，可切换全部活动。</p>';summary.innerHTML='';return;}
+    if(!pool().length){swipeCard.innerHTML=broad?'<p>没有符合条件的活动。</p>':'<p>没有仍有效的近期精选，可切换全部活动。</p>';summary.innerHTML='';return;}
     if(done||!q.length){
       swipeCard.innerHTML=done&&q.length?`<p>已结束筛选；尚余 ${q.length} 项未筛选。</p>`:'<p>本轮筛选已完成。</p>';
       renderSummary();
@@ -819,7 +822,7 @@ function start(){
     renderCard();
   }
   host.querySelector('.swipe-launch').onclick=e=>{panel.hidden=!panel.hidden;e.currentTarget.setAttribute('aria-expanded',String(!panel.hidden));renderCard()};
-  host.querySelector('[data-swipe-scope]').onclick=e=>{broad=!broad;undo=[];done=false;e.target.setAttribute('aria-pressed',String(broad));e.target.textContent=broad?'范围：全部活动 · 切换本周末精选':'范围：本周末精选 · 切换全部活动';renderCard()};
+  host.querySelector('[data-swipe-scope]').onclick=e=>{broad=!broad;undo=[];done=false;e.target.setAttribute('aria-pressed',String(broad));e.target.textContent=broad?'范围：全部活动 · 切换近期精选':'范围：近期精选 · 切换全部活动';renderCard()};
   host.querySelector('[data-inc]').onclick=e=>{include=!include;e.target.setAttribute('aria-pressed',String(include));e.target.textContent='待核线索：'+(include?'开':'关');done=false;renderCard()};
   host.querySelector('.swipe-actions').onclick=e=>e.target.dataset.v&&decide(e.target.dataset.v);
   summary.onclick=e=>{if(e.target.closest('[data-u=continue]')){done=false;renderCard()}};

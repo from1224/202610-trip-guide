@@ -49,24 +49,24 @@
     "city": "杭州",
     "timezone": "Asia/Shanghai",
     "checkedAt": "2026-12-12",
-    "weekLabel": "本周 · 12月7日–12月13日",
+    "weekLabel": "近期仍可看 · 选于12月12日",
     "weather": {
-      "checkedAt": "2026-12-27 08:00（北京时间）",
-      "validThrough": "2026-12-28",
+      "checkedAt": "2026-12-28 08:00（北京时间）",
+      "validThrough": "2026-12-29",
       "source": "https://www.nmc.cn/publish/forecast/AZJ/hangzhou.html",
       "days": [
-        {
-          "date": "2026-12-27",
-          "label": "周日 12/27",
-          "condition": "晴",
-          "low": 0,
-          "high": 7
-        },
         {
           "date": "2026-12-28",
           "label": "周一 12/28",
           "condition": "晴",
           "low": 1,
+          "high": 11
+        },
+        {
+          "date": "2026-12-29",
+          "label": "周二 12/29",
+          "condition": "多云",
+          "low": 3,
           "high": 11
         }
       ]
