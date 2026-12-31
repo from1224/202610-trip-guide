@@ -51,23 +51,23 @@
     "checkedAt": "2026-12-12",
     "weekLabel": "近期仍可看 · 选于12月12日",
     "weather": {
-      "checkedAt": "2026-12-30 08:00（北京时间）",
-      "validThrough": "2026-12-31",
+      "checkedAt": "2026-12-31 08:00（北京时间）",
+      "validThrough": "2027-01-01",
       "source": "https://www.nmc.cn/publish/forecast/AZJ/hangzhou.html",
       "days": [
         {
-          "date": "2026-12-30",
-          "label": "周三 12/30",
-          "condition": "多云转小雨",
-          "low": 4,
-          "high": 14
-        },
-        {
           "date": "2026-12-31",
           "label": "周四 12/31",
-          "condition": "小雨转晴",
+          "condition": "多云转小雨",
           "low": 1,
-          "high": 10
+          "high": 12
+        },
+        {
+          "date": "2027-01-01",
+          "label": "周五 01/01",
+          "condition": "晴",
+          "low": -1,
+          "high": 3
         }
       ]
     }
@@ -197,11 +197,11 @@
       "area": "余杭区",
       "title": "八方美术馆｜一湖映江南摄影展",
       "dateStart": "2026-11-30",
-      "dateEnd": "2026-12-18",
+      "dateEnd": "2026-12-30",
       "venue": "八方美术馆（八方图书馆 4 楼）",
       "address": "余杭区振谷路 123 号 · 地铁 19 号线荆长路站 D2 口",
       "subtitle": "城西室内备选 · 免费",
-      "schedule": "杭州网报道每日 08:30–22:00。文化馆列表标至 12/18，部分媒体报道至 12/30；本攻略按较早日期列入。",
+      "schedule": "杭州网报道每日 08:30–22:00。文化馆旧列表标至 12/18；杭州网及后续报道标至 12/30，两版日期均已过。",
       "price": "杭州市文化馆列为免费。",
       "booking": "预约规则未公布。",
       "summary": "74 位作者的 84 件作品。从老照片到今天的街景，看看不同年代怎么拍西湖。",
@@ -231,8 +231,8 @@
           "https://www.xiaohongshu.com/explore/6b1952b700000000130083f9"
         ]
       ],
-      "checkedAt": "2026-12-10",
-      "status": "active",
+      "checkedAt": "2026-12-31",
+      "status": "archived",
       "images": [],
       "imageNote": "暂无已核实的小红书配图。",
       "photoSourceLinks": [
@@ -240,7 +240,9 @@
           "展厅现场图",
           "https://www.xiaohongshu.com/explore/6b1952b700000000130083f9"
         ]
-      ]
+      ],
+      "archivedAt": "2026-12-31",
+      "archiveReason": "较晚报道展期至12/30，已结束；未见延展公告。"
     },
     {
       "id": "hangzhou-library-guqin-20261212",
