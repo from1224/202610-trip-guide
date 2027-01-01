@@ -51,23 +51,23 @@
     "checkedAt": "2026-12-12",
     "weekLabel": "近期仍可看 · 选于12月12日",
     "weather": {
-      "checkedAt": "2026-12-31 08:00（北京时间）",
-      "validThrough": "2027-01-01",
+      "checkedAt": "2027-01-01 08:00（北京时间）",
+      "validThrough": "2027-01-02",
       "source": "https://www.nmc.cn/publish/forecast/AZJ/hangzhou.html",
       "days": [
-        {
-          "date": "2026-12-31",
-          "label": "周四 12/31",
-          "condition": "多云转小雨",
-          "low": 1,
-          "high": 12
-        },
         {
           "date": "2027-01-01",
           "label": "周五 01/01",
           "condition": "晴",
           "low": -1,
-          "high": 3
+          "high": 4
+        },
+        {
+          "date": "2027-01-02",
+          "label": "周六 01/02",
+          "condition": "晴",
+          "low": 0,
+          "high": 7
         }
       ]
     }
